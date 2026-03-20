@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "Resim boyutu ölçer ÜCRETSİZ | Çözünürlük, boyut, EXIF, GPS analiz online",
+    "seoDescription": "Ücretsiz online resim boyutu ölçer aracı. Çözünürlük, dosya boyutu, DPI, EXIF metadata, GPS konum, renk paleti analizi. JPEG, PNG, WebP, HEIC, SVG, RAW desteği. Gizlilik - yerel işleme.",
+    "hero": {
+      "title": "Ücretsiz Çevrimiçi Görüntü Boyutu Bulucu",
+      "description": "Görüntü Boyutu Bulucu boyutları, dosya boyutunu, DPI/baskı boyutunu, EXIF, GPS ve renkleri hızla analiz eder — hepsi gizlilik için yerel olarak işlenir."
+    },
+    "upload": {
+      "dropText": "Analiz etmek için görüntüleri buraya bırakın",
+      "browseFiles": "Dosyalara Göz At",
+      "or": "veya",
+      "pasteHint": "veya görüntüleri doğrudan yapıştırmak için Ctrl/Cmd+V kullanın.",
+      "supportedFormats": "Görüntü Boyutu Bulucu tüm ana formatları destekler (JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP, vb.)"
+    },
+    "results": {
+      "sortBy": "Sırala",
+      "exportJson": "JSON Dışa Aktar",
+      "exportCsv": "CSV Dışa Aktar",
+      "clearAll": "Hepsini Temizle",
+      "removeImage": "Görüntüyü Kaldır",
+      "clickToEnlarge": "Büyütmek için tıklayın",
+      "processing": "Görüntü Boyutu Bulucu görüntüleri gelişmiş analiz teknolojisiyle işliyor...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "Temizle",
+      "previewUnavailable": "Görüntü önizlemesi kullanılamıyor",
+      "sort": {
+        "none": "Yok",
+        "size": "Dosya Boyutu",
+        "width": "Genişlik",
+        "height": "Yükseklik",
+        "name": "Dosya Adı",
+        "date": "Değiştirme Tarihi",
+        "asc": "ARTAN",
+        "desc": "AZALAN",
+        "order": "Sıralama"
+      }
+    },
+    "imageCard": {
+      "fileSize": "Dosya Boyutu:",
+      "fileType": "Dosya Türü:",
+      "dimensions": "Boyutlar:",
+      "lastModified": "Son Değiştirme:",
+      "technicalDetails": "Teknik Detaylar",
+      "cameraInfo": "Kamera Bilgisi",
+      "gpsInfo": "GPS Bilgisi",
+      "dateTaken": "Oluşturma Zamanı",
+      "colors": "Renkler",
+      "colorsPalette": "Renk Paleti",
+      "cameraLabel": "Kamera",
+      "maxApertureLabel": "Maksimum Diyafram",
+      "gpsTimeLabel": "GPS Zamanı",
+      "gpsLocationLabel": "Konum",
+      "dateInformation": "Tarih Bilgisi"
+    },
+    "categories": {
+      "title": "Görüntü Boyutu Bulucu'yu Kategoriye Göre Keşfedin",
+      "description": "Görüntü Boyutu Bulucu, ihtiyacınız olanı hızla bulabilmeniz için bilgileri net kategorilerde organize eder.",
+      "dimensionsSize": "Boyutlar & Boyut",
+      "dimensionsSizeDesc": "Piksel genişlik × yükseklik, megapiksel\nDosya boyutu ve türü\nEn-boy oranı",
+      "printDpi": "Baskı & DPI",
+      "printDpiDesc": "Mevcut olduğunda EXIF'den DPI (X/Y)\nİnç ve santimetre cinsinden tahmini baskı boyutu\nPiksel yoğunluğu ve çözünürlük birimi",
+      "exifCamera": "EXIF & Kamera",
+      "exifCameraDesc": "Kamera marka/modeli, lens, yazılım\nDiyafram, pozlama süresi, ISO, odak uzaklığı\nFlaş, pozlama programı, ölçüm modu",
+      "gpsLocation": "GPS & Konum",
+      "gpsLocationDesc": "Enlem/Boylam, irtifa, zaman damgası\nTers-jeokodlanmış adres (GPS olduğunda)\nGizlilik dostu: tarayıcıda işlenir",
+      "colorsProfiles": "Renkler & Profiller",
+      "colorsProfilesDesc": "Baskın renkler ve ortalama renk\nRenk uzayı ve gömülü profil (mevcut olduğunda)\nBit derinliği ve alfa/şeffaflık",
+      "bulkExport": "Toplu & Dışa Aktarma",
+      "bulkExportDesc": "Toplu yüklemeleri bir oturuma ekle\nCSV ve JSON'a dışa aktar\nTekil sonuçları kaldır veya hepsini temizle"
+    },
+    "howItWorks": {
+      "title": "Görüntü Boyutu Bulucu Nasıl Çalışır",
+      "description": "Görüntü Boyutu Bulucu boyutları, dosya boyutunu, EXIF, GPS, DPI ve renkleri üç basit adımda analiz eder. Tüm işlemler tam gizlilik için tarayıcınızda yerel olarak gerçekleşir.",
+      "step1": "Görüntüleri Yükleyin",
+      "step1Desc": "Sürükle ve bırak, göz atmak için tıklayın veya yapıştırmak için Cmd+V kullanın. Tüm görüntü formatları desteklenir.",
+      "step2": "Anında Analiz",
+      "step2Desc": "Detaylı boyutlar, dosya boyutu, EXIF meta verileri ve renk paleti alın.",
+      "step3": "Sonuçları Dışa Aktarın",
+      "step3Desc": "Belgelendirme veya daha fazla işlem için CSV veya JSON olarak dışa aktarın."
+    },
+    "features": {
+      "title": "Görüntü Boyutu Bulucu – Ana Özellikler",
+      "description": "Doğru, gizlilik öncelikli görüntü analizi ihtiyacı olan geliştiriciler, tasarımcılar ve SEO profesyonelleri için yapıldı.",
+      "bulkProcessing": "Toplu İşleme",
+      "bulkProcessingDesc": "Görüntü Boyutu Bulucu, kapsamlı analizle birden fazla görüntüyü toplu olarak işlemenize olanak tanır.",
+      "privacyFirst": "Gizlilik Öncelikli",
+      "privacyFirstDesc": "Görüntü Boyutu Bulucu %100 yerel olarak tarayıcınızda çalışır. Sunucu yüklemesi yok.",
+      "exportOptions": "Dışa Aktarma Seçenekleri",
+      "exportOptionsDesc": "Görüntü Boyutu Bulucu sonuçlarını belgelendirme ve raporlama için CSV veya JSON olarak dışa aktarın.",
+      "universalSupport": "Evrensel Format Desteği",
+      "universalSupportDesc": "Görüntü Boyutu Bulucu JPEG, PNG, WebP, TIFF, HEIC, AVIF, GIF, BMP, SVG, RAW, PSD, ICO ve daha fazlasını destekler.",
+      "comprehensiveData": "Kapsamlı Veri",
+      "comprehensiveDataDesc": "Görüntü Boyutu Bulucu boyutları, dosya boyutunu, DPI, EXIF meta verilerini, GPS ve renk paletini gösterir."
+    },
+    "fieldReference": {
+      "title": "Alan Referansı",
+      "description": "Aşağıdaki tablolar bu aracın ayrıştırabileceği ve gösterebileceği tüm alanları açıklar. Anahtarlar, dışa aktarmalarda kullanılan JSON yapısını yansıtır.",
+      "table": {
+        "field": "Alan",
+        "description": "Açıklama"
+      },
+      "categories": {
+        "basic": "Temel",
+        "technical": "Teknik",
+        "exifCamera": "EXIF & Kamera",
+        "additionalExif": "Ek EXIF (mevcut olduğunda)",
+        "gps": "GPS",
+        "colors": "Renkler"
+      },
+      "fields": {
+        "fileName": "Dosya Adı",
+        "fileNameDesc": "Dosya sisteminden orijinal dosya adı.",
+        "fileType": "Dosya Türü",
+        "fileTypeDesc": "Görüntü formatı/türü (örn: JPEG, PNG, WebP, vb.).",
+        "fileSize": "Dosya Boyutu",
+        "fileSizeDesc": "Bayt cinsinden dosya boyutu insan tarafından okunabilir formatta.",
+        "width": "Genişlik",
+        "widthDesc": "Piksel cinsinden görüntü genişliği.",
+        "height": "Yükseklik",
+        "heightDesc": "Piksel cinsinden görüntü yüksekliği.",
+        "megapixels": "Megapiksel",
+        "megapixelsDesc": "Genişlik × yükseklikten hesaplanan toplam megapiksel.",
+        "lastModified": "Son Değiştirme",
+        "lastModifiedDesc": "Dosya sistemi son değiştirme zaman damgası.",
+        "dateTaken": "Oluşturma Zamanı",
+        "dateTakenDesc": "Görüntünün ne zaman oluşturulduğu (EXIF'ten mevcutsa, aksi takdirde dosya oluşturma zamanı).",
+        "aspectRatio": "En-Boy Oranı",
+        "aspectRatioDesc": "Genişlik-yükseklik oranı (örn: 16:9, 4:3, 1:1).",
+        "colorSpace": "Renk Uzayı",
+        "colorSpaceDesc": "Görüntü tarafından kullanılan renk uzayı (örn: sRGB, Adobe RGB).",
+        "bitDepth": "Bit Derinliği",
+        "bitDepthDesc": "Her renk kanalı başına bit sayısı (8-bit, 16-bit, vb.).",
+        "compression": "Sıkıştırma",
+        "compressionDesc": "Kullanılan sıkıştırma algoritması (örn: JPEG, LZW, RLE).",
+        "hasAlphaChannel": "Alfa Kanalı Var",
+        "hasAlphaChannelDesc": "Görüntünün şeffaflık için alfa kanalı olup olmadığı.",
+        "hasTransparency": "Şeffaflık Var",
+        "hasTransparencyDesc": "Görüntünün şeffaf pikseller içerip içermediği.",
+        "animated": "Animasyonlu",
+        "animatedDesc": "Görüntünün animasyonlu olup olmadığı (GIF gibi).",
+        "frameCount": "Kare Sayısı",
+        "frameCountDesc": "Animasyonlu görüntülerdeki kare sayısı.",
+        "duration": "Süre",
+        "durationDesc": "Animasyon süresi saniye cinsinden.",
+        "dpi": "DPI",
+        "dpiDesc": "İnç başına nokta - baskı çözünürlüğü.",
+        "xyResolution": "X/Y Çözünürlüğü",
+        "xyResolutionDesc": "DPI cinsinden yatay ve dikey çözünürlük.",
+        "pixelDensity": "Piksel Yoğunluğu",
+        "pixelDensityDesc": "Ölçü birimi başına piksel sayısı.",
+        "totalPixels": "Toplam Piksel",
+        "totalPixelsDesc": "Toplam piksel sayısı (genişlik × yükseklik).",
+        "imageMegapixels": "Görüntü Megapikseli",
+        "imageMegapixelsDesc": "Megapiksel cinsinden görüntü boyutu (toplam piksel / 1,000,000).",
+        "averageColor": "Ortalama Renk",
+        "averageColorDesc": "Tüm piksellerdeki ortalama RGB renk değeri.",
+        "cameraMake": "Kamera Markası",
+        "cameraMakeDesc": "Kamera üreticisi (örn: Canon, Nikon, Sony).",
+        "cameraModel": "Kamera Modeli",
+        "cameraModelDesc": "Spesifik kamera modeli adı.",
+        "lens": "Lens",
+        "lensDesc": "Lens modeli ve özellikleri.",
+        "aperture": "Diyafram",
+        "apertureDesc": "Lens diyafram ayarı (f-durak numarası).",
+        "exposureTime": "Pozlama Süresi",
+        "exposureTimeDesc": "Deklanşörün ne kadar süre açık kaldığı (örn: 1/250s).",
+        "shutterSpeed": "Deklanşör Hızı",
+        "shutterSpeedDesc": "Deklanşör hızı ayarı (pozlama süresinin tersi).",
+        "iso": "ISO",
+        "isoDesc": "ISO hassasiyet ayarı.",
+        "focalLength": "Odak Uzaklığı",
+        "focalLengthDesc": "Milimetre cinsinden lens odak uzaklığı.",
+        "flashFired": "Flaş Çakıldı",
+        "flashFiredDesc": "Flaşın tetiklenip tetiklenmediği.",
+        "flashDescription": "Flaş Açıklaması",
+        "flashDescriptionDesc": "Detaylı flaş modu ve ayarları.",
+        "whiteBalance": "Beyaz Dengesi",
+        "whiteBalanceDesc": "Kullanılan beyaz dengesi ayarı.",
+        "exposureMode": "Pozlama Modu",
+        "exposureModeDesc": "Kamera pozlama modu (otomatik, manuel, vb.).",
+        "exposureProgram": "Pozlama Programı",
+        "exposureProgramDesc": "Pozlama hesaplaması için kullanılan kamera programı.",
+        "meteringMode": "Ölçüm Modu",
+        "meteringModeDesc": "Kameranın ışığı nasıl ölçtüğü.",
+        "orientation": "Yönlendirme",
+        "orientationDesc": "Görüntü yönlendirmesi (1 = normal, 3 = 180° döndürülmüş, vb.).",
+        "software": "Yazılım",
+        "softwareDesc": "Görüntüyü oluşturmak veya düzenlemek için kullanılan yazılım.",
+        "artist": "Sanatçı",
+        "artistDesc": "Sanatçı veya fotoğrafçı adı.",
+        "creator": "Oluşturan",
+        "creatorDesc": "Görüntünün oluşturucusu.",
+        "copyright": "Telif Hakkı",
+        "copyrightDesc": "Telif hakkı bilgisi.",
+        "digitalSourceFileType": "Dijital Kaynak Dosya Türü",
+        "digitalSourceFileTypeDesc": "Görüntüyü oluşturan dijital kaynağın türünü gösterir (ör., AI için trainedAlgorithmicMedia).",
+        "digitalSourceType": "Dijital Kaynak Türü",
+        "digitalSourceTypeDesc": "Dijital kaynak türü (ör., algorithmicMedia, compositeWithTrainedAlgorithmicMedia).",
+        "credit": "Kaynak",
+        "creditDesc": "Görüntü için kaynak veya atıf (ör., 'Google AI ile yapıldı').",
+        "description": "Açıklama",
+        "descriptionDesc": "Görüntü açıklaması veya başlık.",
+        "colorSpaceExif": "Renk Uzayı (EXIF)",
+        "colorSpaceExifDesc": "EXIF meta verilerinden renk uzayı bilgisi.",
+        "colorProfile": "Renk Profili",
+        "colorProfileDesc": "Gömülü renk profili bilgisi.",
+        "xResolution": "X Çözünürlüğü",
+        "xResolutionDesc": "DPI cinsinden yatay çözünürlük.",
+        "yResolution": "Y Çözünürlüğü",
+        "yResolutionDesc": "DPI cinsinden dikey çözünürlük.",
+        "resolutionUnit": "Çözünürlük Birimi",
+        "resolutionUnitDesc": "Çözünürlük ölçümleri için birim.",
+        "exposureBias": "Pozlama Sapması",
+        "exposureBiasDesc": "Pozlama telafisi değeri.",
+        "brightnessValue": "Parlaklık Değeri",
+        "brightnessValueDesc": "Hesaplanan parlaklık değeri.",
+        "focalLength35mm": "Odak Uzaklığı (35mm eşdeğeri)",
+        "focalLength35mmDesc": "35mm eşdeğer odak uzaklığı.",
+        "focalPlaneXResolution": "Odak Düzlemi X Çözünürlüğü",
+        "focalPlaneXResolutionDesc": "Odak düzleminin yatay çözünürlüğü.",
+        "focalPlaneYResolution": "Odak Düzlemi Y Çözünürlüğü",
+        "focalPlaneYResolutionDesc": "Odak düzleminin dikey çözünürlüğü.",
+        "focalPlaneResolutionUnit": "Odak Düzlemi Çözünürlük Birimi",
+        "focalPlaneResolutionUnitDesc": "Odak düzlemi çözünürlüğü için birim.",
+        "lightSource": "Işık Kaynağı",
+        "lightSourceDesc": "Fotoğraf çekildiğinde kullanılan ışık kaynağı türü.",
+        "contrast": "Kontrast",
+        "contrastDesc": "Kamera kontrast ayarı.",
+        "saturation": "Doygunluk",
+        "saturationDesc": "Kamera doygunluk ayarı.",
+        "sharpness": "Keskinlik",
+        "sharpnessDesc": "Kamera keskinlik ayarı.",
+        "fileSource": "Dosya Kaynağı",
+        "fileSourceDesc": "Görüntü dosyasının kaynağı.",
+        "sceneType": "Sahne Türü",
+        "sceneTypeDesc": "Çekilen sahne türü.",
+        "sceneCaptureType": "Sahne Yakalama Türü",
+        "sceneCaptureTypeDesc": "Sahnenin nasıl yakalandığı (standart, portre, manzara, vb.).",
+        "digitalZoomRatio": "Dijital Yakınlaştırma Oranı",
+        "digitalZoomRatioDesc": "Dijital yakınlaştırma büyütme oranı.",
+        "latitude": "Enlem",
+        "latitudeDesc": "GPS enlem koordinatı.",
+        "longitude": "Boylam",
+        "longitudeDesc": "GPS boylam koordinatı.",
+        "altitude": "İrtifa",
+        "altitudeDesc": "Metre cinsinden GPS irtifası.",
+        "timestamp": "Zaman Damgası",
+        "timestampDesc": "Fotoğraf çekildiğindeki GPS zaman damgası.",
+        "address": "Adres",
+        "addressDesc": "GPS koordinatlarından ters-jeokodlanmış adres.",
+        "dominantColors": "Baskın Renkler",
+        "dominantColorsDesc": "Görüntüde en sık görülen renkler."
+      }
+    },
+    "faqs": {
+      "title": "Sıkça Sorulan Sorular",
+      "questions": [
+        {
+          "question": "Bu Görüntü Boyutu Bulucu gerçekten ücretsiz mi?",
+          "answer": "Evet, tamamen ücretsiz. ImageSizeFinder.com gizli ücret veya kayıt gereksinimi olmaksızın sınırsız görüntü analizi sunar."
+        },
+        {
+          "question": "Görüntülerim sunucunuza yükleniyor mu?",
+          "answer": "Hayır. Tüm analizler tarayıcınızda yerel olarak çalışır. Görüntüleriniz asla cihazınızdan ayrılmaz, tam gizlilik ve güvenlik sağlar."
+        },
+        {
+          "question": "Hangi görüntü formatları destekleniyor?",
+          "answer": "Tam meta veri: JPEG, TIFF, PNG, WebP, HEIC, AVIF. Temel bilgi: GIF, BMP, SVG, RAW, PSD, ICO ve daha fazlası. Profesyonel kamera RAW dosyaları da dahil olmak üzere neredeyse tüm görüntü formatlarını destekliyoruz."
+        },
+        {
+          "question": "Sonuçları CSV veya JSON olarak dışa aktarabilir miyim?",
+          "answer": "Evet. Raporlama, belgelendirme veya daha fazla işlem için sonuçlarınızı CSV veya JSON olarak indirmek için Dışa Aktar düğmelerini kullanın."
+        },
+        {
+          "question": "Görüntüleri doğrudan yapıştırabilir miyim?",
+          "answer": "Evet! Herhangi bir görüntüyü kopyalayın ve doğrudan analizöre yapıştırmak için Cmd+V (Mac) veya Ctrl+V (Windows) kullanın. Görüntü dosyaları kaydetmeye gerek kalmadan anında işlenecektir."
+        },
+        {
+          "question": "Toplu işlem nasıl çalışır?",
+          "answer": "Bu görüntü boyutu bulucu akıllı oturum yönetimi özelliğine sahiptir. Yeni görüntüler yüklediğinizde, önceki sonuçları temizlemeden otomatik olarak mevcut oturumunuza eklenirler"
+        },
+        {
+          "question": "Analiz edebileceğim görüntü sayısında bir limit var mı?",
+          "answer": "Limit yok. İstediğiniz kadar, ihtiyacınız olduğunda görüntü analizi yapın. Araçımız kullanım kısıtlaması veya gizli limit olmaksızın tamamen ücretsizdir."
+        },
+        {
+          "question": "Hesap oluşturmam gerekiyor mu?",
+          "answer": "Hesap gerekmiyor. Sadece web sitesini ziyaret edin ve aracı hemen kullanmaya başlayın. Kayıt, giriş, sorun yok."
+        },
+        {
+          "question": "Hangi tarayıcılar destekleniyor?",
+          "answer": "Görüntü Boyutu Bulucu Chrome, Firefox, Safari ve Edge dahil tüm modern tarayıcılarda çalışır. En iyi deneyim için tercih ettiğiniz tarayıcının en son sürümünü kullanmanızı öneririz."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Görüntülerinizi analiz etmeye hazır mısınız?",
+      "description": "Boyutları, dosya boyutunu, EXIF, GPS ve renk verilerini anında almak için şimdi görüntüleri yükleyin — hepsi gizlilik için yerel olarak işlenir.",
+      "primary": "Görüntüleri Yükle",
+      "secondary": "Alan Referansını Görüntüle"
+    }
+  },
+  "common": {
+    "yes": "Evet",
+    "no": "Hayır",
+    "collapseDetails": "Detayları daralt",
+    "expandDetails": "Detayları genişlet",
+    "collapse": "Daralt",
+    "expand": "Genişlet"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "Resim Boyutu Bulucu",
+      "aiImageDetector": "AI Resim Dedektörü",
+      "features": "Özellikler",
+      "fieldReference": "Alan Referansı",
+      "faq": "SSS"
+    },
+    "ariaLabels": {
+      "openMenu": "Menüyü aç",
+      "closeMenu": "Menüyü kapat"
+    }
+  },
+  "Footer": {
+    "tagline": "Ücretsiz Çevrimiçi Görüntü Analiz Aracı",
+    "description": "Görüntü Boyutu Bulucu, görüntü boyutlarını, dosya boyutunu, DPI/baskı boyutunu, EXIF meta verilerini, GPS ve renk paletini kontrol etmek için ücretsiz bir Görüntü Boyutu Bulucu aracıdır. Görüntü Boyutu Bulucu her şeyi tam gizlilik için tarayıcınızda yerel olarak işler. JPEG, PNG, WebP, SVG vb. tüm görüntü formatlarını destekler.",
+    "sections": {
+      "features": "Özellikler",
+      "support": "Destek"
+    },
+    "links": {
+      "privacyPolicy": "Gizlilik Politikası",
+      "termsOfService": "Hizmet Şartları",
+      "imageMetadataViewer": "Görüntü Meta Veri Görüntüleyici",
+      "bulkImageProcessing": "Toplu Görüntü İşleme",
+      "exportToCsvJson": "CSV/JSON'a Dışa Aktar"
+    }
+  },
+  "AIDetector": {
+    "detect": {
+      "analyzing": "Tespit Ediliyor...",
+      "button": "AI İçeriğini Tespit Et",
+      "detectAll": "Tüm Görüntüleri Tespit Et",
+      "detectSingle": "Bu Görüntüyü Tespit Et"
+    },
+    "disclaimer": {
+      "content": "Mevcut tespit, AI araç işaretleri için IPTC meta veri analizine dayanmaktadır. Tüm AI araçları görüntülere işaret eklememektedir ve sonuçlar yalnızca referans içindir.",
+      "title": "Önemli Uyarı"
+    },
+    "errors": {
+      "detectionFailed": "Tespit başarısız oldu",
+      "invalidFile": "Lütfen geçerli bir görüntü dosyası yükleyin"
+    },
+    "faq": {
+      "a1": "AI görüntü tespiti, bir görüntünün AI araçları tarafından oluşturulup oluşturulmadığını belirlemek için görüntü meta verilerini ve gömülü işaretleri analiz eden bir teknolojidir.",
+      "a2": "Araç, IPTC meta veri Kredi alanı tespitine dayanmaktadır. Uygun işaretlere sahip AI tarafından üretilen görüntüler için yüksek doğruluk sunar. Ancak, tüm AI araçları görüntülere işaret eklememektedir.",
+      "a3": "Hayır. Tüm tespit işlemleri yerel olarak tarayıcınızda gerçekleşir. Görüntüleriniz cihazınızdan asla çıkmaz, bu da tam gizlilik sağlar.",
+      "a4": "Meta verisi olan tüm görüntü formatlarını destekler, bunlar arasında JPEG, PNG, WebP, HEIC, TIFF ve daha fazlası bulunmaktadır.",
+      "q1": "AI görüntü tespiti nedir?",
+      "q2": "Tespit ne kadar doğrudur?",
+      "q3": "Görüntülerim bir sunucuya yüklenecek mi?",
+      "q4": "Hangi görüntü formatları destekleniyor?",
+      "title": "Sıkça Sorulan Sorular"
+    },
+    "features": {
+      "accurate": {
+        "description": "Derin meta veri analizi, güven düzeyi değerlendirmesi ile doğru AI içerik tespiti sağlar.",
+        "title": "Doğru Tespit"
+      },
+      "batch": {
+        "description": "Bir kerede birden fazla görüntü yükleyin ve hepsini tek tıklama ile tespit edin, verimliliği artırın.",
+        "title": "Toplu Tespit"
+      },
+      "formats": {
+        "description": "JPEG, PNG, WebP, HEIC, AVIF ve daha fazlası dahil olmak üzere tüm ana görüntü formatlarını destekler.",
+        "title": "Geniş Format Desteği"
+      },
+      "free": {
+        "description": "Kayıt gerektirmez, kullanım sınırı yoktur. İstediğiniz zaman, tamamen ücretsiz olarak kullanın.",
+        "title": "Tamamen Ücretsiz"
+      },
+      "privacy": {
+        "description": "Tüm tespit işlemleri yerel olarak tarayıcınızda gerçekleşir. Görüntüler asla herhangi bir sunucuya yüklenmez.",
+        "title": "Gizlilik Korundu"
+      },
+      "simple": {
+        "description": "Sezgisel arayüz tasarımı. Tespit için sadece sürükleyin ve bırakın - karmaşık bir yapılandırma gerekmez.",
+        "title": "Kullanımı Kolay"
+      },
+      "subtitle": "Neden AI görüntü tespit aracımızı seçmelisiniz",
+      "title": "Ana Özellikler"
+    },
+    "hero": {
+      "badge": "Görüntü Tespit Aracı",
+      "description": "Görüntü meta verisi işaretlerini analiz ederek fotoğrafların AI araçları tarafından oluşturulup oluşturulmadığını belirleyin. Tam gizlilik ile toplu tespiti destekler - tüm işleme yerel olarak gerçekleşir.",
+      "title": "AI Tarafından Üretilen Görüntüleri Tespit Et"
+    },
+    "info": {
+      "description": "AI tarafından üretilen görüntü tespitinin arkasındaki teknoloji hakkında bilgi edinin",
+      "title": "AI Tespitinin Nasıl Çalıştığı"
+    },
+    "result": {
+      "aiDetected": "AI Tarafından Üretilmiş",
+      "high": "Yüksek",
+      "low": "Düşük",
+      "medium": "Orta",
+      "notAIDetected": "AI Değil"
+    },
+    "seoDescription": "Meta verileri analiz ederek AI tarafından üretilen görüntüleri tespit edin. Google, Midjourney, DALL-E ve daha fazlasından işaretleri kontrol edin. Toplu tespit için ücretsiz çevrimiçi araç.",
+    "seoKeywords": "AI görüntü dedektörü, AI görüntüleri tespit et, AI tarafından üretilen görüntü kontrol aracı, AI fotoğraflarını tanımla",
+    "seoTitle": "AI Görüntü Dedektörü - AI Tarafından Üretilen Görüntüleri Tespit Et",
+    "steps": {
+      "analyze": {
+        "description": "Araç, AI üretim işaretlerini ve telif hakkı bilgilerini tespit etmek için görüntülerden IPTC meta verilerini okur. Tek tıklama ile toplu tespiti destekler.",
+        "title": "Meta Veriyi Analiz Et"
+      },
+      "results": {
+        "description": "Görüntünün AI tarafından üretilip üretilmediği ve güven düzeyi değerlendirmesi dahil olmak üzere ayrıntılı tespit sonuçları alın.",
+        "title": "Sonuçları Görüntüle"
+      },
+      "upload": {
+        "description": "Tek veya çoklu görüntü yüklemeyi destekler. Görüntüleri tespit aracına sürükleyin, tıklayın veya yapıştırın.",
+        "title": "Görüntüleri Yükleyin"
+      }
+    },
+    "technology": {
+      "limitations": {
+        "description": "Tespit, görüntülerde gömülü meta veri işaretlerine dayanır. Eğer bir AI aracı işaret eklemiyorsa veya görüntü meta verisi düzenlenmişse, tespit mümkün değildir.",
+        "note": {
+          "description": "Gerçek dijital su işareti tespiti (SynthID gibi) henüz entegre edilmemiştir. Şu anda yalnızca açık metin işareti tespitini destekler.",
+          "title": "Lütfen Dikkat Edin"
+        },
+        "title": "Tespit Sınırlamaları"
+      },
+      "metadata": {
+        "description": "Bu araç, AI araç telif hakkı işaretlerini (Kredi alanı) tespit etmek için görüntülerde gömülü IPTC meta verilerini okur.",
+        "status": {
+          "description": "Bu özellik uygulanmıştır ve IPTC Kredi işaretleri içeren görüntüleri tespit edebilir.",
+          "title": "Şu Anda Mevcut"
+        },
+        "title": "Meta Veri Analizi"
+      },
+      "title": "Tespit Teknolojisi"
+    },
+    "tool": {
+      "clearAll": "Hepsini Temizle",
+      "footerInfo": "Bu araç, AI araç işaretlerini tespit etmek için görüntülerde gömülü IPTC meta verilerini analiz eder. Tespit, meta veri analizine dayanır, görüntü içerik tanıma için AI teknolojisine değil.",
+      "images": "görüntüler",
+      "subtitle": "Meta veri işaretlerini kontrol etmek için görüntü yükleyin",
+      "title": "Görüntü Meta Verisi Dedektörü"
+    },
+    "upload": {
+      "addMore": "Daha Fazla Görüntü Ekle",
+      "button": "Görüntüleri Seçin",
+      "description": "Tek veya çoklu görüntü yüklemeyi destekler",
+      "supportedFormats": "JPEG, PNG, WebP, HEIC ve daha fazlasını destekler",
+      "title": "Görüntüleri buraya bırakın"
+    }
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "圖片尺寸查詢免費 | 解析度·大小·EXIF·GPS線上分析工具",
+    "seoDescription": "免費線上圖片尺寸分析工具。大量檢查解析度、檔案大小、DPI、EXIF元數據、GPS位置、顏色資訊。支援JPEG、PNG、WebP、HEIC、SVG、RAW格式。隱私保護·本地處理。",
+    "hero": {
+      "title": "免費線上圖片尺寸查詢工具",
+      "description": "Image Size Finder 快速分析尺寸、檔案大小、DPI/列印尺寸、EXIF、GPS 和顏色 — 所有處理都在本地進行以保護隱私。"
+    },
+    "upload": {
+      "dropText": "拖放圖片到這裡進行分析",
+      "browseFiles": "瀏覽檔案",
+      "or": "或",
+      "pasteHint": "或使用 Ctrl/Cmd+V 直接貼上圖片。",
+      "supportedFormats": "Image Size Finder 支援所有主要格式（JPEG、PNG、WebP、HEIC、AVIF、GIF、BMP 等）"
+    },
+    "results": {
+      "sortBy": "排序依據",
+      "exportJson": "匯出 JSON",
+      "exportCsv": "匯出 CSV",
+      "clearAll": "清除全部",
+      "removeImage": "移除圖片",
+      "clickToEnlarge": "點擊放大",
+      "processing": "Image Size Finder 正使用進階分析技術處理圖片...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "清除",
+      "previewUnavailable": "無法預覽圖片",
+      "sort": {
+        "none": "無",
+        "size": "檔案大小",
+        "width": "寬度",
+        "height": "高度",
+        "name": "檔案名稱",
+        "date": "修改日期",
+        "asc": "升冪",
+        "desc": "降冪",
+        "order": "順序"
+      }
+    },
+    "imageCard": {
+      "fileSize": "檔案大小：",
+      "fileType": "檔案類型：",
+      "dimensions": "尺寸：",
+      "lastModified": "最後修改：",
+      "technicalDetails": "技術細節",
+      "cameraInfo": "相機資訊",
+      "gpsInfo": "GPS 資訊",
+      "dateTaken": "建立時間",
+      "colors": "顏色",
+      "colorsPalette": "調色盤",
+      "cameraLabel": "相機",
+      "maxApertureLabel": "最大光圈",
+      "gpsTimeLabel": "GPS 時間",
+      "gpsLocationLabel": "位置",
+      "dateInformation": "日期資訊"
+    },
+    "categories": {
+      "title": "依類別探索 Image Size Finder",
+      "description": "Image Size Finder 將資訊組織成清晰的類別，讓您快速找到所需的內容。",
+      "dimensionsSize": "尺寸與大小",
+      "dimensionsSizeDesc": "像素寬度 × 高度，百萬像素\n檔案大小和類型\n長寬比",
+      "printDpi": "列印與 DPI",
+      "printDpiDesc": "來自 EXIF 的 DPI（X/Y）（可用時）\n估計的英吋和公分列印尺寸\n像素密度和解析度單位",
+      "exifCamera": "EXIF 與相機",
+      "exifCameraDesc": "相機製造/型號、鏡頭、軟體\n光圈、曝光時間、ISO、焦距\n閃光燈、曝光程式、測光模式",
+      "gpsLocation": "GPS 與位置",
+      "gpsLocationDesc": "經緯度、高度、時間戳\n反向地理編碼地址（當 GPS 存在時）\n隱私友好：在瀏覽器中處理",
+      "colorsProfiles": "顏色與設定檔",
+      "colorsProfilesDesc": "主要顏色和平均顏色\n色彩空間和內嵌設定檔（存在時）\n位元深度和 Alpha/透明度",
+      "bulkExport": "大量與匯出",
+      "bulkExportDesc": "將大量上傳附加到一個工作階段\n匯出為 CSV 和 JSON\n移除單一結果或清除全部"
+    },
+    "howItWorks": {
+      "title": "Image Size Finder 運作方式",
+      "description": "Image Size Finder 在三個簡單步驟中分析尺寸、檔案大小、EXIF、GPS、DPI 和顏色。所有處理都在您的瀏覽器中本地進行，確保完全隱私。",
+      "step1": "上傳圖片",
+      "step1Desc": "拖放、點擊瀏覽，或使用 Cmd+V 貼上。支援所有圖片格式。",
+      "step2": "即時分析",
+      "step2Desc": "獲得詳細的尺寸、檔案大小、EXIF 元數據和調色盤。",
+      "step3": "匯出結果",
+      "step3Desc": "匯出為 CSV 或 JSON 以供文件記錄或進一步處理。"
+    },
+    "features": {
+      "title": "Image Size Finder – 主要功能",
+      "description": "為需要精確、隱私優先圖片分析的開發人員、設計師和 SEO 專業人員而建構。",
+      "bulkProcessing": "大量處理",
+      "bulkProcessingDesc": "Image Size Finder 讓您大量處理多個圖片並進行全面分析。",
+      "privacyFirst": "隱私優先",
+      "privacyFirstDesc": "Image Size Finder 100% 在您的瀏覽器中本地運行。無伺服器上傳。",
+      "exportOptions": "匯出選項",
+      "exportOptionsDesc": "將 Image Size Finder 結果匯出為 CSV 或 JSON 以供文件記錄和報告。",
+      "universalSupport": "通用格式支援",
+      "universalSupportDesc": "Image Size Finder 支援 JPEG、PNG、WebP、TIFF、HEIC、AVIF、GIF、BMP、SVG、RAW、PSD、ICO 等更多格式。",
+      "comprehensiveData": "全面數據",
+      "comprehensiveDataDesc": "Image Size Finder 揭示尺寸、檔案大小、DPI、EXIF 元數據、GPS 和調色盤。"
+    },
+    "fieldReference": {
+      "title": "欄位參考",
+      "description": "以下表格描述此工具可以解析和顯示的所有欄位。鍵值反映匯出中使用的 JSON 結構。",
+      "table": {
+        "field": "欄位",
+        "description": "描述"
+      },
+      "categories": {
+        "basic": "基本",
+        "technical": "技術",
+        "exifCamera": "EXIF 與相機",
+        "additionalExif": "其他 EXIF（可用時）",
+        "gps": "GPS",
+        "colors": "顏色"
+      },
+      "fields": {
+        "fileName": "檔案名稱",
+        "fileNameDesc": "來自檔案系統的原始檔案名稱。",
+        "fileType": "檔案類型",
+        "fileTypeDesc": "圖片格式/類型（例如 JPEG、PNG、WebP 等）。",
+        "fileSize": "檔案大小",
+        "fileSizeDesc": "以位元組為單位的檔案大小，具有人類可讀格式。",
+        "width": "寬度",
+        "widthDesc": "圖片寬度（像素）。",
+        "height": "高度",
+        "heightDesc": "圖片高度（像素）。",
+        "megapixels": "百萬像素",
+        "megapixelsDesc": "從寬度 × 高度計算的總百萬像素。",
+        "lastModified": "最後修改",
+        "lastModifiedDesc": "檔案系統最後修改時間戳。",
+        "dateTaken": "建立時間",
+        "dateTakenDesc": "圖片的建立時間（如果 EXIF 可用則從 EXIF 獲取，否則使用檔案建立時間）。",
+        "aspectRatio": "長寬比",
+        "aspectRatioDesc": "寬度與高度的比例（例如 16:9、4:3、1:1）。",
+        "colorSpace": "色彩空間",
+        "colorSpaceDesc": "圖片使用的色彩空間（例如 sRGB、Adobe RGB）。",
+        "bitDepth": "位元深度",
+        "bitDepthDesc": "每個顏色通道的位元數（8 位元、16 位元等）。",
+        "compression": "壓縮",
+        "compressionDesc": "使用的壓縮演算法（例如 JPEG、LZW、RLE）。",
+        "hasAlphaChannel": "有 Alpha 通道",
+        "hasAlphaChannelDesc": "圖片是否有用於透明度的 Alpha 通道。",
+        "hasTransparency": "有透明度",
+        "hasTransparencyDesc": "圖片是否包含透明像素。",
+        "animated": "動畫",
+        "animatedDesc": "圖片是否為動畫（如 GIF）。",
+        "frameCount": "幀數",
+        "frameCountDesc": "動畫圖片中的幀數。",
+        "duration": "持續時間",
+        "durationDesc": "動畫持續時間（秒）。",
+        "dpi": "DPI",
+        "dpiDesc": "每英吋點數 - 列印解析度。",
+        "xyResolution": "X/Y 解析度",
+        "xyResolutionDesc": "水平和垂直解析度（DPI）。",
+        "pixelDensity": "像素密度",
+        "pixelDensityDesc": "每測量單位的像素數。",
+        "totalPixels": "總像素數",
+        "totalPixelsDesc": "像素總數（寬度 × 高度）。",
+        "imageMegapixels": "圖片百萬像素",
+        "imageMegapixelsDesc": "以百萬像素為單位的圖片大小（總像素 / 1,000,000）。",
+        "averageColor": "平均顏色",
+        "averageColorDesc": "所有像素的平均 RGB 顏色值。",
+        "cameraMake": "相機製造",
+        "cameraMakeDesc": "相機製造商（例如 Canon、Nikon、Sony）。",
+        "cameraModel": "相機型號",
+        "cameraModelDesc": "特定相機型號名稱。",
+        "lens": "鏡頭",
+        "lensDesc": "鏡頭型號和規格。",
+        "aperture": "光圈",
+        "apertureDesc": "鏡頭光圈設定（f 值）。",
+        "exposureTime": "曝光時間",
+        "exposureTimeDesc": "快門開啟時間（例如 1/250 秒）。",
+        "shutterSpeed": "快門速度",
+        "shutterSpeedDesc": "快門速度設定（曝光時間的倒數）。",
+        "iso": "ISO",
+        "isoDesc": "ISO 感光度設定。",
+        "focalLength": "焦距",
+        "focalLengthDesc": "鏡頭焦距（毫米）。",
+        "flashFired": "閃光燈觸發",
+        "flashFiredDesc": "閃光燈是否觸發。",
+        "flashDescription": "閃光燈描述",
+        "flashDescriptionDesc": "詳細的閃光燈模式和設定。",
+        "whiteBalance": "白平衡",
+        "whiteBalanceDesc": "使用的白平衡設定。",
+        "exposureMode": "曝光模式",
+        "exposureModeDesc": "相機曝光模式（自動、手動等）。",
+        "exposureProgram": "曝光程式",
+        "exposureProgramDesc": "用於曝光計算的相機程式。",
+        "meteringMode": "測光模式",
+        "meteringModeDesc": "相機測量光線的方式。",
+        "orientation": "方向",
+        "orientationDesc": "圖片方向（1 = 正常，3 = 180° 旋轉等）。",
+        "software": "軟體",
+        "softwareDesc": "用於建立或編輯圖片的軟體。",
+        "artist": "藝術家",
+        "artistDesc": "藝術家或攝影師姓名。",
+        "creator": "建立者",
+        "creatorDesc": "圖片的建立者。",
+        "copyright": "版權",
+        "copyrightDesc": "版權資訊。",
+        "digitalSourceFileType": "數位源文件類型",
+        "digitalSourceFileTypeDesc": "指示創建圖片的數位源類型（例如，AI生成的圖片為 trainedAlgorithmicMedia）。",
+        "digitalSourceType": "數位源類型",
+        "digitalSourceTypeDesc": "數位源的類型（例如，algorithmicMedia、compositeWithTrainedAlgorithmicMedia）。",
+        "credit": "出處",
+        "creditDesc": "圖片的出處或歸屬信息（例如，'Made with Google AI'）。",
+        "description": "描述",
+        "descriptionDesc": "圖片描述或說明。",
+        "colorSpaceExif": "色彩空間（EXIF）",
+        "colorSpaceExifDesc": "來自 EXIF 元數據的色彩空間資訊。",
+        "colorProfile": "色彩設定檔",
+        "colorProfileDesc": "內嵌色彩設定檔資訊。",
+        "xResolution": "X 解析度",
+        "xResolutionDesc": "水平解析度（DPI）。",
+        "yResolution": "Y 解析度",
+        "yResolutionDesc": "垂直解析度（DPI）。",
+        "resolutionUnit": "解析度單位",
+        "resolutionUnitDesc": "解析度測量的單位。",
+        "exposureBias": "曝光補償",
+        "exposureBiasDesc": "曝光補償值。",
+        "brightnessValue": "亮度值",
+        "brightnessValueDesc": "計算的亮度值。",
+        "focalLength35mm": "焦距（35mm 等效）",
+        "focalLength35mmDesc": "35mm 等效焦距。",
+        "focalPlaneXResolution": "焦平面 X 解析度",
+        "focalPlaneXResolutionDesc": "焦平面的水平解析度。",
+        "focalPlaneYResolution": "焦平面 Y 解析度",
+        "focalPlaneYResolutionDesc": "焦平面的垂直解析度。",
+        "focalPlaneResolutionUnit": "焦平面解析度單位",
+        "focalPlaneResolutionUnitDesc": "焦平面解析度的單位。",
+        "lightSource": "光源",
+        "lightSourceDesc": "拍攝照片時的光源類型。",
+        "contrast": "對比度",
+        "contrastDesc": "相機對比度設定。",
+        "saturation": "飽和度",
+        "saturationDesc": "相機飽和度設定。",
+        "sharpness": "銳利度",
+        "sharpnessDesc": "相機銳利度設定。",
+        "fileSource": "檔案來源",
+        "fileSourceDesc": "圖片檔案的來源。",
+        "sceneType": "場景類型",
+        "sceneTypeDesc": "拍攝的場景類型。",
+        "sceneCaptureType": "場景拍攝類型",
+        "sceneCaptureTypeDesc": "場景的拍攝方式（標準、人像、風景等）。",
+        "digitalZoomRatio": "數位變焦比例",
+        "digitalZoomRatioDesc": "數位變焦放大比例。",
+        "latitude": "緯度",
+        "latitudeDesc": "GPS 緯度座標。",
+        "longitude": "經度",
+        "longitudeDesc": "GPS 經度座標。",
+        "altitude": "高度",
+        "altitudeDesc": "GPS 高度（公尺）。",
+        "timestamp": "時間戳",
+        "timestampDesc": "拍攝照片時的 GPS 時間戳。",
+        "address": "地址",
+        "addressDesc": "從 GPS 座標反向地理編碼的地址。",
+        "dominantColors": "主要顏色",
+        "dominantColorsDesc": "圖片中最常出現的顏色。"
+      }
+    },
+    "faqs": {
+      "title": "常見問題",
+      "questions": [
+        {
+          "question": "這個 Image Size Finder 真的免費嗎？",
+          "answer": "是的，完全免費。ImageSizeFinder.com 提供無限制的圖片分析，沒有隱藏費用或簽約要求。"
+        },
+        {
+          "question": "我的圖片會上傳到您的伺服器嗎？",
+          "answer": "不會。所有分析都在您的瀏覽器中本地運行。您的圖片永遠不會離開您的設備，確保完全的隱私和安全性。"
+        },
+        {
+          "question": "支援哪些圖片格式？",
+          "answer": "完整元數據：JPEG、TIFF、PNG、WebP、HEIC、AVIF。基本資訊：GIF、BMP、SVG、RAW、PSD、ICO 等。我們支援幾乎所有圖片格式，包括專業相機 RAW 檔案。"
+        },
+        {
+          "question": "我可以將結果匯出為 CSV 或 JSON 嗎？",
+          "answer": "可以。使用匯出按鈕將您的結果下載為 CSV 或 JSON，以供報告、文件記錄或進一步處理。"
+        },
+        {
+          "question": "我可以直接貼上圖片嗎？",
+          "answer": "可以！只需複製任何圖片並使用 Cmd+V（Mac）或 Ctrl+V（Windows）直接貼到分析器中。圖片將立即處理，無需儲存檔案。"
+        },
+        {
+          "question": "批次處理如何運作？",
+          "answer": "這個圖片尺寸查詢工具具有智慧工作階段管理功能。當您上傳新圖片時，它們會自動添加到您當前的工作階段，而不會清除之前的結果。"
+        },
+        {
+          "question": "我可以分析的圖片數量有限制嗎？",
+          "answer": "沒有限制。您可以根據需要分析任意數量的圖片，隨時分析。我們的工具完全免費，沒有使用限制或隱藏限制。"
+        },
+        {
+          "question": "我需要建立帳戶嗎？",
+          "answer": "不需要帳戶。只需訪問網站並立即開始使用工具。無需註冊、無需登入、無麻煩。"
+        },
+        {
+          "question": "支援哪些瀏覽器？",
+          "answer": "Image Size Finder 在所有現代瀏覽器上運行，包括 Chrome、Firefox、Safari 和 Edge。為了獲得最佳體驗，我們建議使用您喜歡的瀏覽器的最新版本。"
+        }
+      ]
+    },
+    "cta": {
+      "title": "準備好分析您的圖片了嗎？",
+      "description": "立即上傳圖片以獲得尺寸、檔案大小、EXIF、GPS 和顏色數據 — 所有處理都在本地進行以保護隱私。",
+      "primary": "上傳圖片",
+      "secondary": "查看欄位參考"
+    }
+  },
+  "common": {
+    "yes": "是",
+    "no": "否",
+    "collapseDetails": "收起詳細資訊",
+    "expandDetails": "展開詳細資訊",
+    "collapse": "收起",
+    "expand": "展開"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "圖片尺寸查詢",
+      "aiImageDetector": "AI圖片偵測器",
+      "features": "功能",
+      "fieldReference": "欄位參考",
+      "faq": "常見問題"
+    },
+    "ariaLabels": {
+      "openMenu": "開啟選單",
+      "closeMenu": "關閉選單"
+    }
+  },
+  "Footer": {
+    "tagline": "免費線上圖片分析工具",
+    "description": "Image Size Finder 是一個免費的圖片尺寸查詢工具，用於檢查圖片尺寸、檔案大小、DPI/列印尺寸、EXIF 元數據、GPS 和調色盤。Image Size Finder 在您的瀏覽器中本地處理所有內容，確保完全隱私。支援所有圖片格式，包括 JPEG、PNG、WebP、SVG 等。",
+    "sections": {
+      "features": "功能",
+      "support": "支援"
+    },
+    "links": {
+      "privacyPolicy": "隱私政策",
+      "termsOfService": "服務條款",
+      "imageMetadataViewer": "圖片元數據檢視器",
+      "bulkImageProcessing": "大量圖片處理",
+      "exportToCsvJson": "匯出為 CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "detect": {
+      "analyzing": "檢測中...",
+      "button": "檢測 AI 內容",
+      "detectAll": "檢測所有圖片",
+      "detectSingle": "檢測此圖片"
+    },
+    "disclaimer": {
+      "content": "當前檢測基於對 IPTC 元數據的分析，以識別 AI 工具標記。並非所有 AI 工具都會在圖片中嵌入標記，結果僅供參考。",
+      "title": "重要通知"
+    },
+    "errors": {
+      "detectionFailed": "檢測失敗",
+      "invalidFile": "請上傳有效的圖片文件"
+    },
+    "faq": {
+      "a1": "AI 圖片檢測是一種技術，通過分析圖片元數據和嵌入標記來識別圖片是否由 AI 工具創建。",
+      "a2": "我們的工具基於 IPTC 元數據信用字段檢測。對於具有適當標記的 AI 生成圖片，準確性很高。然而，並非所有 AI 工具都會在圖片中嵌入標記。",
+      "a3": "不會。所有檢測均在您的瀏覽器中本地進行。您的圖片永遠不會離開您的設備，確保完全隱私。",
+      "a4": "支持所有帶有元數據的圖片格式，包括 JPEG、PNG、WebP、HEIC、TIFF 等。",
+      "q1": "什麼是 AI 圖片檢測？",
+      "q2": "檢測的準確性如何？",
+      "q3": "我的圖片會被上傳到伺服器嗎？",
+      "q4": "支持哪些圖片格式？",
+      "title": "常見問題"
+    },
+    "features": {
+      "accurate": {
+        "description": "深入的元數據分析提供準確的 AI 內容檢測及信心評估。",
+        "title": "準確檢測"
+      },
+      "batch": {
+        "description": "一次上傳多張圖片，並通過一次點擊檢測所有圖片，提高效率。",
+        "title": "批量檢測"
+      },
+      "formats": {
+        "description": "支持所有主要圖片格式，包括 JPEG、PNG、WebP、HEIC、AVIF 等。",
+        "title": "廣泛的格式支持"
+      },
+      "free": {
+        "description": "無需註冊，無使用限制。隨時使用，完全免費。",
+        "title": "完全免費"
+      },
+      "privacy": {
+        "description": "所有檢測均在您的瀏覽器中本地進行。圖片從不上傳到任何伺服器。",
+        "title": "隱私保護"
+      },
+      "simple": {
+        "description": "直觀的界面設計。只需拖放即可檢測 - 無需複雜的配置。",
+        "title": "易於使用"
+      },
+      "subtitle": "為什麼選擇我們的 AI 圖片檢測工具",
+      "title": "主要特點"
+    },
+    "hero": {
+      "badge": "圖片檢測工具",
+      "description": "分析圖片元數據標記，以識別照片是否由 AI 工具創建。支持批量檢測，完全保護隱私 - 所有處理均在本地進行。",
+      "title": "檢測 AI 生成的圖片"
+    },
+    "info": {
+      "description": "了解 AI 生成圖片檢測背後的技術",
+      "title": "AI 檢測如何運作"
+    },
+    "result": {
+      "aiDetected": "AI 生成",
+      "high": "高",
+      "low": "低",
+      "medium": "中",
+      "notAIDetected": "非 AI"
+    },
+    "seoDescription": "通過分析元數據檢測 AI 生成的圖片。檢查來自 Google、Midjourney、DALL-E 等的標記。免費的在線工具，支持批量檢測。",
+    "seoKeywords": "AI 圖片檢測器, 檢測 AI 圖片, AI 生成的圖片檢查器, 識別 AI 照片",
+    "seoTitle": "AI 圖片檢測器 - 檢測 AI 生成的圖片",
+    "steps": {
+      "analyze": {
+        "description": "該工具從圖片中讀取 IPTC 元數據，以檢測 AI 生成標記和版權信息。支持一鍵批量檢測。",
+        "title": "分析元數據"
+      },
+      "results": {
+        "description": "獲取詳細的檢測結果，包括圖片是否為 AI 生成及信心評估。",
+        "title": "查看結果"
+      },
+      "upload": {
+        "description": "支持單張或多張圖片上傳。拖動、點擊或粘貼圖片到檢測工具中。",
+        "title": "上傳圖片"
+      }
+    },
+    "technology": {
+      "limitations": {
+        "description": "檢測依賴於嵌入在圖片中的元數據標記。如果 AI 工具未添加標記，或圖片元數據已被編輯，則無法進行檢測。",
+        "note": {
+          "description": "真正的數字水印檢測（如 SynthID）尚未集成。目前僅支持顯式文本標記檢測。",
+          "title": "請注意"
+        },
+        "title": "檢測限制"
+      },
+      "metadata": {
+        "description": "此工具讀取嵌入在圖片中的 IPTC 元數據，以檢測 AI 工具版權標記（信用字段）。",
+        "status": {
+          "description": "此功能已實現，能檢測包含 IPTC 信用標記的圖片。",
+          "title": "目前可用"
+        },
+        "title": "元數據分析"
+      },
+      "title": "檢測技術"
+    },
+    "tool": {
+      "clearAll": "清除所有",
+      "footerInfo": "此工具分析嵌入在圖片中的 IPTC 元數據，以檢測 AI 工具標記。檢測基於元數據分析，而非圖像內容識別的 AI 技術。",
+      "images": "圖片",
+      "subtitle": "上傳圖片以檢查元數據標記",
+      "title": "圖片元數據檢測器"
+    },
+    "upload": {
+      "addMore": "添加更多圖片",
+      "button": "選擇圖片",
+      "description": "支持單張或多張圖片上傳",
+      "supportedFormats": "支持 JPEG、PNG、WebP、HEIC 等格式",
+      "title": "將圖片拖放到這裡"
+    }
+  }
+}

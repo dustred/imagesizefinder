@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "Công cụ kiểm tra kích thước ảnh MIỄN PHÍ | Kiểm tra độ phân giải, kích thước, EXIF, GPS",
+    "seoDescription": "Công cụ kiểm tra kích thước ảnh online miễn phí. Phân tích độ phân giải, dung lượng, DPI, metadata EXIF, vị trí GPS, bảng màu. Hỗ trợ JPEG, PNG, WebP, HEIC, SVG, RAW. Bảo mật - xử lý cục bộ.",
+    "hero": {
+      "title": "Công Cụ Kiểm Tra Kích Thước Ảnh Trực Tuyến Miễn Phí",
+      "description": "Công Cụ Kiểm Tra Kích Thước Ảnh phân tích nhanh kích thước, dung lượng, DPI/kích thước in, EXIF, GPS và màu sắc — tất cả được xử lý cục bộ để bảo mật."
+    },
+    "upload": {
+      "dropText": "Thả ảnh vào đây để phân tích",
+      "browseFiles": "Chọn Tệp",
+      "or": "hoặc",
+      "pasteHint": "hoặc sử dụng Ctrl/Cmd+V để dán ảnh trực tiếp.",
+      "supportedFormats": "Công Cụ Kiểm Tra Kích Thước Ảnh hỗ trợ tất cả định dạng chính (JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP, v.v.)"
+    },
+    "results": {
+      "sortBy": "Sắp xếp theo",
+      "exportJson": "Xuất JSON",
+      "exportCsv": "Xuất CSV",
+      "clearAll": "Xóa Tất Cả",
+      "removeImage": "Xóa ảnh",
+      "clickToEnlarge": "Nhấp để phóng to",
+      "processing": "Công Cụ Kiểm Tra Kích Thước Ảnh đang xử lý ảnh với công nghệ phân tích nâng cao...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "Xóa",
+      "previewUnavailable": "Không thể xem trước ảnh",
+      "sort": {
+        "none": "Không",
+        "size": "Dung Lượng",
+        "width": "Chiều Rộng",
+        "height": "Chiều Cao",
+        "name": "Tên Tệp",
+        "date": "Ngày Chỉnh Sửa",
+        "asc": "TĂNG",
+        "desc": "GIẢM",
+        "order": "Thứ Tự"
+      }
+    },
+    "imageCard": {
+      "fileSize": "Dung Lượng:",
+      "fileType": "Định Dạng:",
+      "dimensions": "Kích Thước:",
+      "lastModified": "Chỉnh Sửa Lần Cuối:",
+      "technicalDetails": "Chi Tiết Kỹ Thuật",
+      "cameraInfo": "Thông Tin Máy Ảnh",
+      "gpsInfo": "Thông Tin GPS",
+      "dateTaken": "Thời gian Tạo",
+      "colors": "Màu Sắc",
+      "colorsPalette": "Bảng Màu",
+      "cameraLabel": "Máy Ảnh",
+      "maxApertureLabel": "Khẩu Độ Tối Đa",
+      "gpsTimeLabel": "Thời Gian GPS",
+      "gpsLocationLabel": "Vị Trí",
+      "dateInformation": "Thông Tin Ngày Tháng"
+    },
+    "categories": {
+      "title": "Khám Phá Công Cụ Kiểm Tra Kích Thước Ảnh Theo Danh Mục",
+      "description": "Công Cụ Kiểm Tra Kích Thước Ảnh tổ chức thông tin thành các danh mục rõ ràng để bạn có thể nhanh chóng tìm thấy những gì cần.",
+      "dimensionsSize": "Kích Thước & Dung Lượng",
+      "dimensionsSizeDesc": "Chiều rộng × chiều cao pixel, megapixel\nDung lượng và định dạng tệp\nTỷ lệ khung hình",
+      "printDpi": "In & DPI",
+      "printDpiDesc": "DPI (X/Y) từ EXIF khi có sẵn\nKích thước in ước tính theo inch và centimet\nMật độ pixel và đơn vị phân giải",
+      "exifCamera": "EXIF & Máy Ảnh",
+      "exifCameraDesc": "Hãng/mẫu máy ảnh, ống kính, phần mềm\nKhẩu độ, thời gian phơi sáng, ISO, tiêu cự\nĐèn flash, chế độ phơi sáng, chế độ đo sáng",
+      "gpsLocation": "GPS & Vị Trí",
+      "gpsLocationDesc": "Vĩ độ/Kinh độ, độ cao, thời gian\nĐịa chỉ đảo ngược (khi có GPS)\nThân thiện với quyền riêng tư: xử lý trong trình duyệt",
+      "colorsProfiles": "Màu Sắc & Hồ Sơ",
+      "colorsProfilesDesc": "Màu chủ đạo và màu trung bình\nKhông gian màu và hồ sơ nhúng (khi có)\nĐộ sâu bit và alpha/độ trong suốt",
+      "bulkExport": "Số Lượng Lớn & Xuất",
+      "bulkExportDesc": "Thêm nhiều tệp tải lên vào một phiên\nXuất sang CSV và JSON\nXóa kết quả đơn lẻ hoặc xóa tất cả"
+    },
+    "howItWorks": {
+      "title": "Cách Công Cụ Kiểm Tra Kích Thước Ảnh Hoạt Động",
+      "description": "Công Cụ Kiểm Tra Kích Thước Ảnh phân tích kích thước, dung lượng, EXIF, GPS, DPI và màu sắc trong ba bước đơn giản. Tất cả xử lý xảy ra cục bộ trong trình duyệt của bạn để bảo mật hoàn toàn.",
+      "step1": "Tải Ảnh Lên",
+      "step1Desc": "Kéo và thả, nhấp để duyệt, hoặc sử dụng Cmd+V để dán. Tất cả định dạng ảnh được hỗ trợ.",
+      "step2": "Phân Tích Ngay Lập Tức",
+      "step2Desc": "Nhận chi tiết kích thước, dung lượng, metadata EXIF và bảng màu.",
+      "step3": "Xuất Kết Quả",
+      "step3Desc": "Xuất sang CSV hoặc JSON để lưu trữ hoặc xử lý thêm."
+    },
+    "features": {
+      "title": "Công Cụ Kiểm Tra Kích Thước Ảnh – Tính Năng Chính",
+      "description": "Được xây dựng cho nhà phát triển, nhà thiết kế và chuyên gia SEO cần phân tích ảnh chính xác, ưu tiên quyền riêng tư.",
+      "bulkProcessing": "Xử Lý Số Lượng Lớn",
+      "bulkProcessingDesc": "Công Cụ Kiểm Tra Kích Thước Ảnh cho phép bạn xử lý nhiều ảnh cùng lúc với phân tích toàn diện.",
+      "privacyFirst": "Quyền Riêng Tư Ưu Tiên",
+      "privacyFirstDesc": "Công Cụ Kiểm Tra Kích Thước Ảnh chạy 100% cục bộ trong trình duyệt của bạn. Không tải lên máy chủ.",
+      "exportOptions": "Tùy Chọn Xuất",
+      "exportOptionsDesc": "Xuất kết quả Công Cụ Kiểm Tra Kích Thước Ảnh sang CSV hoặc JSON để lưu trữ và báo cáo.",
+      "universalSupport": "Hỗ Trợ Định Dạng Phổ Thông",
+      "universalSupportDesc": "Công Cụ Kiểm Tra Kích Thước Ảnh hỗ trợ JPEG, PNG, WebP, TIFF, HEIC, AVIF, GIF, BMP, SVG, RAW, PSD, ICO và nhiều hơn nữa.",
+      "comprehensiveData": "Dữ Liệu Toàn Diện",
+      "comprehensiveDataDesc": "Công Cụ Kiểm Tra Kích Thước Ảnh hiển thị kích thước, dung lượng, DPI, metadata EXIF, GPS và bảng màu."
+    },
+    "fieldReference": {
+      "title": "Tham Chiếu Trường",
+      "description": "Các bảng sau mô tả tất cả các trường mà công cụ này có thể phân tích và hiển thị. Các khóa phản ánh cấu trúc JSON được sử dụng trong xuất.",
+      "table": {
+        "field": "Trường",
+        "description": "Mô Tả"
+      },
+      "categories": {
+        "basic": "Cơ Bản",
+        "technical": "Kỹ Thuật",
+        "exifCamera": "EXIF & Máy Ảnh",
+        "additionalExif": "EXIF Bổ Sung (khi có)",
+        "gps": "GPS",
+        "colors": "Màu Sắc"
+      },
+      "fields": {
+        "fileName": "Tên Tệp",
+        "fileNameDesc": "Tên tệp gốc từ hệ thống tệp.",
+        "fileType": "Định Dạng",
+        "fileTypeDesc": "Định dạng/loại ảnh (ví dụ: JPEG, PNG, WebP, v.v.).",
+        "fileSize": "Dung Lượng",
+        "fileSizeDesc": "Dung lượng tệp tính bằng byte với định dạng dễ đọc cho người.",
+        "width": "Chiều Rộng",
+        "widthDesc": "Chiều rộng ảnh tính bằng pixel.",
+        "height": "Chiều Cao",
+        "heightDesc": "Chiều cao ảnh tính bằng pixel.",
+        "megapixels": "Megapixel",
+        "megapixelsDesc": "Tổng megapixel tính từ chiều rộng × chiều cao.",
+        "lastModified": "Chỉnh Sửa Lần Cuối",
+        "lastModifiedDesc": "Thời gian chỉnh sửa cuối cùng của hệ thống tệp.",
+        "dateTaken": "Thời gian Tạo",
+        "dateTakenDesc": "Khi nào hình ảnh được tạo (từ EXIF nếu có, nếu không thời gian tạo tệp).",
+        "aspectRatio": "Tỷ Lệ Khung Hình",
+        "aspectRatioDesc": "Tỷ lệ chiều rộng so với chiều cao (ví dụ: 16:9, 4:3, 1:1).",
+        "colorSpace": "Không Gian Màu",
+        "colorSpaceDesc": "Không gian màu được ảnh sử dụng (ví dụ: sRGB, Adobe RGB).",
+        "bitDepth": "Độ Sâu Bit",
+        "bitDepthDesc": "Số bit mỗi kênh màu (8-bit, 16-bit, v.v.).",
+        "compression": "Nén",
+        "compressionDesc": "Thuật toán nén được sử dụng (ví dụ: JPEG, LZW, RLE).",
+        "hasAlphaChannel": "Có Kênh Alpha",
+        "hasAlphaChannelDesc": "Ảnh có kênh alpha cho độ trong suốt.",
+        "hasTransparency": "Có Độ Trong Suốt",
+        "hasTransparencyDesc": "Ảnh chứa pixel trong suốt.",
+        "animated": "Hoạt Hình",
+        "animatedDesc": "Ảnh có hoạt hình (như GIF).",
+        "frameCount": "Số Khung Hình",
+        "frameCountDesc": "Số khung hình trong ảnh hoạt hình.",
+        "duration": "Thời Lượng",
+        "durationDesc": "Thời lượng hoạt hình tính bằng giây.",
+        "dpi": "DPI",
+        "dpiDesc": "Dots per inch - độ phân giải in.",
+        "xyResolution": "Độ Phân Giải X/Y",
+        "xyResolutionDesc": "Độ phân giải ngang và dọc tính bằng DPI.",
+        "pixelDensity": "Mật Độ Pixel",
+        "pixelDensityDesc": "Số pixel mỗi đơn vị đo lường.",
+        "totalPixels": "Tổng Số Pixel",
+        "totalPixelsDesc": "Tổng số pixel (chiều rộng × chiều cao).",
+        "imageMegapixels": "Megapixel Ảnh",
+        "imageMegapixelsDesc": "Kích thước ảnh tính bằng megapixel (tổng pixel / 1,000,000).",
+        "averageColor": "Màu Trung Bình",
+        "averageColorDesc": "Giá trị màu RGB trung bình trên tất cả pixel.",
+        "cameraMake": "Hãng Máy Ảnh",
+        "cameraMakeDesc": "Nhà sản xuất máy ảnh (ví dụ: Canon, Nikon, Sony).",
+        "cameraModel": "Mẫu Máy Ảnh",
+        "cameraModelDesc": "Tên mẫu máy ảnh cụ thể.",
+        "lens": "Ống Kính",
+        "lensDesc": "Mẫu và thông số kỹ thuật ống kính.",
+        "aperture": "Khẩu Độ",
+        "apertureDesc": "Cài đặt khẩu độ ống kính (số f-stop).",
+        "exposureTime": "Thời Gian Phơi Sáng",
+        "exposureTimeDesc": "Thời gian màn trập mở (ví dụ: 1/250s).",
+        "shutterSpeed": "Tốc Độ Màn Trập",
+        "shutterSpeedDesc": "Cài đặt tốc độ màn trập (nghịch đảo của thời gian phơi sáng).",
+        "iso": "ISO",
+        "isoDesc": "Cài đặt nhạy cảm ISO.",
+        "focalLength": "Tiêu Cự",
+        "focalLengthDesc": "Tiêu cự ống kính tính bằng milimét.",
+        "flashFired": "Đèn Flash Bật",
+        "flashFiredDesc": "Đèn flash có được kích hoạt.",
+        "flashDescription": "Mô Tả Đèn Flash",
+        "flashDescriptionDesc": "Chế độ và cài đặt đèn flash chi tiết.",
+        "whiteBalance": "Cân Bằng Trắng",
+        "whiteBalanceDesc": "Cài đặt cân bằng trắng được sử dụng.",
+        "exposureMode": "Chế Độ Phơi Sáng",
+        "exposureModeDesc": "Chế độ phơi sáng máy ảnh (tự động, thủ công, v.v.).",
+        "exposureProgram": "Chương Trình Phơi Sáng",
+        "exposureProgramDesc": "Chương trình máy ảnh được sử dụng để tính phơi sáng.",
+        "meteringMode": "Chế Độ Đo Sáng",
+        "meteringModeDesc": "Cách máy ảnh đo ánh sáng.",
+        "orientation": "Hướng",
+        "orientationDesc": "Hướng ảnh (1 = bình thường, 3 = xoay 180°, v.v.).",
+        "software": "Phần Mềm",
+        "softwareDesc": "Phần mềm được sử dụng để tạo hoặc chỉnh sửa ảnh.",
+        "artist": "Nghệ Sĩ",
+        "artistDesc": "Tên nghệ sĩ hoặc nhiếp ảnh gia.",
+        "creator": "Người Tạo",
+        "creatorDesc": "Người tạo ảnh.",
+        "copyright": "Bản Quyền",
+        "copyrightDesc": "Thông tin bản quyền.",
+        "digitalSourceFileType": "Loại tệp nguồn kỹ thuật số",
+        "digitalSourceFileTypeDesc": "Chỉ ra loại nguồn kỹ thuật số đã tạo hình ảnh (ví dụ: trainedAlgorithmicMedia cho AI).",
+        "digitalSourceType": "Loại nguồn kỹ thuật số",
+        "digitalSourceTypeDesc": "Loại nguồn kỹ thuật số (ví dụ: algorithmicMedia, compositeWithTrainedAlgorithmicMedia).",
+        "credit": "Nguồn",
+        "creditDesc": "Nguồn hoặc ghi nhận cho hình ảnh (ví dụ: 'Made with Google AI').",
+        "description": "Mô Tả",
+        "descriptionDesc": "Mô tả hoặc chú thích ảnh.",
+        "colorSpaceExif": "Không Gian Màu (EXIF)",
+        "colorSpaceExifDesc": "Thông tin không gian màu từ metadata EXIF.",
+        "colorProfile": "Hồ Sơ Màu",
+        "colorProfileDesc": "Thông tin hồ sơ màu nhúng.",
+        "xResolution": "Độ Phân Giải X",
+        "xResolutionDesc": "Độ phân giải ngang tính bằng DPI.",
+        "yResolution": "Độ Phân Giải Y",
+        "yResolutionDesc": "Độ phân giải dọc tính bằng DPI.",
+        "resolutionUnit": "Đơn Vị Độ Phân Giải",
+        "resolutionUnitDesc": "Đơn vị cho các phép đo độ phân giải.",
+        "exposureBias": "Độ Lệch Phơi Sáng",
+        "exposureBiasDesc": "Giá trị bù phơi sáng.",
+        "brightnessValue": "Giá Trị Độ Sáng",
+        "brightnessValueDesc": "Giá trị độ sáng được tính toán.",
+        "focalLength35mm": "Tiêu Cự (tương đương 35mm)",
+        "focalLength35mmDesc": "Tiêu cự tương đương 35mm.",
+        "focalPlaneXResolution": "Độ Phân Giải X Mặt Phẳng Tiêu Cự",
+        "focalPlaneXResolutionDesc": "Độ phân giải ngang của mặt phẳng tiêu cự.",
+        "focalPlaneYResolution": "Độ Phân Giải Y Mặt Phẳng Tiêu Cự",
+        "focalPlaneYResolutionDesc": "Độ phân giải dọc của mặt phẳng tiêu cự.",
+        "focalPlaneResolutionUnit": "Đơn Vị Độ Phân Giải Mặt Phẳng Tiêu Cự",
+        "focalPlaneResolutionUnitDesc": "Đơn vị cho độ phân giải mặt phẳng tiêu cự.",
+        "lightSource": "Nguồn Sáng",
+        "lightSourceDesc": "Loại nguồn sáng khi chụp ảnh.",
+        "contrast": "Độ Tương Phản",
+        "contrastDesc": "Cài đặt độ tương phản máy ảnh.",
+        "saturation": "Độ Bão Hòa",
+        "saturationDesc": "Cài đặt độ bão hòa máy ảnh.",
+        "sharpness": "Độ Sắc Nét",
+        "sharpnessDesc": "Cài đặt độ sắc nét máy ảnh.",
+        "fileSource": "Nguồn Tệp",
+        "fileSourceDesc": "Nguồn của tệp ảnh.",
+        "sceneType": "Loại Cảnh",
+        "sceneTypeDesc": "Loại cảnh được chụp.",
+        "sceneCaptureType": "Loại Bắt Cảnh",
+        "sceneCaptureTypeDesc": "Cách cảnh được bắt (tiêu chuẩn, chân dung, phong cảnh, v.v.).",
+        "digitalZoomRatio": "Tỷ Lệ Thu Phóng Số",
+        "digitalZoomRatioDesc": "Tỷ lệ phóng to thu kỹ thuật số.",
+        "latitude": "Vĩ Độ",
+        "latitudeDesc": "Tọa độ vĩ độ GPS.",
+        "longitude": "Kinh Độ",
+        "longitudeDesc": "Tọa độ kinh độ GPS.",
+        "altitude": "Độ Cao",
+        "altitudeDesc": "Độ cao GPS tính bằng mét.",
+        "timestamp": "Dấu Thời Gian",
+        "timestampDesc": "Dấu thời gian GPS khi ảnh được chụp.",
+        "address": "Địa Chỉ",
+        "addressDesc": "Địa chỉ đảo ngược từ tọa độ GPS.",
+        "dominantColors": "Màu Chủ Đạo",
+        "dominantColorsDesc": "Màu xuất hiện thường xuyên nhất trong ảnh."
+      }
+    },
+    "faqs": {
+      "title": "Câu Hỏi Thường Gặp",
+      "questions": [
+        {
+          "question": "Công Cụ Kiểm Tra Kích Thước Ảnh này có thực sự miễn phí không?",
+          "answer": "Có, hoàn toàn miễn phí. ImageSizeFinder.com cung cấp phân tích ảnh không giới hạn không có phí ẩn hay yêu cầu đăng ký."
+        },
+        {
+          "question": "Ảnh của tôi có được tải lên máy chủ của bạn không?",
+          "answer": "Không. Tất cả phân tích chạy cục bộ trong trình duyệt của bạn. Ảnh của bạn không bao giờ rời khỏi thiết bị, đảm bảo quyền riêng tư và bảo mật hoàn toàn."
+        },
+        {
+          "question": "Những định dạng ảnh nào được hỗ trợ?",
+          "answer": "Metadata đầy đủ: JPEG, TIFF, PNG, WebP, HEIC, AVIF. Thông tin cơ bản: GIF, BMP, SVG, RAW, PSD, ICO và nhiều hơn nữa. Chúng tôi hỗ trợ hầu như tất cả định dạng ảnh bao gồm cả tệp RAW máy ảnh chuyên nghiệp."
+        },
+        {
+          "question": "Tôi có thể xuất kết quả sang CSV hoặc JSON không?",
+          "answer": "Có. Sử dụng nút Xuất để tải xuống kết quả của bạn dưới dạng CSV hoặc JSON để báo cáo, lưu trữ hoặc xử lý thêm."
+        },
+        {
+          "question": "Tôi có thể dán ảnh trực tiếp không?",
+          "answer": "Có! Chỉ cần sao chép bất kỳ ảnh nào và sử dụng Cmd+V (Mac) hoặc Ctrl+V (Windows) để dán trực tiếp vào trình phân tích. Ảnh sẽ được xử lý ngay lập tức mà không cần lưu tệp."
+        },
+        {
+          "question": "Xử lý hàng loạt hoạt động như thế nào?",
+          "answer": "Công cụ kiểm tra kích thước ảnh này có tính năng quản lý phiên thông minh. Khi bạn tải lên ảnh mới, chúng sẽ tự động được thêm vào phiên hiện tại của bạn mà không xóa kết quả trước đó"
+        },
+        {
+          "question": "Có giới hạn số lượng ảnh tôi có thể phân tích không?",
+          "answer": "Không có giới hạn. Phân tích bao nhiêu ảnh tùy thích, bất cứ khi nào bạn cần. Công cụ của chúng tôi hoàn toàn miễn phí không có giới hạn sử dụng hay giới hạn ẩn."
+        },
+        {
+          "question": "Tôi có cần tạo tài khoản không?",
+          "answer": "Không cần tài khoản. Chỉ cần truy cập trang web và bắt đầu sử dụng công cụ ngay lập tức. Không đăng ký, không đăng nhập, không phiền phức."
+        },
+        {
+          "question": "Những trình duyệt nào được hỗ trợ?",
+          "answer": "Công Cụ Kiểm Tra Kích Thước Ảnh hoạt động trên tất cả trình duyệt hiện đại bao gồm Chrome, Firefox, Safari và Edge. Để có trải nghiệm tốt nhất, chúng tôi khuyên bạn nên sử dụng phiên bản mới nhất của trình duyệt ưa thích của bạn."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Sẵn sàng phân tích ảnh của bạn?",
+      "description": "Tải ảnh lên ngay bây giờ để nhận dữ liệu kích thước, dung lượng, EXIF, GPS và màu sắc ngay lập tức — tất cả được xử lý cục bộ để bảo mật.",
+      "primary": "Tải Ảnh Lên",
+      "secondary": "Xem Tham Chiếu Trường"
+    }
+  },
+  "common": {
+    "yes": "Có",
+    "no": "Không",
+    "collapseDetails": "Thu gọn chi tiết",
+    "expandDetails": "Mở rộng chi tiết",
+    "collapse": "Thu gọn",
+    "expand": "Mở rộng"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "Công Cụ Tìm Kích Thước Ảnh",
+      "aiImageDetector": "Công Cụ Phát Hiện Ảnh AI",
+      "features": "Tính Năng",
+      "fieldReference": "Tham Chiếu Trường",
+      "faq": "Câu Hỏi Thường Gặp"
+    },
+    "ariaLabels": {
+      "openMenu": "Mở menu",
+      "closeMenu": "Đóng menu"
+    }
+  },
+  "Footer": {
+    "tagline": "Công Cụ Phân Tích Ảnh Trực Tuyến Miễn Phí",
+    "description": "Công Cụ Kiểm Tra Kích Thước Ảnh là công cụ miễn phí để kiểm tra kích thước ảnh, dung lượng, DPI/kích thước in, metadata EXIF, GPS và bảng màu. Công Cụ Kiểm Tra Kích Thước Ảnh xử lý mọi thứ cục bộ trong trình duyệt của bạn để bảo mật hoàn toàn. Hỗ trợ tất cả định dạng ảnh bao gồm JPEG, PNG, WebP, SVG, v.v.",
+    "sections": {
+      "features": "Tính Năng",
+      "support": "Hỗ Trợ"
+    },
+    "links": {
+      "privacyPolicy": "Chính Sách Quyền Riêng Tư",
+      "termsOfService": "Điều Khoản Dịch Vụ",
+      "imageMetadataViewer": "Trình Xem Metadata Ảnh",
+      "bulkImageProcessing": "Xử Lý Ảnh Số Lượng Lớn",
+      "exportToCsvJson": "Xuất sang CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "detect": {
+      "analyzing": "Đang Phát Hiện...",
+      "button": "Phát Hiện Nội Dung AI",
+      "detectAll": "Phát Hiện Tất Cả Hình Ảnh",
+      "detectSingle": "Phát Hiện Hình Ảnh Này"
+    },
+    "disclaimer": {
+      "content": "Việc phát hiện hiện tại dựa trên phân tích siêu dữ liệu IPTC để tìm các dấu hiệu công cụ AI. Không phải tất cả các công cụ AI đều nhúng dấu hiệu vào hình ảnh, và kết quả chỉ mang tính tham khảo.",
+      "title": "Thông Báo Quan Trọng"
+    },
+    "errors": {
+      "detectionFailed": "Phát hiện không thành công",
+      "invalidFile": "Vui lòng tải lên một tệp hình ảnh hợp lệ"
+    },
+    "faq": {
+      "a1": "Phát hiện hình ảnh AI là một công nghệ phân tích siêu dữ liệu hình ảnh và các dấu hiệu nhúng để xác định xem một hình ảnh có được tạo ra bởi các công cụ AI hay không.",
+      "a2": "Công cụ của chúng tôi dựa trên phát hiện trường Credit siêu dữ liệu IPTC. Nó có độ chính xác cao cho các hình ảnh được tạo bởi AI với các dấu hiệu phù hợp. Tuy nhiên, không phải tất cả các công cụ AI đều nhúng dấu hiệu vào hình ảnh.",
+      "a3": "Không. Tất cả việc phát hiện diễn ra tại chỗ trong trình duyệt của bạn. Hình ảnh của bạn không bao giờ rời khỏi thiết bị của bạn, đảm bảo sự riêng tư hoàn toàn.",
+      "a4": "Hỗ trợ tất cả các định dạng hình ảnh có siêu dữ liệu, bao gồm JPEG, PNG, WebP, HEIC, TIFF và nhiều hơn nữa.",
+      "q1": "Phát hiện hình ảnh AI là gì?",
+      "q2": "Độ chính xác của việc phát hiện như thế nào?",
+      "q3": "Hình ảnh của tôi có được tải lên máy chủ không?",
+      "q4": "Các định dạng hình ảnh nào được hỗ trợ?",
+      "title": "Câu Hỏi Thường Gặp"
+    },
+    "features": {
+      "accurate": {
+        "description": "Phân tích siêu dữ liệu sâu sắc cung cấp phát hiện nội dung AI chính xác với đánh giá độ tin cậy.",
+        "title": "Phát Hiện Chính Xác"
+      },
+      "batch": {
+        "description": "Tải lên nhiều hình ảnh cùng một lúc và phát hiện tất cả chỉ với một cú nhấp chuột để cải thiện hiệu quả.",
+        "title": "Phát Hiện Hàng Loạt"
+      },
+      "formats": {
+        "description": "Hỗ trợ tất cả các định dạng hình ảnh chính bao gồm JPEG, PNG, WebP, HEIC, AVIF và nhiều hơn nữa.",
+        "title": "Hỗ Trợ Định Dạng Rộng Rãi"
+      },
+      "free": {
+        "description": "Không cần đăng ký, không giới hạn sử dụng. Sử dụng bất cứ lúc nào, hoàn toàn miễn phí.",
+        "title": "Hoàn Toàn Miễn Phí"
+      },
+      "privacy": {
+        "description": "Tất cả việc phát hiện diễn ra tại chỗ trong trình duyệt của bạn. Hình ảnh không bao giờ được tải lên bất kỳ máy chủ nào.",
+        "title": "Bảo Mật Riêng Tư"
+      },
+      "simple": {
+        "description": "Giao diện thiết kế trực quan. Chỉ cần kéo và thả để phát hiện - không cần cấu hình phức tạp.",
+        "title": "Dễ Sử Dụng"
+      },
+      "subtitle": "Tại sao nên chọn công cụ phát hiện hình ảnh AI của chúng tôi",
+      "title": "Các Tính Năng Chính"
+    },
+    "hero": {
+      "badge": "Công Cụ Phát Hiện Hình Ảnh",
+      "description": "Phân tích các dấu hiệu siêu dữ liệu hình ảnh để xác định xem ảnh có được tạo ra bởi các công cụ AI hay không. Hỗ trợ phát hiện hàng loạt với sự riêng tư hoàn toàn - tất cả các xử lý diễn ra tại chỗ.",
+      "title": "Phát Hiện Hình Ảnh Được Tạo Bởi AI"
+    },
+    "info": {
+      "description": "Tìm hiểu về công nghệ đứng sau việc phát hiện hình ảnh được tạo bởi AI",
+      "title": "Cách Thức Phát Hiện AI Hoạt Động"
+    },
+    "result": {
+      "aiDetected": "Được Tạo Bởi AI",
+      "high": "Cao",
+      "low": "Thấp",
+      "medium": "Trung Bình",
+      "notAIDetected": "Không Phải AI"
+    },
+    "seoDescription": "Phát hiện hình ảnh được tạo bởi AI bằng cách phân tích siêu dữ liệu. Kiểm tra các dấu hiệu từ Google, Midjourney, DALL-E và nhiều hơn nữa. Công cụ trực tuyến miễn phí với khả năng phát hiện hàng loạt.",
+    "seoKeywords": "công cụ phát hiện hình ảnh AI, phát hiện hình ảnh AI, kiểm tra hình ảnh được tạo bởi AI, xác định ảnh AI",
+    "seoTitle": "Công Cụ Phát Hiện Hình Ảnh AI - Phát Hiện Hình Ảnh Được Tạo Bởi AI",
+    "steps": {
+      "analyze": {
+        "description": "Công cụ đọc siêu dữ liệu IPTC từ hình ảnh để phát hiện các dấu hiệu tạo ra bởi AI và thông tin bản quyền. Hỗ trợ phát hiện hàng loạt chỉ với một cú nhấp chuột.",
+        "title": "Phân Tích Siêu Dữ Liệu"
+      },
+      "results": {
+        "description": "Nhận kết quả phát hiện chi tiết bao gồm việc hình ảnh có được tạo bởi AI hay không và đánh giá độ tin cậy.",
+        "title": "Xem Kết Quả"
+      },
+      "upload": {
+        "description": "Hỗ trợ tải lên một hoặc nhiều hình ảnh. Kéo, nhấp hoặc dán hình ảnh vào công cụ phát hiện.",
+        "title": "Tải Lên Hình Ảnh"
+      }
+    },
+    "technology": {
+      "limitations": {
+        "description": "Việc phát hiện phụ thuộc vào các dấu hiệu siêu dữ liệu nhúng trong hình ảnh. Nếu một công cụ AI không thêm dấu hiệu, hoặc siêu dữ liệu hình ảnh đã bị chỉnh sửa, việc phát hiện sẽ không khả thi.",
+        "note": {
+          "description": "Việc phát hiện watermark kỹ thuật số thực sự (như SynthID) vẫn chưa được tích hợp. Hiện tại chỉ hỗ trợ phát hiện dấu hiệu văn bản rõ ràng.",
+          "title": "Vui Lòng Lưu Ý"
+        },
+        "title": "Giới Hạn Phát Hiện"
+      },
+      "metadata": {
+        "description": "Công cụ này đọc siêu dữ liệu IPTC nhúng trong hình ảnh để phát hiện các dấu hiệu bản quyền công cụ AI (trường Credit).",
+        "status": {
+          "description": "Tính năng này đã được triển khai và có thể phát hiện hình ảnh chứa các dấu hiệu Credit IPTC.",
+          "title": "Hiện Đang Có Sẵn"
+        },
+        "title": "Phân Tích Siêu Dữ Liệu"
+      },
+      "title": "Công Nghệ Phát Hiện"
+    },
+    "tool": {
+      "clearAll": "Xóa Tất Cả",
+      "footerInfo": "Công cụ này phân tích siêu dữ liệu IPTC nhúng trong hình ảnh để phát hiện các dấu hiệu công cụ AI. Việc phát hiện dựa trên phân tích siêu dữ liệu, không phải công nghệ AI để nhận diện nội dung hình ảnh.",
+      "images": "hình ảnh",
+      "subtitle": "Tải lên hình ảnh để kiểm tra các dấu hiệu siêu dữ liệu",
+      "title": "Công Cụ Phát Hiện Siêu Dữ Liệu Hình Ảnh"
+    },
+    "upload": {
+      "addMore": "Thêm Hình Ảnh Khác",
+      "button": "Chọn Hình Ảnh",
+      "description": "Hỗ trợ tải lên một hoặc nhiều hình ảnh",
+      "supportedFormats": "Hỗ trợ JPEG, PNG, WebP, HEIC và nhiều định dạng khác",
+      "title": "Kéo thả hình ảnh vào đây"
+    }
+  }
+}

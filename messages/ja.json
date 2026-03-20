@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "画像サイズチェッカー無料 | 解像度・容量・EXIF・GPS分析オンライン",
+    "seoDescription": "無料オンライン画像サイズチェッカー。解像度、ファイルサイズ、DPI、EXIFメタデータ、GPS位置情報、カラーパレットを一括分析。JPEG、PNG、WebP、HEIC、SVG、RAW対応。プライバシー保護・ブラウザ内処理。",
+    "hero": {
+      "title": "無料のオンライン画像サイズチェッカー",
+      "description": "Image Size Finder は寸法、ファイルサイズ、DPI/印刷サイズ、EXIF、GPS、色をすばやく解析します — すべてローカル処理で安心です。"
+    },
+    "upload": {
+      "dropText": "ここに画像をドロップして解析",
+      "browseFiles": "ファイルを選択",
+      "or": "または",
+      "pasteHint": "Ctrl/Cmd+V で画像を直接貼り付けできます。",
+      "supportedFormats": "Image Size Finder は主要なすべての形式（JPEG、PNG、WebP、HEIC、AVIF、GIF、BMP など）に対応"
+    },
+    "results": {
+      "sortBy": "並び替え",
+      "exportJson": "JSON をエクスポート",
+      "exportCsv": "CSV をエクスポート",
+      "clearAll": "すべてクリア",
+      "removeImage": "画像を削除",
+      "clickToEnlarge": "クリックで拡大",
+      "processing": "Image Size Finder が高度な解析技術で画像を処理中…",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "クリア",
+      "previewUnavailable": "画像プレビューを利用できません",
+      "sort": {
+        "none": "なし",
+        "size": "ファイルサイズ",
+        "width": "幅",
+        "height": "高さ",
+        "name": "ファイル名",
+        "date": "更新日時",
+        "asc": "昇順",
+        "desc": "降順",
+        "order": "順序"
+      }
+    },
+    "imageCard": {
+      "fileSize": "ファイルサイズ:",
+      "fileType": "ファイル形式:",
+      "dimensions": "寸法:",
+      "lastModified": "最終更新:",
+      "technicalDetails": "技術情報",
+      "cameraInfo": "カメラ情報",
+      "gpsInfo": "GPS 情報",
+      "dateTaken": "作成日時",
+      "colors": "色",
+      "colorsPalette": "カラーパレット",
+      "cameraLabel": "カメラ",
+      "maxApertureLabel": "最大絞り",
+      "gpsTimeLabel": "GPS 時刻",
+      "gpsLocationLabel": "位置",
+      "dateInformation": "日付情報"
+    },
+    "categories": {
+      "title": "カテゴリで Image Size Finder を探る",
+      "description": "Image Size Finder は情報を分かりやすいカテゴリに整理し、必要な項目をすばやく見つけられます。",
+      "dimensionsSize": "寸法とサイズ",
+      "dimensionsSizeDesc": "ピクセル幅×高さ、メガピクセル\nファイルサイズと種類\nアスペクト比",
+      "printDpi": "印刷と DPI",
+      "printDpiDesc": "EXIF の DPI（X/Y：ある場合）\n推定印刷サイズ（インチ/センチ）\nピクセル密度と解像度単位",
+      "exifCamera": "EXIF とカメラ",
+      "exifCameraDesc": "カメラのメーカー/モデル、レンズ、ソフトウェア\n絞り、露光時間、ISO、焦点距離\nフラッシュ、露出プログラム、測光方式",
+      "gpsLocation": "GPS と位置",
+      "gpsLocationDesc": "緯度/経度、高度、タイムスタンプ\nリバースジオコーディング住所（GPS がある場合）\nプライバシー重視：ブラウザー内で処理",
+      "colorsProfiles": "色とプロファイル",
+      "colorsProfilesDesc": "支配色と平均色\n色空間と埋め込みプロファイル（ある場合）\nビット深度とアルファ/透過",
+      "bulkExport": "一括とエクスポート",
+      "bulkExportDesc": "一括アップロードを 1 セッションに追加\nCSV と JSON にエクスポート\n個別削除または一括クリア"
+    },
+    "howItWorks": {
+      "title": "Image Size Finder の仕組み",
+      "description": "Image Size Finder は寸法、ファイルサイズ、EXIF、GPS、DPI、色を 3 ステップで解析します。すべての処理はブラウザー内で行われ、プライバシーは万全です。",
+      "step1": "画像をアップロード",
+      "step1Desc": "ドラッグ＆ドロップ、クリックで選択、または Cmd+V で貼り付け。すべての画像形式に対応。",
+      "step2": "即時分析",
+      "step2Desc": "詳細な寸法、ファイルサイズ、EXIF メタデータ、カラーパレットを取得。",
+      "step3": "結果をエクスポート",
+      "step3Desc": "ドキュメント化や後処理のために CSV または JSON へエクスポート。"
+    },
+    "features": {
+      "title": "Image Size Finder – 主な機能",
+      "description": "正確でプライバシー第一の画像解析を必要とする開発者、デザイナー、SEO 担当者向け。",
+      "bulkProcessing": "一括処理",
+      "bulkProcessingDesc": "複数画像を一括で包括的に解析。",
+      "privacyFirst": "プライバシー最優先",
+      "privacyFirstDesc": "Image Size Finder は 100% ブラウザー内で動作。サーバーへアップロードしません。",
+      "exportOptions": "エクスポートオプション",
+      "exportOptionsDesc": "結果を CSV または JSON へ出力してドキュメント化・レポートに活用。",
+      "universalSupport": "幅広い形式対応",
+      "universalSupportDesc": "JPEG、PNG、WebP、TIFF、HEIC、AVIF、GIF、BMP、SVG、RAW、PSD、ICO などに対応。",
+      "comprehensiveData": "網羅的なデータ",
+      "comprehensiveDataDesc": "寸法、ファイルサイズ、DPI、EXIF、GPS、カラーパレットを明らかにします。"
+    },
+    "fieldReference": {
+      "title": "フィールドリファレンス",
+      "description": "このツールが解析・表示できるすべてのフィールドを表で説明します。キーはエクスポートで用いる JSON 構造を反映しています。",
+      "table": {
+        "field": "フィールド",
+        "description": "説明"
+      },
+      "categories": {
+        "basic": "基本",
+        "technical": "技術",
+        "exifCamera": "EXIF とカメラ",
+        "additionalExif": "追加の EXIF（ある場合）",
+        "gps": "GPS",
+        "colors": "色"
+      },
+      "fields": {
+        "fileName": "ファイル名",
+        "fileNameDesc": "ファイルシステム上の元のファイル名。",
+        "fileType": "ファイル形式",
+        "fileTypeDesc": "画像の形式/タイプ（例：JPEG、PNG、WebP など）。",
+        "fileSize": "ファイルサイズ",
+        "fileSizeDesc": "バイト単位のサイズ（人間に読みやすい形式も併記）。",
+        "width": "幅",
+        "widthDesc": "ピクセル単位の幅。",
+        "height": "高さ",
+        "heightDesc": "ピクセル単位の高さ。",
+        "megapixels": "メガピクセル",
+        "megapixelsDesc": "幅×高さから計算される総メガピクセル数。",
+        "lastModified": "最終更新",
+        "lastModifiedDesc": "ファイルシステムの最終更新時刻。",
+        "dateTaken": "作成日時",
+        "dateTakenDesc": "画像が作成された日時（EXIF から取得可能な場合は EXIF、そうでない場合はファイル作成日時）。",
+        "aspectRatio": "アスペクト比",
+        "aspectRatioDesc": "幅と高さの比（例：16:9、4:3、1:1）。",
+        "colorSpace": "色空間",
+        "colorSpaceDesc": "画像で使用される色空間（例：sRGB、Adobe RGB）。",
+        "bitDepth": "ビット深度",
+        "bitDepthDesc": "各色チャンネル当たりのビット数（8‑bit、16‑bit など）。",
+        "compression": "圧縮",
+        "compressionDesc": "使用された圧縮方式（例：JPEG、LZW、RLE）。",
+        "hasAlphaChannel": "アルファチャンネル",
+        "hasAlphaChannelDesc": "透過のためのアルファチャンネルがあるか。",
+        "hasTransparency": "透過を含む",
+        "hasTransparencyDesc": "透過ピクセルを含むか。",
+        "animated": "アニメーション",
+        "animatedDesc": "GIF のようにアニメーション画像かどうか。",
+        "frameCount": "フレーム数",
+        "frameCountDesc": "アニメーション画像のフレーム数。",
+        "duration": "再生時間",
+        "durationDesc": "アニメーションの長さ（秒）。",
+        "dpi": "DPI",
+        "dpiDesc": "1 インチ当たりのドット数 — 印刷解像度。",
+        "xyResolution": "X/Y 解像度",
+        "xyResolutionDesc": "水平方向と垂直方向の DPI。",
+        "pixelDensity": "ピクセル密度",
+        "pixelDensityDesc": "単位当たりのピクセル数。",
+        "totalPixels": "総ピクセル数",
+        "totalPixelsDesc": "総ピクセル数（幅×高さ）。",
+        "imageMegapixels": "画像メガピクセル",
+        "imageMegapixelsDesc": "メガピクセル表記の画像サイズ（総ピクセル/1,000,000）。",
+        "averageColor": "平均色",
+        "averageColorDesc": "全ピクセルの平均 RGB 値。",
+        "cameraMake": "カメラメーカー",
+        "cameraMakeDesc": "カメラの製造元（例：Canon、Nikon、Sony）。",
+        "cameraModel": "カメラモデル",
+        "cameraModelDesc": "具体的なモデル名。",
+        "lens": "レンズ",
+        "lensDesc": "レンズのモデルと仕様。",
+        "aperture": "絞り",
+        "apertureDesc": "レンズの絞り値（f 値）。",
+        "exposureTime": "露光時間",
+        "exposureTimeDesc": "シャッターが開いていた時間（例：1/250 秒）。",
+        "shutterSpeed": "シャッタースピード",
+        "shutterSpeedDesc": "露光時間の逆数としての設定。",
+        "iso": "ISO",
+        "isoDesc": "ISO 感度設定。",
+        "focalLength": "焦点距離",
+        "focalLengthDesc": "ミリメートル単位の焦点距離。",
+        "flashFired": "フラッシュ",
+        "flashFiredDesc": "フラッシュが発光したか。",
+        "flashDescription": "フラッシュ詳細",
+        "flashDescriptionDesc": "詳細なフラッシュモードと設定。",
+        "whiteBalance": "ホワイトバランス",
+        "whiteBalanceDesc": "使用されたホワイトバランス。",
+        "exposureMode": "露出モード",
+        "exposureModeDesc": "カメラの露出モード（オート、マニュアル等）。",
+        "exposureProgram": "露出プログラム",
+        "exposureProgramDesc": "露出計算に使用されたプログラム。",
+        "meteringMode": "測光方式",
+        "meteringModeDesc": "カメラの測光方法。",
+        "orientation": "向き",
+        "orientationDesc": "画像の向き（1 = 通常、3 = 180° 回転 など）。",
+        "software": "ソフトウェア",
+        "softwareDesc": "画像の作成/編集に使用したソフト。",
+        "artist": "作者",
+        "artistDesc": "アーティストまたは写真家の名前。",
+        "creator": "作成者",
+        "creatorDesc": "画像の作成者。",
+        "copyright": "著作権",
+        "copyrightDesc": "著作権情報。",
+        "digitalSourceFileType": "デジタルソースファイルタイプ",
+        "digitalSourceFileTypeDesc": "画像を作成したデジタルソースのタイプを示します（例：AI生成の場合は trainedAlgorithmicMedia）。",
+        "digitalSourceType": "デジタルソースタイプ",
+        "digitalSourceTypeDesc": "デジタルソースのタイプ（例：algorithmicMedia、compositeWithTrainedAlgorithmicMedia）。",
+        "credit": "出典",
+        "creditDesc": "画像の出典または帰属情報（例：'Made with Google AI'）。",
+        "description": "説明",
+        "descriptionDesc": "画像の説明またはキャプション。",
+        "colorSpaceExif": "色空間（EXIF）",
+        "colorSpaceExifDesc": "EXIF メタデータの色空間情報。",
+        "colorProfile": "カラープロファイル",
+        "colorProfileDesc": "埋め込みカラープロファイル情報。",
+        "xResolution": "X 解像度",
+        "xResolutionDesc": "水平方向の DPI。",
+        "yResolution": "Y 解像度",
+        "yResolutionDesc": "垂直方向の DPI。",
+        "resolutionUnit": "解像度の単位",
+        "resolutionUnitDesc": "解像度の計測単位。",
+        "exposureBias": "露出補正",
+        "exposureBiasDesc": "露出補正値。",
+        "brightnessValue": "明るさ値",
+        "brightnessValueDesc": "計算された明るさの値。",
+        "focalLength35mm": "焦点距離（35mm 換算）",
+        "focalLength35mmDesc": "35mm 換算での焦点距離。",
+        "focalPlaneXResolution": "焦平面 X 解像度",
+        "focalPlaneXResolutionDesc": "焦平面の水平方向解像度。",
+        "focalPlaneYResolution": "焦平面 Y 解像度",
+        "focalPlaneYResolutionDesc": "焦平面の垂直方向解像度。",
+        "focalPlaneResolutionUnit": "焦平面解像度の単位",
+        "focalPlaneResolutionUnitDesc": "焦平面解像度の単位。",
+        "lightSource": "光源",
+        "lightSourceDesc": "撮影時の光源の種類。",
+        "contrast": "コントラスト",
+        "contrastDesc": "カメラのコントラスト設定。",
+        "saturation": "彩度",
+        "saturationDesc": "カメラの彩度設定。",
+        "sharpness": "シャープネス",
+        "sharpnessDesc": "カメラのシャープネス設定。",
+        "fileSource": "ファイル由来",
+        "fileSourceDesc": "画像ファイルの由来。",
+        "sceneType": "シーンタイプ",
+        "sceneTypeDesc": "撮影したシーンの種類。",
+        "sceneCaptureType": "シーンキャプチャタイプ",
+        "sceneCaptureTypeDesc": "標準、ポートレート、風景など、どのように撮影されたか。",
+        "digitalZoomRatio": "デジタルズーム比",
+        "digitalZoomRatioDesc": "デジタルズームの倍率。",
+        "latitude": "緯度",
+        "latitudeDesc": "GPS の緯度座標。",
+        "longitude": "経度",
+        "longitudeDesc": "GPS の経度座標。",
+        "altitude": "高度",
+        "altitudeDesc": "GPS の高度（m）。",
+        "timestamp": "タイムスタンプ",
+        "timestampDesc": "撮影時の GPS タイムスタンプ。",
+        "address": "住所",
+        "addressDesc": "GPS 座標からの逆ジオコーディング住所。",
+        "dominantColors": "支配色",
+        "dominantColorsDesc": "画像で最も頻出する色。"
+      }
+    },
+    "faqs": {
+      "title": "よくある質問",
+      "questions": [
+        {
+          "question": "この Image Size Finder は本当に無料ですか？",
+          "answer": "はい、完全に無料です。ImageSizeFinder.com は隠れた料金や登録なしで無制限の画像解析を提供します。"
+        },
+        {
+          "question": "画像はサーバーにアップロードされますか？",
+          "answer": "いいえ。解析はすべてブラウザー内で実行されます。画像が端末の外に出ることはなく、プライバシーとセキュリティは万全です。"
+        },
+        {
+          "question": "対応している画像形式は？",
+          "answer": "完全メタデータ：JPEG、TIFF、PNG、WebP、HEIC、AVIF。基本情報：GIF、BMP、SVG、RAW、PSD、ICO など。プロ向けカメラの RAW も幅広く対応。"
+        },
+        {
+          "question": "結果を CSV や JSON に出力できますか？",
+          "answer": "はい。エクスポートボタンから CSV または JSON としてダウンロードできます。レポートやドキュメント化、後処理に便利です。"
+        },
+        {
+          "question": "画像を直接貼り付けられますか？",
+          "answer": "はい！任意の画像をコピーして、Cmd+V（Mac）または Ctrl+V（Windows）で解析画面に直接貼り付けるだけ。保存不要で即時処理します。"
+        },
+        {
+          "question": "一括処理はどのように動作しますか？",
+          "answer": "本ツールはセッションを賢く管理します。新しい画像は既存の結果を消さずに、現在のセッションへ自動的に追加されます"
+        },
+        {
+          "question": "解析できる画像数に制限はありますか？",
+          "answer": "制限はありません。必要なだけ、いつでも解析できます。使用制限や隠れた上限はありません。"
+        },
+        {
+          "question": "アカウント作成は必要ですか？",
+          "answer": "いいえ。サイトへアクセスすればすぐに利用できます。登録やログインは不要です。"
+        },
+        {
+          "question": "対応ブラウザーは？",
+          "answer": "Chrome、Firefox、Safari、Edge など、主要なモダンブラウザーで動作します。最新バージョンの利用を推奨します。"
+        }
+      ]
+    },
+    "cta": {
+      "title": "画像の解析を始めましょう",
+      "description": "今すぐ画像をアップロードして、寸法、ファイルサイズ、EXIF、GPS、色データを即時取得 — すべてローカル処理。",
+      "primary": "画像をアップロード",
+      "secondary": "フィールドリファレンスを見る"
+    }
+  },
+  "common": {
+    "yes": "はい",
+    "no": "いいえ",
+    "collapseDetails": "詳細を折りたたむ",
+    "expandDetails": "詳細を展開",
+    "collapse": "折りたたむ",
+    "expand": "展開"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "画像サイズファインダー",
+      "aiImageDetector": "AI画像検出器",
+      "features": "機能",
+      "fieldReference": "フィールドリファレンス",
+      "faq": "FAQ"
+    },
+    "ariaLabels": {
+      "openMenu": "メニューを開く",
+      "closeMenu": "メニューを閉じる"
+    }
+  },
+  "Footer": {
+    "tagline": "無料のオンライン画像解析ツール",
+    "description": "Image Size Finder は、画像の寸法、ファイルサイズ、DPI/印刷サイズ、EXIF、GPS、カラーパレットを確認できる無料ツールです。処理はすべてブラウザー内で行い、プライバシーを最大限に保護。JPEG、PNG、WebP、SVG などあらゆる形式に対応。",
+    "sections": {
+      "features": "機能",
+      "support": "サポート"
+    },
+    "links": {
+      "privacyPolicy": "プライバシーポリシー",
+      "termsOfService": "利用規約",
+      "imageMetadataViewer": "画像メタデータビューア",
+      "bulkImageProcessing": "一括画像処理",
+      "exportToCsvJson": "CSV/JSON にエクスポート"
+    }
+  },
+  "AIDetector": {
+    "detect": {
+      "analyzing": "検出中...",
+      "button": "AIコンテンツを検出",
+      "detectAll": "すべての画像を検出",
+      "detectSingle": "この画像を検出"
+    },
+    "disclaimer": {
+      "content": "現在の検出は、AIツールマーカーのためのIPTCメタデータ分析に基づいています。すべてのAIツールが画像にマーカーを埋め込むわけではなく、結果は参考用です。",
+      "title": "重要なお知らせ"
+    },
+    "errors": {
+      "detectionFailed": "検出に失敗しました",
+      "invalidFile": "有効な画像ファイルをアップロードしてください"
+    },
+    "faq": {
+      "a1": "AI画像検出は、画像のメタデータと埋め込まれたマーカーを分析して、画像がAIツールによって作成されたかどうかを特定する技術です。",
+      "a2": "私たちのツールはIPTCメタデータのクレジットフィールド検出に基づいています。適切なマーカーがあるAI生成画像に対して高い精度を持っています。ただし、すべてのAIツールが画像にマーカーを埋め込むわけではありません。",
+      "a3": "いいえ。すべての検出はブラウザ内でローカルに行われます。あなたの画像はデバイスを離れることはなく、完全なプライバシーが保証されます。",
+      "a4": "JPEG、PNG、WebP、HEIC、TIFFなど、メタデータを含むすべての画像フォーマットをサポートしています。",
+      "q1": "AI画像検出とは何ですか？",
+      "q2": "検出の精度はどのくらいですか？",
+      "q3": "私の画像はサーバーにアップロードされますか？",
+      "q4": "どの画像フォーマットがサポートされていますか？",
+      "title": "よくある質問"
+    },
+    "features": {
+      "accurate": {
+        "description": "深いメタデータ分析により、正確なAIコンテンツ検出と信頼度評価を提供します。",
+        "title": "正確な検出"
+      },
+      "batch": {
+        "description": "複数の画像を一度にアップロードし、1クリックで全てを検出して効率を向上させます。",
+        "title": "バッチ検出"
+      },
+      "formats": {
+        "description": "JPEG、PNG、WebP、HEIC、AVIFなど、すべての主要な画像フォーマットをサポートします。",
+        "title": "幅広いフォーマットサポート"
+      },
+      "free": {
+        "description": "登録は不要、使用制限もありません。いつでも完全に無料で使用できます。",
+        "title": "完全無料"
+      },
+      "privacy": {
+        "description": "すべての検出はブラウザ内でローカルに行われます。画像はサーバーにアップロードされることはありません。",
+        "title": "プライバシー保護"
+      },
+      "simple": {
+        "description": "直感的なインターフェースデザイン。ドラッグ＆ドロップで検出 - 複雑な設定は不要です。",
+        "title": "使いやすい"
+      },
+      "subtitle": "私たちのAI画像検出ツールを選ぶ理由",
+      "title": "主な機能"
+    },
+    "hero": {
+      "badge": "画像検出ツール",
+      "description": "画像のメタデータマーカーを分析して、写真がAIツールによって作成されたかどうかを特定します。完全なプライバシーを保ちながらバッチ検出をサポート - すべての処理はローカルで行われます。",
+      "title": "AI生成画像を検出"
+    },
+    "info": {
+      "description": "AI生成画像検出の背後にある技術について学びましょう",
+      "title": "AI検出の仕組み"
+    },
+    "result": {
+      "aiDetected": "AI生成",
+      "high": "高",
+      "low": "低",
+      "medium": "中",
+      "notAIDetected": "AIではない"
+    },
+    "seoDescription": "メタデータを分析してAI生成画像を検出します。Google、Midjourney、DALL-Eなどのマーカーをチェック。バッチ検出が可能な無料オンラインツール。",
+    "seoKeywords": "AI画像検出器, AI画像検出, AI生成画像チェッカー, AI写真識別",
+    "seoTitle": "AI画像検出器 - AI生成画像を検出",
+    "steps": {
+      "analyze": {
+        "description": "ツールは画像からIPTCメタデータを読み取り、AI生成マーカーや著作権情報を検出します。ワンクリックでのバッチ検出をサポートします。",
+        "title": "メタデータを分析"
+      },
+      "results": {
+        "description": "画像がAI生成であるかどうか、及び信頼度評価を含む詳細な検出結果を取得します。",
+        "title": "結果を表示"
+      },
+      "upload": {
+        "description": "単一または複数の画像アップロードをサポートします。ドラッグ、クリック、または画像を検出ツールに貼り付けてください。",
+        "title": "画像をアップロード"
+      }
+    },
+    "technology": {
+      "limitations": {
+        "description": "検出は画像に埋め込まれたメタデータマーカーに依存しています。AIツールがマーカーを追加しない場合や、画像メタデータが編集されている場合、検出は不可能です。",
+        "note": {
+          "description": "真のデジタルウォーターマーク検出（SynthIDのような）はまだ統合されていません。現在は明示的なテキストマーカの検出のみをサポートしています。",
+          "title": "ご注意ください"
+        },
+        "title": "検出の制限"
+      },
+      "metadata": {
+        "description": "このツールは、画像に埋め込まれたIPTCメタデータを読み取り、AIツールの著作権マーカー（クレジットフィールド）を検出します。",
+        "status": {
+          "description": "この機能は実装されており、IPTCクレジットマーカーを含む画像を検出できます。",
+          "title": "現在利用可能"
+        },
+        "title": "メタデータ分析"
+      },
+      "title": "検出技術"
+    },
+    "tool": {
+      "clearAll": "すべてクリア",
+      "footerInfo": "このツールは、画像に埋め込まれたIPTCメタデータを分析してAIツールマーカーを検出します。検出はメタデータ分析に基づいており、画像コンテンツ認識のためのAI技術ではありません。",
+      "images": "画像",
+      "subtitle": "メタデータマーカーを確認するために画像をアップロード",
+      "title": "画像メタデータ検出器"
+    },
+    "upload": {
+      "addMore": "さらに画像を追加",
+      "button": "画像を選択",
+      "description": "単一または複数の画像アップロードをサポート",
+      "supportedFormats": "JPEG、PNG、WebP、HEICなどをサポート",
+      "title": "ここに画像をドロップ"
+    }
+  }
+}

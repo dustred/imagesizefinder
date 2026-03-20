@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "Saiz Imej PERCUMA | Semak resolusi, saiz, EXIF, GPS online",
+    "seoDescription": "Alat semak saiz imej online percuma. Analisis resolusi, saiz fail, DPI, metadata EXIF, lokasi GPS, palet warna. Sokongan JPEG, PNG, WebP, HEIC, SVG, RAW. Privasi - pemprosesan tempatan.",
+    "hero": {
+      "title": "Pencari Saiz Imej Dalam Talian Percuma",
+      "description": "Pencari Saiz Imej menganalisis dimensi, saiz fail, DPI/saiz cetakan, EXIF, GPS dan warna dengan cepat — semuanya diproses secara tempatan untuk privasi."
+    },
+    "upload": {
+      "dropText": "Letakkan imej di sini untuk dianalisis",
+      "browseFiles": "Semak Fail",
+      "or": "atau",
+      "pasteHint": "atau gunakan Ctrl/Cmd+V untuk menampal imej secara terus.",
+      "supportedFormats": "Pencari Saiz Imej menyokong semua format utama (JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP, dll.)"
+    },
+    "results": {
+      "sortBy": "Susun mengikut",
+      "exportJson": "Eksport JSON",
+      "exportCsv": "Eksport CSV",
+      "clearAll": "Kosongkan Semua",
+      "removeImage": "Buang imej",
+      "clickToEnlarge": "Klik untuk besarkan",
+      "processing": "Pencari Saiz Imej sedang memproses imej dengan teknologi analisis lanjutan...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "Kosongkan",
+      "previewUnavailable": "Pratonton imej tidak tersedia",
+      "sort": {
+        "none": "Tiada",
+        "size": "Saiz Fail",
+        "width": "Lebar",
+        "height": "Tinggi",
+        "name": "Nama Fail",
+        "date": "Tarikh Diubah Suai",
+        "asc": "ASC",
+        "desc": "DESC",
+        "order": "Susunan"
+      }
+    },
+    "imageCard": {
+      "fileSize": "Saiz Fail:",
+      "fileType": "Jenis Fail:",
+      "dimensions": "Dimensi:",
+      "lastModified": "Terakhir Diubah Suai:",
+      "technicalDetails": "Butiran Teknikal",
+      "cameraInfo": "Maklumat Kamera",
+      "gpsInfo": "Maklumat GPS",
+      "dateTaken": "Masa Penciptaan",
+      "colors": "Warna",
+      "colorsPalette": "Palet Warna",
+      "cameraLabel": "Kamera",
+      "maxApertureLabel": "Bukaan Maksimum",
+      "gpsTimeLabel": "Masa GPS",
+      "gpsLocationLabel": "Lokasi",
+      "dateInformation": "Maklumat Tarikh"
+    },
+    "categories": {
+      "title": "Terokai Pencari Saiz Imej mengikut Kategori",
+      "description": "Pencari Saiz Imej mengatur maklumat kepada kategori yang jelas supaya anda dapat mencari apa yang anda perlukan dengan cepat.",
+      "dimensionsSize": "Dimensi & Saiz",
+      "dimensionsSizeDesc": "Lebar × tinggi piksel, megapiksel\\nSaiz fail dan jenis\\nNisbah aspek",
+      "printDpi": "Cetakan & DPI",
+      "printDpiDesc": "DPI (X/Y) dari EXIF apabila tersedia\\nSaiz cetakan anggaran dalam inci dan sentimeter\\nKetumpatan piksel dan unit resolusi",
+      "exifCamera": "EXIF & Kamera",
+      "exifCameraDesc": "Pengeluar/model kamera, kanta, perisian\\nBukaan, masa dedahan, ISO, panjang fokus\\nFlash, program dedahan, mod meter",
+      "gpsLocation": "GPS & Lokasi",
+      "gpsLocationDesc": "Latitud/Longitud, ketinggian, cap masa\\nAlamat terbalik-geokod (apabila GPS wujud)\\nMesra privasi: diproses dalam pelayar",
+      "colorsProfiles": "Warna & Profil",
+      "colorsProfilesDesc": "Warna dominan dan warna purata\\nRuang warna dan profil terbenam (apabila ada)\\nKedalaman bit dan alfa/legap",
+      "bulkExport": "Pukal & Eksport",
+      "bulkExportDesc": "Tambah muat naik pukal ke satu sesi\\nEksport ke CSV dan JSON\\nBuang hasil tunggal atau kosongkan semua"
+    },
+    "howItWorks": {
+      "title": "Bagaimana Pencari Saiz Imej Berfungsi",
+      "description": "Pencari Saiz Imej menganalisis dimensi, saiz fail, EXIF, GPS, DPI dan warna dalam tiga langkah mudah. Semua pemprosesan berlaku secara tempatan dalam pelayar anda untuk privasi lengkap.",
+      "step1": "Muat Naik Imej",
+      "step1Desc": "Seret dan lepaskan, klik untuk menyemak, atau gunakan Cmd+V untuk menampal. Semua format imej disokong.",
+      "step2": "Analisis Segera",
+      "step2Desc": "Dapatkan dimensi terperinci, saiz fail, metadata EXIF, dan palet warna.",
+      "step3": "Eksport Hasil",
+      "step3Desc": "Eksport ke CSV atau JSON untuk dokumentasi atau pemprosesan lanjut."
+    },
+    "features": {
+      "title": "Pencari Saiz Imej – Ciri Utama",
+      "description": "Dibina untuk pembangun, pereka dan profesional SEO yang memerlukan analisis imej yang tepat dan mengutamakan privasi.",
+      "bulkProcessing": "Pemprosesan Pukal",
+      "bulkProcessingDesc": "Pencari Saiz Imej membolehkan anda memproses berbilang imej secara pukal dengan analisis yang komprehensif.",
+      "privacyFirst": "Privasi Pertama",
+      "privacyFirstDesc": "Pencari Saiz Imej berjalan 100% secara tempatan dalam pelayar anda. Tiada muat naik pelayan.",
+      "exportOptions": "Pilihan Eksport",
+      "exportOptionsDesc": "Eksport hasil Pencari Saiz Imej ke CSV atau JSON untuk dokumentasi dan pelaporan.",
+      "universalSupport": "Sokongan Format Universal",
+      "universalSupportDesc": "Pencari Saiz Imej menyokong JPEG, PNG, WebP, TIFF, HEIC, AVIF, GIF, BMP, SVG, RAW, PSD, ICO, dan banyak lagi.",
+      "comprehensiveData": "Data Komprehensif",
+      "comprehensiveDataDesc": "Pencari Saiz Imej mendedahkan dimensi, saiz fail, DPI, metadata EXIF, GPS dan palet warna."
+    },
+    "fieldReference": {
+      "title": "Rujukan Medan",
+      "description": "Jadual berikut menerangkan semua medan yang alat ini boleh huraikan dan paparkan. Kunci mencerminkan struktur JSON yang digunakan dalam eksport.",
+      "table": {
+        "field": "Medan",
+        "description": "Penerangan"
+      },
+      "categories": {
+        "basic": "Asas",
+        "technical": "Teknikal",
+        "exifCamera": "EXIF & Kamera",
+        "additionalExif": "EXIF Tambahan (apabila tersedia)",
+        "gps": "GPS",
+        "colors": "Warna"
+      },
+      "fields": {
+        "fileName": "Nama Fail",
+        "fileNameDesc": "Nama fail asal dari sistem fail.",
+        "fileType": "Jenis Fail",
+        "fileTypeDesc": "Format/jenis imej (contohnya, JPEG, PNG, WebP, dll.).",
+        "fileSize": "Saiz Fail",
+        "fileSizeDesc": "Saiz fail dalam bait dengan format yang boleh dibaca manusia.",
+        "width": "Lebar",
+        "widthDesc": "Lebar imej dalam piksel.",
+        "height": "Tinggi",
+        "heightDesc": "Tinggi imej dalam piksel.",
+        "megapixels": "Megapiksel",
+        "megapixelsDesc": "Jumlah megapiksel dikira dari lebar × tinggi.",
+        "lastModified": "Terakhir Diubah Suai",
+        "lastModifiedDesc": "Cap masa terakhir diubah suai sistem fail.",
+        "dateTaken": "Masa Penciptaan",
+        "dateTakenDesc": "Bila imej dibuat (daripada EXIF jika ada, jika tidak masa penciptaan fail).",
+        "aspectRatio": "Nisbah Aspek",
+        "aspectRatioDesc": "Nisbah lebar kepada tinggi (contohnya, 16:9, 4:3, 1:1).",
+        "colorSpace": "Ruang Warna",
+        "colorSpaceDesc": "Ruang warna yang digunakan oleh imej (contohnya, sRGB, Adobe RGB).",
+        "bitDepth": "Kedalaman Bit",
+        "bitDepthDesc": "Bilangan bit setiap saluran warna (8-bit, 16-bit, dll.).",
+        "compression": "Mampatan",
+        "compressionDesc": "Algoritma mampatan yang digunakan (contohnya, JPEG, LZW, RLE).",
+        "hasAlphaChannel": "Mempunyai Saluran Alfa",
+        "hasAlphaChannelDesc": "Sama ada imej mempunyai saluran alfa untuk kelegapan.",
+        "hasTransparency": "Mempunyai Kelegapan",
+        "hasTransparencyDesc": "Sama ada imej mengandungi piksel legap.",
+        "animated": "Animasi",
+        "animatedDesc": "Sama ada imej dianimasikan (seperti GIF).",
+        "frameCount": "Kiraan Bingkai",
+        "frameCountDesc": "Bilangan bingkai dalam imej beranimasi.",
+        "duration": "Tempoh",
+        "durationDesc": "Tempoh animasi dalam saat.",
+        "dpi": "DPI",
+        "dpiDesc": "Titik setiap inci - resolusi cetakan.",
+        "xyResolution": "Resolusi X/Y",
+        "xyResolutionDesc": "Resolusi mendatar dan menegak dalam DPI.",
+        "pixelDensity": "Ketumpatan Piksel",
+        "pixelDensityDesc": "Piksel setiap unit pengukuran.",
+        "totalPixels": "Jumlah Piksel",
+        "totalPixelsDesc": "Jumlah piksel (lebar × tinggi).",
+        "imageMegapixels": "Megapiksel Imej",
+        "imageMegapixelsDesc": "Saiz imej dalam megapiksel (jumlah piksel / 1,000,000).",
+        "averageColor": "Warna Purata",
+        "averageColorDesc": "Nilai warna RGB purata merentas semua piksel.",
+        "cameraMake": "Pengeluar Kamera",
+        "cameraMakeDesc": "Pengeluar kamera (contohnya, Canon, Nikon, Sony).",
+        "cameraModel": "Model Kamera",
+        "cameraModelDesc": "Nama model kamera tertentu.",
+        "lens": "Kanta",
+        "lensDesc": "Model kanta dan spesifikasi.",
+        "aperture": "Bukaan",
+        "apertureDesc": "Tetapan bukaan kanta (nombor f-stop).",
+        "exposureTime": "Masa Dedahan",
+        "exposureTimeDesc": "Berapa lama pengatup terbuka (contohnya, 1/250s).",
+        "shutterSpeed": "Kelajuan Pengatup",
+        "shutterSpeedDesc": "Tetapan kelajuan pengatup (songsang masa dedahan).",
+        "iso": "ISO",
+        "isoDesc": "Tetapan sensitiviti ISO.",
+        "focalLength": "Panjang Fokus",
+        "focalLengthDesc": "Panjang fokus kanta dalam milimeter.",
+        "flashFired": "Flash Ditembak",
+        "flashFiredDesc": "Sama ada flash dicetuskan.",
+        "flashDescription": "Penerangan Flash",
+        "flashDescriptionDesc": "Mod flash terperinci dan tetapan.",
+        "whiteBalance": "Imbangan Putih",
+        "whiteBalanceDesc": "Tetapan imbangan putih yang digunakan.",
+        "exposureMode": "Mod Dedahan",
+        "exposureModeDesc": "Mod dedahan kamera (auto, manual, dll.).",
+        "exposureProgram": "Program Dedahan",
+        "exposureProgramDesc": "Program kamera yang digunakan untuk pengiraan dedahan.",
+        "meteringMode": "Mod Meter",
+        "meteringModeDesc": "Bagaimana kamera mengukur cahaya.",
+        "orientation": "Orientasi",
+        "orientationDesc": "Orientasi imej (1 = normal, 3 = diputar 180°, dll.).",
+        "software": "Perisian",
+        "softwareDesc": "Perisian yang digunakan untuk mencipta atau mengedit imej.",
+        "artist": "Artis",
+        "artistDesc": "Nama artis atau jurufoto.",
+        "creator": "Pencipta",
+        "creatorDesc": "Pencipta imej.",
+        "copyright": "Hak Cipta",
+        "copyrightDesc": "Maklumat hak cipta.",
+        "digitalSourceFileType": "Jenis Fail Sumber Digital",
+        "digitalSourceFileTypeDesc": "Menunjukkan jenis sumber digital yang menciptakan imej (cth., trainedAlgorithmicMedia untuk AI).",
+        "digitalSourceType": "Jenis Sumber Digital",
+        "digitalSourceTypeDesc": "Jenis sumber digital (cth., algorithmicMedia, compositeWithTrainedAlgorithmicMedia).",
+        "credit": "Sumber",
+        "creditDesc": "Sumber atau atribusi imej (cth., 'Dibuat dengan Google AI').",
+        "description": "Penerangan",
+        "descriptionDesc": "Penerangan imej atau kapsyen.",
+        "colorSpaceExif": "Ruang Warna (EXIF)",
+        "colorSpaceExifDesc": "Maklumat ruang warna dari metadata EXIF.",
+        "colorProfile": "Profil Warna",
+        "colorProfileDesc": "Maklumat profil warna terbenam.",
+        "xResolution": "Resolusi X",
+        "xResolutionDesc": "Resolusi mendatar dalam DPI.",
+        "yResolution": "Resolusi Y",
+        "yResolutionDesc": "Resolusi menegak dalam DPI.",
+        "resolutionUnit": "Unit Resolusi",
+        "resolutionUnitDesc": "Unit untuk pengukuran resolusi.",
+        "exposureBias": "Bias Dedahan",
+        "exposureBiasDesc": "Nilai pampasan dedahan.",
+        "brightnessValue": "Nilai Kecerahan",
+        "brightnessValueDesc": "Nilai kecerahan yang dikira.",
+        "focalLength35mm": "Panjang Fokus (setara 35mm)",
+        "focalLength35mmDesc": "Panjang fokus setara 35mm.",
+        "focalPlaneXResolution": "Resolusi X Satah Fokus",
+        "focalPlaneXResolutionDesc": "Resolusi mendatar satah fokus.",
+        "focalPlaneYResolution": "Resolusi Y Satah Fokus",
+        "focalPlaneYResolutionDesc": "Resolusi menegak satah fokus.",
+        "focalPlaneResolutionUnit": "Unit Resolusi Satah Fokus",
+        "focalPlaneResolutionUnitDesc": "Unit untuk resolusi satah fokus.",
+        "lightSource": "Sumber Cahaya",
+        "lightSourceDesc": "Jenis sumber cahaya apabila gambar diambil.",
+        "contrast": "Kontras",
+        "contrastDesc": "Tetapan kontras kamera.",
+        "saturation": "Penepuan",
+        "saturationDesc": "Tetapan penepuan kamera.",
+        "sharpness": "Ketajaman",
+        "sharpnessDesc": "Tetapan ketajaman kamera.",
+        "fileSource": "Sumber Fail",
+        "fileSourceDesc": "Sumber fail imej.",
+        "sceneType": "Jenis Adegan",
+        "sceneTypeDesc": "Jenis adegan yang difoto.",
+        "sceneCaptureType": "Jenis Penangkapan Adegan",
+        "sceneCaptureTypeDesc": "Bagaimana adegan ditangkap (standard, potret, landskap, dll.).",
+        "digitalZoomRatio": "Nisbah Zum Digital",
+        "digitalZoomRatioDesc": "Nisbah pembesaran zum digital.",
+        "latitude": "Latitud",
+        "latitudeDesc": "Koordinat latitud GPS.",
+        "longitude": "Longitud",
+        "longitudeDesc": "Koordinat longitud GPS.",
+        "altitude": "Ketinggian",
+        "altitudeDesc": "Ketinggian GPS dalam meter.",
+        "timestamp": "Cap Masa",
+        "timestampDesc": "Cap masa GPS apabila gambar diambil.",
+        "address": "Alamat",
+        "addressDesc": "Alamat terbalik-geokod dari koordinat GPS.",
+        "dominantColors": "Warna Dominan",
+        "dominantColorsDesc": "Warna yang paling kerap berlaku dalam imej."
+      }
+    },
+    "faqs": {
+      "title": "Soalan Lazim",
+      "questions": [
+        {
+          "question": "Adakah Pencari Saiz Imej ini benar-benar percuma?",
+          "answer": "Ya, sepenuhnya percuma. ImageSizeFinder.com menawarkan analisis imej tanpa had tanpa yuran tersembunyi atau keperluan pendaftaran."
+        },
+        {
+          "question": "Adakah imej saya dimuat naik ke pelayan anda?",
+          "answer": "Tidak. Semua analisis berjalan secara tempatan dalam pelayar anda. Imej anda tidak akan meninggalkan peranti anda, memastikan privasi dan keselamatan lengkap."
+        },
+        {
+          "question": "Apakah format imej yang disokong?",
+          "answer": "Metadata lengkap: JPEG, TIFF, PNG, WebP, HEIC, AVIF. Maklumat asas: GIF, BMP, SVG, RAW, PSD, ICO, dan banyak lagi. Kami menyokong hampir semua format imej termasuk fail RAW kamera profesional."
+        },
+        {
+          "question": "Bolehkah saya mengeksport hasil ke CSV atau JSON?",
+          "answer": "Ya. Gunakan butang Eksport untuk memuat turun hasil anda sebagai CSV atau JSON untuk pelaporan, dokumentasi, atau pemprosesan lanjut."
+        },
+        {
+          "question": "Bolehkah saya menampal imej secara terus?",
+          "answer": "Ya! Hanya salin sebarang imej dan gunakan Cmd+V (Mac) atau Ctrl+V (Windows) untuk menampalnya terus ke dalam penganalisis. Imej akan diproses dengan segera tanpa perlu menyimpan fail."
+        },
+        {
+          "question": "Bagaimana pemprosesan kumpulan berfungsi?",
+          "answer": "Pencari saiz imej ini mempunyai pengurusan sesi pintar. Apabila anda memuat naik imej baharu, ia akan ditambah secara automatik ke sesi semasa anda tanpa mengosongkan hasil sebelumnya"
+        },
+        {
+          "question": "Adakah terdapat had berapa banyak imej yang boleh saya analisis?",
+          "answer": "Tiada had. Analisis sebanyak mana imej yang anda perlukan, bila-bila masa anda perlukan. Alat kami sepenuhnya percuma tanpa sekatan penggunaan atau had tersembunyi."
+        },
+        {
+          "question": "Adakah saya perlu membuat akaun?",
+          "answer": "Tiada akaun diperlukan. Hanya layari laman web dan mula menggunakan alat ini dengan segera. Tiada pendaftaran, tiada log masuk, tiada masalah."
+        },
+        {
+          "question": "Apakah pelayar yang disokong?",
+          "answer": "Pencari Saiz Imej berfungsi pada semua pelayar moden termasuk Chrome, Firefox, Safari, dan Edge. Untuk pengalaman terbaik, kami mengesyorkan menggunakan versi terkini pelayar pilihan anda."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Sedia untuk menganalisis imej anda?",
+      "description": "Muat naik imej sekarang untuk mendapatkan dimensi, saiz fail, EXIF, GPS dan data warna dengan segera — semuanya diproses secara tempatan untuk privasi.",
+      "primary": "Muat Naik Imej",
+      "secondary": "Lihat Rujukan Medan"
+    }
+  },
+  "common": {
+    "yes": "Ya",
+    "no": "Tidak",
+    "collapseDetails": "Runtuhkan butiran",
+    "expandDetails": "Kembangkan butiran",
+    "collapse": "Runtuhkan",
+    "expand": "Kembangkan"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "Pencari Saiz Imej",
+      "aiImageDetector": "Pengesan Imej AI",
+      "features": "Ciri",
+      "fieldReference": "Rujukan Medan",
+      "faq": "Soalan Lazim"
+    },
+    "ariaLabels": {
+      "openMenu": "Buka menu",
+      "closeMenu": "Tutup menu"
+    }
+  },
+  "Footer": {
+    "tagline": "Alat Analisis Imej Dalam Talian Percuma",
+    "description": "Pencari Saiz Imej adalah alat Pencari Saiz Imej percuma untuk menyemak dimensi imej, saiz fail, DPI/saiz cetakan, metadata EXIF, GPS dan palet warna. Pencari Saiz Imej memproses semuanya secara tempatan dalam pelayar anda untuk privasi lengkap. Menyokong semua format imej termasuk JPEG, PNG, WebP, SVG, dll.",
+    "sections": {
+      "features": "Ciri",
+      "support": "Sokongan"
+    },
+    "links": {
+      "privacyPolicy": "Dasar Privasi",
+      "termsOfService": "Terma Perkhidmatan",
+      "imageMetadataViewer": "Penonton Metadata Imej",
+      "bulkImageProcessing": "Pemprosesan Imej Pukal",
+      "exportToCsvJson": "Eksport ke CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "detect": {
+      "analyzing": "Mengesan...",
+      "button": "Mengesan Kandungan AI",
+      "detectAll": "Mengesan Semua Imej",
+      "detectSingle": "Mengesan Imej Ini"
+    },
+    "disclaimer": {
+      "content": "Pengesanan semasa adalah berdasarkan analisis metadata IPTC untuk penanda alat AI. Tidak semua alat AI menyematkan penanda dalam imej, dan keputusan adalah untuk rujukan sahaja.",
+      "title": "Pemberitahuan Penting"
+    },
+    "errors": {
+      "detectionFailed": "Pengesanan gagal",
+      "invalidFile": "Sila muat naik fail imej yang sah"
+    },
+    "faq": {
+      "a1": "Pengesanan imej AI adalah teknologi yang menganalisis metadata imej dan penanda yang disematkan untuk mengenal pasti sama ada imej dihasilkan oleh alat AI.",
+      "a2": "Alat kami berdasarkan pengesanan ruang Kredit metadata IPTC. Ia mempunyai ketepatan tinggi untuk imej yang dihasilkan oleh AI dengan penanda yang betul. Namun, tidak semua alat AI menyematkan penanda dalam imej.",
+      "a3": "Tidak. Semua pengesanan berlaku secara tempatan di pelayar anda. Imej anda tidak pernah meninggalkan peranti anda, memastikan privasi sepenuhnya.",
+      "a4": "Menyokong semua format imej dengan metadata, termasuk JPEG, PNG, WebP, HEIC, TIFF, dan lebih.",
+      "q1": "Apakah pengesanan imej AI?",
+      "q2": "Seberapa tepat pengesanan ini?",
+      "q3": "Adakah imej saya akan dimuat naik ke pelayan?",
+      "q4": "Format imej apa yang disokong?",
+      "title": "Soalan Lazim"
+    },
+    "features": {
+      "accurate": {
+        "description": "Analisis metadata yang mendalam memberikan pengesanan kandungan AI yang tepat dengan penilaian keyakinan.",
+        "title": "Pengesanan Tepat"
+      },
+      "batch": {
+        "description": "Muat naik banyak imej sekaligus dan mengesannya semua dengan satu klik untuk meningkatkan kecekapan.",
+        "title": "Pengesanan Kelompok"
+      },
+      "formats": {
+        "description": "Menyokong semua format imej utama termasuk JPEG, PNG, WebP, HEIC, AVIF, dan lebih.",
+        "title": "Sokongan Format Luas"
+      },
+      "free": {
+        "description": "Tiada pendaftaran diperlukan, tiada had penggunaan. Gunakan bila-bila masa, sepenuhnya percuma.",
+        "title": "Sepenuhnya Percuma"
+      },
+      "privacy": {
+        "description": "Semua pengesanan berlaku secara tempatan di pelayar anda. Imej tidak pernah dimuat naik ke mana-mana pelayan.",
+        "title": "Privasi Dilindungi"
+      },
+      "simple": {
+        "description": "Reka bentuk antara muka intuitif. Hanya seret dan lepas untuk mengesan - tiada konfigurasi kompleks diperlukan.",
+        "title": "Mudah Digunakan"
+      },
+      "subtitle": "Mengapa memilih alat pengesanan imej AI kami",
+      "title": "Ciri Utama"
+    },
+    "hero": {
+      "badge": "Alat Pengesanan Imej",
+      "description": "Analisis penanda metadata imej untuk mengenal pasti sama ada foto dihasilkan oleh alat AI. Menyokong pengesanan kelompok dengan privasi penuh - semua pemprosesan berlaku secara tempatan.",
+      "title": "Mengesan Imej yang Dihasilkan oleh AI"
+    },
+    "info": {
+      "description": "Ketahui tentang teknologi di sebalik pengesanan imej yang dihasilkan oleh AI",
+      "title": "Bagaimana Pengesanan AI Berfungsi"
+    },
+    "result": {
+      "aiDetected": "Dihasilkan oleh AI",
+      "high": "Tinggi",
+      "low": "Rendah",
+      "medium": "Sederhana",
+      "notAIDetected": "Bukan AI"
+    },
+    "seoDescription": "Mengesan imej yang dihasilkan oleh AI dengan menganalisis metadata. Semak penanda dari Google, Midjourney, DALL-E & lebih. Alat dalam talian percuma dengan pengesanan kelompok.",
+    "seoKeywords": "pengesan imej AI, mengesan imej AI, pemeriksa imej yang dihasilkan oleh AI, mengenal pasti foto AI",
+    "seoTitle": "Pengesan Imej AI - Mengesan Imej yang Dihasilkan oleh AI",
+    "steps": {
+      "analyze": {
+        "description": "Alat ini membaca metadata IPTC dari imej untuk mengesan penanda penghasilan AI dan maklumat hak cipta. Menyokong pengesanan kelompok dengan satu klik.",
+        "title": "Analisis Metadata"
+      },
+      "results": {
+        "description": "Dapatkan keputusan pengesanan terperinci termasuk sama ada imej dihasilkan oleh AI dan penilaian keyakinan.",
+        "title": "Lihat Keputusan"
+      },
+      "upload": {
+        "description": "Menyokong muat naik satu atau banyak imej. Seret, klik, atau tampal imej ke dalam alat pengesanan.",
+        "title": "Muat Naik Imej"
+      }
+    },
+    "technology": {
+      "limitations": {
+        "description": "Pengesanan bergantung kepada penanda metadata yang disematkan dalam imej. Jika alat AI tidak menambah penanda, atau metadata imej telah diedit, pengesanan tidak mungkin.",
+        "note": {
+          "description": "Pengesanan watermark digital sebenar (seperti SynthID) belum diintegrasikan. Kini hanya menyokong pengesanan penanda teks eksplisit.",
+          "title": "Sila Ambil Perhatian"
+        },
+        "title": "Had Pengesanan"
+      },
+      "metadata": {
+        "description": "Alat ini membaca metadata IPTC yang disematkan dalam imej untuk mengesan penanda hak cipta alat AI (ruang Kredit).",
+        "status": {
+          "description": "Ciri ini telah dilaksanakan dan boleh mengesan imej yang mengandungi penanda Kredit IPTC.",
+          "title": "Kini Tersedia"
+        },
+        "title": "Analisis Metadata"
+      },
+      "title": "Teknologi Pengesanan"
+    },
+    "tool": {
+      "clearAll": "Kosongkan Semua",
+      "footerInfo": "Alat ini menganalisis metadata IPTC yang disematkan dalam imej untuk mengesan penanda alat AI. Pengesanan adalah berdasarkan analisis metadata, bukan teknologi AI untuk pengenalan kandungan imej.",
+      "images": "imej",
+      "subtitle": "Muat naik imej untuk memeriksa penanda metadata",
+      "title": "Pengesan Metadata Imej"
+    },
+    "upload": {
+      "addMore": "Tambah Lagi Imej",
+      "button": "Pilih Imej",
+      "description": "Menyokong muat naik satu atau banyak imej",
+      "supportedFormats": "Menyokong JPEG, PNG, WebP, HEIC, dan lebih",
+      "title": "Jatuhkan imej di sini"
+    }
+  }
+}

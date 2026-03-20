@@ -1,0 +1,459 @@
+{
+  "HomePage": {
+    "seoTitle": "Image Size Finder - Free Online Tools",
+    "seoDescription": "Bulk check images dimensions, file size, and various metadata. Supports all formats including JPEG, PNG, WebP, SVG, etc. with complete privacy protection.",
+    "hero": {
+      "title": "Free Image Size Finder Online",
+      "description": "Image Size Finder quickly analyzes dimensions, file size, DPI/print size, EXIF, GPS and colors — all processed locally for privacy."
+    },
+    "upload": {
+      "dropText": "Drop images here to analyze",
+      "browseFiles": "Browse Files",
+      "or": "or",
+      "pasteHint": "or use Ctrl/Cmd+V to paste images directly.",
+      "supportedFormats": "Image Size Finder supports all major formats (JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP, etc.)"
+    },
+    "results": {
+      "sortBy": "Sort by",
+      "exportJson": "Export JSON",
+      "exportCsv": "Export CSV",
+      "clearAll": "Clear All",
+      "removeImage": "Remove image",
+      "clickToEnlarge": "Click to enlarge",
+      "processing": "Image Size Finder is processing images with advanced analysis technology...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "Clear",
+      "previewUnavailable": "Image preview unavailable",
+      "sort": {
+        "none": "None",
+        "size": "File Size",
+        "width": "Width",
+        "height": "Height",
+        "name": "File Name",
+        "date": "Date Modified",
+        "asc": "ASC",
+        "desc": "DESC",
+        "order": "Order"
+      }
+    },
+    "imageCard": {
+      "fileSize": "File Size:",
+      "fileType": "File Type:",
+      "dimensions": "Dimensions:",
+      "lastModified": "Last Modified:",
+      "technicalDetails": "Technical Details",
+      "cameraInfo": "Camera Information",
+      "gpsInfo": "GPS Information",
+      "dateTaken": "Creation Time",
+      "colors": "Colors",
+      "colorsPalette": "Colors Palette",
+      "cameraLabel": "Camera",
+      "maxApertureLabel": "Max Aperture",
+      "gpsTimeLabel": "GPS Time",
+      "gpsLocationLabel": "Location",
+      "dateInformation": "Date Information"
+    },
+    "categories": {
+      "title": "Explore Image Size Finder by Category",
+      "description": "The Image Size Finder organizes information into clear categories so you can quickly find what you need.",
+      "dimensionsSize": "Dimensions & Size",
+      "dimensionsSizeDesc": "Pixel width × height, megapixels\nFile size and type\nAspect ratio",
+      "printDpi": "Print & DPI",
+      "printDpiDesc": "DPI (X/Y) from EXIF when available\nEstimated print size in inches and centimeters\nPixel density and resolution unit",
+      "exifCamera": "EXIF & Camera",
+      "exifCameraDesc": "Camera make/model, lens, software\nAperture, exposure time, ISO, focal length\nFlash, exposure program, metering mode",
+      "gpsLocation": "GPS & Location",
+      "gpsLocationDesc": "Latitude/Longitude, altitude, timestamp\nReverse‑geocoded address (when GPS exists)\nPrivacy‑friendly: processed in the browser",
+      "colorsProfiles": "Colors & Profiles",
+      "colorsProfilesDesc": "Dominant colors and average color\nColor space and embedded profile (when present)\nBit depth and alpha/transparency",
+      "bulkExport": "Bulk & Export",
+      "bulkExportDesc": "Append bulk uploads to one session\nExport to CSV and JSON\nRemove single results or clear all"
+    },
+    "howItWorks": {
+      "title": "How the Image Size Finder Works",
+      "description": "The Image Size Finder analyzes dimensions, file size, EXIF, GPS, DPI and colors in three simple steps. All processing happens locally in your browser for complete privacy.",
+      "step1": "Upload Images",
+      "step1Desc": "Drag and drop, click to browse, or use Cmd+V to paste. All image formats supported.",
+      "step2": "Instant Analysis",
+      "step2Desc": "Get detailed dimensions, file size, EXIF metadata, and color palette.",
+      "step3": "Export Results",
+      "step3Desc": "Export to CSV or JSON for documentation or further processing."
+    },
+    "features": {
+      "title": "Image Size Finder – Key Features",
+      "description": "Built for developers, designers and SEO professionals who need accurate, privacy-first image analysis.",
+      "bulkProcessing": "Bulk Processing",
+      "bulkProcessingDesc": "Image Size Finder lets you process multiple images in bulk with comprehensive analysis.",
+      "privacyFirst": "Privacy First",
+      "privacyFirstDesc": "Image Size Finder runs 100% locally in your browser. No server uploads.",
+      "exportOptions": "Export Options",
+      "exportOptionsDesc": "Export Image Size Finder results to CSV or JSON for documentation and reporting.",
+      "universalSupport": "Universal Format Support",
+      "universalSupportDesc": "Image Size Finder supports JPEG, PNG, WebP, TIFF, HEIC, AVIF, GIF, BMP, SVG, RAW, PSD, ICO, and more.",
+      "comprehensiveData": "Comprehensive Data",
+      "comprehensiveDataDesc": "Image Size Finder reveals dimensions, file size, DPI, EXIF metadata, GPS and color palette."
+    },
+    "fieldReference": {
+      "title": "Field Reference",
+      "description": "The following tables describe all fields that this tool can parse and display. Keys reflect the JSON structure used in exports.",
+      "table": {
+        "field": "Field",
+        "description": "Description"
+      },
+      "categories": {
+        "basic": "Basic",
+        "technical": "Technical",
+        "exifCamera": "EXIF & Camera",
+        "additionalExif": "Additional EXIF (when available)",
+        "gps": "GPS",
+        "colors": "Colors"
+      },
+      "fields": {
+        "fileName": "File Name",
+        "fileNameDesc": "Original file name from the file system.",
+        "fileType": "File Type",
+        "fileTypeDesc": "Image format/type (e.g., JPEG, PNG, WebP, etc.).",
+        "fileSize": "File Size",
+        "fileSizeDesc": "File size in bytes with human-readable format.",
+        "width": "Width",
+        "widthDesc": "Image width in pixels.",
+        "height": "Height",
+        "heightDesc": "Image height in pixels.",
+        "megapixels": "Megapixels",
+        "megapixelsDesc": "Total megapixels calculated from width × height.",
+        "lastModified": "Last Modified",
+        "lastModifiedDesc": "File system last modified timestamp.",
+        "dateTaken": "Creation Time",
+        "dateTakenDesc": "When the image was created (from EXIF if available, otherwise file creation time).",
+        "aspectRatio": "Aspect Ratio",
+        "aspectRatioDesc": "Width to height ratio (e.g., 16:9, 4:3, 1:1).",
+        "colorSpace": "Color Space",
+        "colorSpaceDesc": "Color space used by the image (e.g., sRGB, Adobe RGB).",
+        "bitDepth": "Bit Depth",
+        "bitDepthDesc": "Number of bits per color channel (8-bit, 16-bit, etc.).",
+        "compression": "Compression",
+        "compressionDesc": "Compression algorithm used (e.g., JPEG, LZW, RLE).",
+        "hasAlphaChannel": "Has Alpha Channel",
+        "hasAlphaChannelDesc": "Whether the image has an alpha channel for transparency.",
+        "hasTransparency": "Has Transparency",
+        "hasTransparencyDesc": "Whether the image contains transparent pixels.",
+        "animated": "Animated",
+        "animatedDesc": "Whether the image is animated (like GIF).",
+        "frameCount": "Frame Count",
+        "frameCountDesc": "Number of frames in animated images.",
+        "duration": "Duration",
+        "durationDesc": "Animation duration in seconds.",
+        "dpi": "DPI",
+        "dpiDesc": "Dots per inch - print resolution.",
+        "xyResolution": "X/Y Resolution",
+        "xyResolutionDesc": "Horizontal and vertical resolution in DPI.",
+        "pixelDensity": "Pixel Density",
+        "pixelDensityDesc": "Pixels per unit of measurement.",
+        "totalPixels": "Total Pixels",
+        "totalPixelsDesc": "Total number of pixels (width × height).",
+        "imageMegapixels": "Image Megapixels",
+        "imageMegapixelsDesc": "Image size in megapixels (total pixels / 1,000,000).",
+        "averageColor": "Average Color",
+        "averageColorDesc": "Average RGB color value across all pixels.",
+        "cameraMake": "Camera Make",
+        "cameraMakeDesc": "Camera manufacturer (e.g., Canon, Nikon, Sony).",
+        "cameraModel": "Camera Model",
+        "cameraModelDesc": "Specific camera model name.",
+        "lens": "Lens",
+        "lensDesc": "Lens model and specifications.",
+        "aperture": "Aperture",
+        "apertureDesc": "Lens aperture setting (f-stop number).",
+        "exposureTime": "Exposure Time",
+        "exposureTimeDesc": "How long the shutter was open (e.g., 1/250s).",
+        "shutterSpeed": "Shutter Speed",
+        "shutterSpeedDesc": "Shutter speed setting (reciprocal of exposure time).",
+        "iso": "ISO",
+        "isoDesc": "ISO sensitivity setting.",
+        "focalLength": "Focal Length",
+        "focalLengthDesc": "Lens focal length in millimeters.",
+        "flashFired": "Flash Fired",
+        "flashFiredDesc": "Whether the flash was triggered.",
+        "flashDescription": "Flash Description",
+        "flashDescriptionDesc": "Detailed flash mode and settings.",
+        "whiteBalance": "White Balance",
+        "whiteBalanceDesc": "White balance setting used.",
+        "exposureMode": "Exposure Mode",
+        "exposureModeDesc": "Camera exposure mode (auto, manual, etc.).",
+        "exposureProgram": "Exposure Program",
+        "exposureProgramDesc": "Camera program used for exposure calculation.",
+        "meteringMode": "Metering Mode",
+        "meteringModeDesc": "How the camera measured light.",
+        "orientation": "Orientation",
+        "orientationDesc": "Image orientation (1 = normal, 3 = 180° rotated, etc.).",
+        "software": "Software",
+        "softwareDesc": "Software used to create or edit the image.",
+        "artist": "Artist",
+        "artistDesc": "Artist or photographer name.",
+        "creator": "Creator",
+        "creatorDesc": "Creator of the image.",
+        "copyright": "Copyright",
+        "copyrightDesc": "Copyright information.",
+        "digitalSourceFileType": "Digital Source File Type",
+        "digitalSourceFileTypeDesc": "Indicates the type of digital source that created the image (e.g., trainedAlgorithmicMedia for AI-generated).",
+        "digitalSourceType": "Digital Source Type",
+        "digitalSourceTypeDesc": "Type of digital source (e.g., algorithmicMedia, compositeWithTrainedAlgorithmicMedia).",
+        "credit": "Credit",
+        "creditDesc": "Credit or attribution for the image (e.g., 'Made with Google AI').",
+        "description": "Description",
+        "descriptionDesc": "Image description or caption.",
+        "colorSpaceExif": "Color Space (EXIF)",
+        "colorSpaceExifDesc": "Color space information from EXIF metadata.",
+        "colorProfile": "Color Profile",
+        "colorProfileDesc": "Embedded color profile information.",
+        "xResolution": "X Resolution",
+        "xResolutionDesc": "Horizontal resolution in DPI.",
+        "yResolution": "Y Resolution",
+        "yResolutionDesc": "Vertical resolution in DPI.",
+        "resolutionUnit": "Resolution Unit",
+        "resolutionUnitDesc": "Unit for resolution measurements.",
+        "exposureBias": "Exposure Bias",
+        "exposureBiasDesc": "Exposure compensation value.",
+        "brightnessValue": "Brightness Value",
+        "brightnessValueDesc": "Calculated brightness value.",
+        "focalLength35mm": "Focal Length (35mm equiv.)",
+        "focalLength35mmDesc": "35mm equivalent focal length.",
+        "focalPlaneXResolution": "Focal Plane X Resolution",
+        "focalPlaneXResolutionDesc": "Horizontal resolution of the focal plane.",
+        "focalPlaneYResolution": "Focal Plane Y Resolution",
+        "focalPlaneYResolutionDesc": "Vertical resolution of the focal plane.",
+        "focalPlaneResolutionUnit": "Focal Plane Resolution Unit",
+        "focalPlaneResolutionUnitDesc": "Unit for focal plane resolution.",
+        "lightSource": "Light Source",
+        "lightSourceDesc": "Type of light source when photo was taken.",
+        "contrast": "Contrast",
+        "contrastDesc": "Camera contrast setting.",
+        "saturation": "Saturation",
+        "saturationDesc": "Camera saturation setting.",
+        "sharpness": "Sharpness",
+        "sharpnessDesc": "Camera sharpness setting.",
+        "fileSource": "File Source",
+        "fileSourceDesc": "Source of the image file.",
+        "sceneType": "Scene Type",
+        "sceneTypeDesc": "Type of scene photographed.",
+        "sceneCaptureType": "Scene Capture Type",
+        "sceneCaptureTypeDesc": "How the scene was captured (standard, portrait, landscape, etc.).",
+        "digitalZoomRatio": "Digital Zoom Ratio",
+        "digitalZoomRatioDesc": "Digital zoom magnification ratio.",
+        "latitude": "Latitude",
+        "latitudeDesc": "GPS latitude coordinate.",
+        "longitude": "Longitude",
+        "longitudeDesc": "GPS longitude coordinate.",
+        "altitude": "Altitude",
+        "altitudeDesc": "GPS altitude in meters.",
+        "timestamp": "Timestamp",
+        "timestampDesc": "GPS timestamp when photo was taken.",
+        "address": "Address",
+        "addressDesc": "Reverse-geocoded address from GPS coordinates.",
+        "dominantColors": "Dominant Colors",
+        "dominantColorsDesc": "Most frequently occurring colors in the image."
+      }
+    },
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "questions": [
+        {
+          "question": "Is this Image Size Finder really free?",
+          "answer": "Yes, completely free. ImageSizeFinder.com offers unlimited image analysis with no hidden fees or sign-up requirements."
+        },
+        {
+          "question": "Are my images uploaded to your server?",
+          "answer": "No. All analysis runs locally in your browser. Your images never leave your device, ensuring complete privacy and security."
+        },
+        {
+          "question": "What image formats are supported?",
+          "answer": "Full metadata: JPEG, TIFF, PNG, WebP, HEIC, AVIF. Basic info: GIF, BMP, SVG, RAW, PSD, ICO, and more. We support virtually all image formats including professional camera RAW files."
+        },
+        {
+          "question": "Can I export results to CSV or JSON?",
+          "answer": "Yes. Use the Export buttons to download your results as CSV or JSON for reporting, documentation, or further processing."
+        },
+        {
+          "question": "Can I paste images directly?",
+          "answer": "Yes! Simply copy any image and use Cmd+V (Mac) or Ctrl+V (Windows) to paste it directly into the analyzer. The image will be processed instantly without needing to save files."
+        },
+        {
+          "question": "How does batch processing work?",
+          "answer": "This image size finder features smart session management. When you upload new images, they are automatically added to your current session without clearing previous results"
+        },
+        {
+          "question": "Is there a limit to how many images I can analyze?",
+          "answer": "No limits. Analyze as many images as you need, whenever you need. Our tool is completely free with no usage restrictions or hidden limits."
+        },
+        {
+          "question": "Do I need to create an account?",
+          "answer": "No account required. Just visit the website and start using the tool immediately. No registration, no login, no hassle."
+        },
+        {
+          "question": "What browsers are supported?",
+          "answer": "Image Size Finder works on all modern browsers including Chrome, Firefox, Safari, and Edge. For the best experience, we recommend using the latest version of your preferred browser."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to analyze your images?",
+      "description": "Upload images now to get dimensions, file size, EXIF, GPS and color data instantly — all processed locally for privacy.",
+      "primary": "Upload Images",
+      "secondary": "View Field Reference"
+    }
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "collapseDetails": "Collapse details",
+    "expandDetails": "Expand details",
+    "collapse": "Collapse",
+    "expand": "Expand"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "Image Size Finder",
+      "aiImageDetector": "AI Image Detector"
+    },
+    "ariaLabels": {
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    }
+  },
+  "Footer": {
+    "tagline": "Free Online Image Analysis Tool",
+    "description": "Image Size Finder is a free Image Size Finder tool to check image dimensions, file size, DPI/print size, EXIF metadata, GPS and color palette. Image Size Finder processes everything locally in your browser for complete privacy. Supports all image formats including JPEG, PNG, WebP, SVG, etc.",
+    "sections": {
+      "features": "Features",
+      "support": "Support"
+    },
+    "links": {
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service",
+      "imageMetadataViewer": "Image Metadata Viewer",
+      "bulkImageProcessing": "Bulk Image Processing",
+      "exportToCsvJson": "Export to CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "seoTitle": "AI Image Detector - Detect AI-Generated Images",
+    "seoDescription": "Detect AI-generated images by analyzing metadata. Check for markers from Google, Midjourney, DALL-E & more. Free online tool with batch detection.",
+    "seoKeywords": "AI image detector, detect AI images, AI-generated image checker, identify AI photos",
+    "hero": {
+      "badge": "Image Detection Tool",
+      "title": "Detect AI-Generated Images",
+      "description": "Analyze image metadata markers to identify if photos are created by AI tools. Supports batch detection with complete privacy - all processing happens locally."
+    },
+    "tool": {
+      "title": "Image Metadata Detector",
+      "subtitle": "Upload images to check metadata markers",
+      "images": "images",
+      "clearAll": "Clear All",
+      "footerInfo": "This tool analyzes IPTC metadata embedded in images to detect AI tool markers. Detection is based on metadata analysis, not AI technology for image content recognition."
+    },
+    "upload": {
+      "title": "Drop images here",
+      "description": "Support single or multiple image upload",
+      "button": "Choose Images",
+      "addMore": "Add More Images",
+      "supportedFormats": "Supports JPEG, PNG, WebP, HEIC, and more"
+    },
+    "detect": {
+      "button": "Detect AI Content",
+      "detectAll": "Detect All Images",
+      "detectSingle": "Detect This Image",
+      "analyzing": "Detecting..."
+    },
+    "result": {
+      "aiDetected": "AI Generated",
+      "notAIDetected": "Not AI",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "disclaimer": {
+      "title": "Important Notice",
+      "content": "Current detection is based on IPTC metadata analysis for AI tool markers. Not all AI tools embed markers in images, and results are for reference only."
+    },
+    "errors": {
+      "invalidFile": "Please upload a valid image file",
+      "detectionFailed": "Detection failed"
+    },
+    "info": {
+      "title": "How AI Detection Works",
+      "description": "Learn about the technology behind AI-generated image detection"
+    },
+    "steps": {
+      "upload": {
+        "title": "Upload Images",
+        "description": "Support single or multiple image upload. Drag, click, or paste images into the detection tool."
+      },
+      "analyze": {
+        "title": "Analyze Metadata",
+        "description": "The tool reads IPTC metadata from images to detect AI generation markers and copyright information. Supports one-click batch detection."
+      },
+      "results": {
+        "title": "View Results",
+        "description": "Get detailed detection results including whether the image is AI-generated and confidence assessment."
+      }
+    },
+    "technology": {
+      "title": "Detection Technology",
+      "metadata": {
+        "title": "Metadata Analysis",
+        "description": "This tool reads IPTC metadata embedded in images to detect AI tool copyright markers (Credit field).",
+        "status": {
+          "title": "Currently Available",
+          "description": "This feature is implemented and can detect images containing IPTC Credit markers."
+        }
+      },
+      "limitations": {
+        "title": "Detection Limitations",
+        "description": "Detection relies on metadata markers embedded in images. If an AI tool doesn't add markers, or the image metadata has been edited, detection is not possible.",
+        "note": {
+          "title": "Please Note",
+          "description": "True digital watermark detection (like SynthID) is not yet integrated. Currently only supports explicit text marker detection."
+        }
+      }
+    },
+    "features": {
+      "title": "Key Features",
+      "subtitle": "Why choose our AI image detection tool",
+      "privacy": {
+        "title": "Privacy Protected",
+        "description": "All detection happens locally in your browser. Images are never uploaded to any server."
+      },
+      "batch": {
+        "title": "Batch Detection",
+        "description": "Upload multiple images at once and detect them all with one click for improved efficiency."
+      },
+      "free": {
+        "title": "Completely Free",
+        "description": "No registration required, no usage limits. Use anytime, completely free."
+      },
+      "accurate": {
+        "title": "Accurate Detection",
+        "description": "Deep metadata analysis provides accurate AI content detection with confidence assessment."
+      },
+      "formats": {
+        "title": "Wide Format Support",
+        "description": "Supports all major image formats including JPEG, PNG, WebP, HEIC, AVIF, and more."
+      },
+      "simple": {
+        "title": "Easy to Use",
+        "description": "Intuitive interface design. Just drag and drop to detect - no complex configuration needed."
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "What is AI image detection?",
+      "a1": "AI image detection is a technology that analyzes image metadata and embedded markers to identify if an image was created by AI tools.",
+      "q2": "How accurate is the detection?",
+      "a2": "Our tool is based on IPTC metadata Credit field detection. It has high accuracy for AI-generated images with proper markers. However, not all AI tools embed markers in images.",
+      "q3": "Will my images be uploaded to a server?",
+      "a3": "No. All detection happens locally in your browser. Your images never leave your device, ensuring complete privacy.",
+      "q4": "What image formats are supported?",
+      "a4": "Supports all image formats with metadata, including JPEG, PNG, WebP, HEIC, TIFF, and more."
+    }
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "HomePage": {
+    "seoTitle": "图片尺寸查询免费 | 分辨率·大小·EXIF·GPS在线分析工具",
+    "seoDescription": "免费在线图片尺寸分析工具。批量检查分辨率、文件大小、DPI、EXIF元数据、GPS位置、颜色信息。支持JPEG、PNG、WebP、HEIC、SVG、RAW格式。隐私保护·本地处理。",
+    "hero": {
+      "title": "免费在线图片尺寸查询",
+      "description": "快速分析分辨率、文件大小、DPI/打印尺寸、EXIF、GPS 与颜色信息——全部在本地浏览器完成，隐私无忧。"
+    },
+    "upload": {
+      "dropText": "拖拽图片到此处进行分析",
+      "browseFiles": "选择文件",
+      "or": "或",
+      "pasteHint": "也可使用 Ctrl/Cmd+V 直接粘贴图片。",
+      "supportedFormats": "支持所有主流格式（JPEG、PNG、WebP、HEIC、AVIF、GIF、BMP 等）"
+    },
+    "results": {
+      "sortBy": "排序依据",
+      "exportJson": "导出 JSON",
+      "exportCsv": "导出 CSV",
+      "clearAll": "清空全部",
+      "removeImage": "移除图片",
+      "clickToEnlarge": "点击放大",
+      "processing": "正在使用高级分析技术处理图片…",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "清空",
+      "previewUnavailable": "无法预览图片",
+      "sort": {
+        "none": "无",
+        "size": "文件大小",
+        "width": "宽度",
+        "height": "高度",
+        "name": "文件名",
+        "date": "修改时间",
+        "asc": "升序",
+        "desc": "降序",
+        "order": "顺序"
+      }
+    },
+    "imageCard": {
+      "fileSize": "文件大小:",
+      "fileType": "文件类型:",
+      "dimensions": "尺寸:",
+      "lastModified": "修改时间:",
+      "technicalDetails": "技术细节",
+      "cameraInfo": "相机信息",
+      "gpsInfo": "GPS 信息",
+      "dateTaken": "创建时间",
+      "colors": "颜色",
+      "colorsPalette": "颜色调色板",
+      "cameraLabel": "相机",
+      "maxApertureLabel": "最大光圈",
+      "gpsTimeLabel": "GPS 时间",
+      "gpsLocationLabel": "地址",
+      "dateInformation": "日期与版权信息"
+    },
+    "categories": {
+      "title": "按类别了解 Image Size Finder",
+      "description": "我们将信息按类别组织，方便你快速找到所需内容。",
+      "dimensionsSize": "分辨率与大小",
+      "dimensionsSizeDesc": "像素宽×高与百万像素\n文件大小与类型\n宽高比",
+      "printDpi": "打印与 DPI",
+      "printDpiDesc": "EXIF 中的 DPI（X/Y，若存在）\n按英寸与厘米估算打印尺寸\n像素密度与分辨率单位",
+      "exifCamera": "EXIF 与相机",
+      "exifCameraDesc": "相机品牌/型号、镜头、软件\n光圈、曝光时间、ISO、焦距\n闪光灯、曝光程序、测光模式",
+      "gpsLocation": "GPS 与位置",
+      "gpsLocationDesc": "经纬度、高度、时间戳\n反向地理编码地址（若有 GPS）\n隐私友好：在浏览器本地处理",
+      "colorsProfiles": "颜色与配置文件",
+      "colorsProfilesDesc": "主色调与平均色\n色彩空间与嵌入配置文件（若存在）\n比特深度与透明/Alpha",
+      "bulkExport": "批量与导出",
+      "bulkExportDesc": "多次上传累积在同一会话\n导出 CSV 与 JSON\n可移除单条或一键清空"
+    },
+    "howItWorks": {
+      "title": "工作原理",
+      "description": "三步完成尺寸、文件大小、EXIF、GPS、DPI 与颜色分析。所有处理均在浏览器本地完成。",
+      "step1": "上传图片",
+      "step1Desc": "拖拽、点击或直接粘贴。支持所有图片格式。",
+      "step2": "即时分析",
+      "step2Desc": "获取尺寸、文件大小、EXIF 与颜色等细节。",
+      "step3": "导出结果",
+      "step3Desc": "导出为 CSV 或 JSON 以便记录或后续处理。"
+    },
+    "features": {
+      "title": "核心功能",
+      "description": "为开发者、设计师与 SEO 专业人士提供精准、隐私优先的图片分析。",
+      "bulkProcessing": "批量处理",
+      "bulkProcessingDesc": "可对多张图片进行批量、全面分析。",
+      "privacyFirst": "隐私优先",
+      "privacyFirstDesc": "100% 在浏览器本地运行，不上传服务器。",
+      "exportOptions": "导出选项",
+      "exportOptionsDesc": "将结果导出为 CSV 或 JSON。",
+      "universalSupport": "广泛格式支持",
+      "universalSupportDesc": "支持 JPEG、PNG、WebP、TIFF、HEIC、AVIF、GIF、BMP、SVG、RAW、PSD、ICO 等。",
+      "comprehensiveData": "全面数据",
+      "comprehensiveDataDesc": "展示分辨率、文件大小、DPI、EXIF、GPS 与颜色信息。"
+    },
+    "fieldReference": {
+      "title": "字段参考",
+      "description": "下表列出工具可解析显示的全部字段，键名与导出 JSON 结构一致。",
+      "table": {
+        "field": "字段",
+        "description": "说明"
+      },
+      "categories": {
+        "basic": "基础",
+        "technical": "技术",
+        "exifCamera": "EXIF 与相机",
+        "additionalExif": "更多 EXIF（若存在）",
+        "gps": "GPS",
+        "colors": "颜色"
+      },
+      "fields": {
+        "fileName": "文件名",
+        "fileNameDesc": "来自文件系统的原始文件名。",
+        "fileType": "文件类型",
+        "fileTypeDesc": "图片格式/类型（如 JPEG、PNG、WebP 等）。",
+        "fileSize": "文件大小",
+        "fileSizeDesc": "以字节展示，并附人类可读格式。",
+        "width": "宽度",
+        "widthDesc": "以像素计的宽度。",
+        "height": "高度",
+        "heightDesc": "以像素计的高度。",
+        "megapixels": "百万像素",
+        "megapixelsDesc": "由 宽×高 计算得到的像素总量（百万像素）。",
+        "lastModified": "修改时间",
+        "lastModifiedDesc": "文件系统最后修改时间。",
+        "dateTaken": "创建时间",
+        "dateTakenDesc": "图片的创建时间（如果 EXIF 可用则从 EXIF 获取，否则使用文件创建时间）。",
+        "aspectRatio": "宽高比",
+        "aspectRatioDesc": "宽与高的比例（如 16:9、4:3、1:1）。",
+        "colorSpace": "色彩空间",
+        "colorSpaceDesc": "图片使用的色彩空间（如 sRGB、Adobe RGB）。",
+        "bitDepth": "比特深度",
+        "bitDepthDesc": "每个颜色通道的位数（8-bit、16-bit 等）。",
+        "compression": "压缩",
+        "compressionDesc": "使用的压缩算法（如 JPEG、LZW、RLE）。",
+        "hasAlphaChannel": "包含 Alpha 通道",
+        "hasAlphaChannelDesc": "是否包含用于透明的 Alpha 通道。",
+        "hasTransparency": "包含透明像素",
+        "hasTransparencyDesc": "图片是否包含透明像素。",
+        "animated": "动画",
+        "animatedDesc": "图片是否为动画（如 GIF）。",
+        "frameCount": "帧数",
+        "frameCountDesc": "动画图片的帧数量。",
+        "duration": "时长",
+        "durationDesc": "动画时长（秒）。",
+        "dpi": "DPI",
+        "dpiDesc": "每英寸点数——打印分辨率。",
+        "xyResolution": "X/Y 分辨率",
+        "xyResolutionDesc": "水平与垂直方向的 DPI。",
+        "pixelDensity": "像素密度",
+        "pixelDensityDesc": "每单位的像素数量。",
+        "totalPixels": "总像素",
+        "totalPixelsDesc": "总像素数量（宽×高）。",
+        "imageMegapixels": "图像百万像素",
+        "imageMegapixelsDesc": "以百万像素表示的图像大小（总像素/1,000,000）。",
+        "averageColor": "平均色",
+        "averageColorDesc": "所有像素的平均 RGB 颜色值。",
+        "cameraMake": "相机品牌",
+        "cameraMakeDesc": "相机制造商（如 Canon、Nikon、Sony）。",
+        "cameraModel": "相机型号",
+        "cameraModelDesc": "具体的相机型号。",
+        "lens": "镜头",
+        "lensDesc": "镜头型号及规格。",
+        "aperture": "光圈",
+        "apertureDesc": "镜头光圈值（f 数）。",
+        "exposureTime": "曝光时间",
+        "exposureTimeDesc": "快门开启时长（如 1/250s）。",
+        "shutterSpeed": "快门速度",
+        "shutterSpeedDesc": "快门速度（曝光时间的倒数）。",
+        "iso": "ISO",
+        "isoDesc": "感光度设置。",
+        "focalLength": "焦距",
+        "focalLengthDesc": "以毫米计的焦距。",
+        "flashFired": "闪光灯",
+        "flashFiredDesc": "是否触发闪光灯。",
+        "flashDescription": "闪光灯描述",
+        "flashDescriptionDesc": "更详细的闪光模式与设置。",
+        "whiteBalance": "白平衡",
+        "whiteBalanceDesc": "使用的白平衡设置。",
+        "exposureMode": "曝光模式",
+        "exposureModeDesc": "相机曝光模式（自动、手动等）。",
+        "exposureProgram": "曝光程序",
+        "exposureProgramDesc": "用于曝光计算的程序。",
+        "meteringMode": "测光模式",
+        "meteringModeDesc": "相机测光方式。",
+        "orientation": "方向",
+        "orientationDesc": "图像方向（1=正常、3=旋转180°等）。",
+        "software": "软件",
+        "softwareDesc": "用于创建或编辑图片的软件。",
+        "artist": "作者",
+        "artistDesc": "艺术家或摄影师。",
+        "creator": "创作者",
+        "creatorDesc": "图片的创作者。",
+        "copyright": "版权",
+        "copyrightDesc": "版权信息。",
+        "digitalSourceFileType": "数字源文件类型",
+        "digitalSourceFileTypeDesc": "指示创建图片的数字源类型（例如，AI生成的图片为 trainedAlgorithmicMedia）。",
+        "digitalSourceType": "数字源类型",
+        "digitalSourceTypeDesc": "数字源的类型（例如，algorithmicMedia、compositeWithTrainedAlgorithmicMedia）。",
+        "credit": "出处",
+        "creditDesc": "图片的出处或归属信息（例如，'Made with Google AI'）。",
+        "description": "描述",
+        "descriptionDesc": "图片描述或注释。",
+        "colorSpaceExif": "色彩空间（EXIF）",
+        "colorSpaceExifDesc": "来自 EXIF 的色彩空间信息。",
+        "colorProfile": "色彩配置文件",
+        "colorProfileDesc": "嵌入的色彩配置文件信息。",
+        "xResolution": "水平分辨率",
+        "xResolutionDesc": "水平方向 DPI。",
+        "yResolution": "垂直分辨率",
+        "yResolutionDesc": "垂直方向 DPI。",
+        "resolutionUnit": "分辨率单位",
+        "resolutionUnitDesc": "分辨率的单位。",
+        "exposureBias": "曝光补偿",
+        "exposureBiasDesc": "曝光补偿值。",
+        "brightnessValue": "亮度值",
+        "brightnessValueDesc": "计算得到的亮度值。",
+        "focalLength35mm": "等效 35mm 焦距",
+        "focalLength35mmDesc": "以 35mm 等效表示的焦距。",
+        "focalPlaneXResolution": "像面 X 分辨率",
+        "focalPlaneXResolutionDesc": "像面的水平分辨率。",
+        "focalPlaneYResolution": "像面 Y 分辨率",
+        "focalPlaneYResolutionDesc": "像面的垂直分辨率。",
+        "focalPlaneResolutionUnit": "像面分辨率单位",
+        "focalPlaneResolutionUnitDesc": "像面分辨率的单位。",
+        "lightSource": "光源",
+        "lightSourceDesc": "拍摄时的光源类型。",
+        "contrast": "对比度",
+        "contrastDesc": "相机对比度设置。",
+        "saturation": "饱和度",
+        "saturationDesc": "相机饱和度设置。",
+        "sharpness": "锐度",
+        "sharpnessDesc": "相机锐度设置。",
+        "fileSource": "文件来源",
+        "fileSourceDesc": "图像文件的来源。",
+        "sceneType": "场景类型",
+        "sceneTypeDesc": "拍摄的场景类型。",
+        "sceneCaptureType": "场景捕获类型",
+        "sceneCaptureTypeDesc": "场景的捕获方式（标准、人像、风景等）。",
+        "digitalZoomRatio": "数码变焦比",
+        "digitalZoomRatioDesc": "数码变焦倍率。",
+        "latitude": "纬度",
+        "latitudeDesc": "GPS 纬度坐标。",
+        "longitude": "经度",
+        "longitudeDesc": "GPS 经度坐标。",
+        "altitude": "海拔",
+        "altitudeDesc": "GPS 海拔（米）。",
+        "timestamp": "时间戳",
+        "timestampDesc": "拍摄时的 GPS 时间戳。",
+        "address": "地址",
+        "addressDesc": "基于 GPS 坐标的反向地理编码地址。",
+        "dominantColors": "主色调",
+        "dominantColorsDesc": "图片中最常出现的颜色。"
+      }
+    },
+    "faqs": {
+      "title": "常见问题",
+      "questions": [
+        {
+          "question": "这个图片尺寸查询工具真的免费吗？",
+          "answer": "完全免费。ImageSizeFinder.com 提供不限量分析，无隐藏收费与注册。"
+        },
+        {
+          "question": "我的图片会被上传到你们的服务器吗？",
+          "answer": "不会。所有分析均在你的浏览器本地进行，图片不会离开设备，隐私安全。"
+        },
+        {
+          "question": "支持哪些图片格式？",
+          "answer": "完整元数据：JPEG、TIFF、PNG、WebP、HEIC、AVIF。基础信息：GIF、BMP、SVG、RAW、PSD、ICO 等。也支持专业相机 RAW。"
+        },
+        {
+          "question": "可以导出为 CSV 或 JSON 吗？",
+          "answer": "可以。使用导出按钮即可下载 CSV 或 JSON 结果，便于记录与处理。"
+        },
+        {
+          "question": "可以直接粘贴图片吗？",
+          "answer": "可以！复制任意图片后直接 Ctrl/Cmd+V 粘贴，即刻分析，无需保存到文件。"
+        },
+        {
+          "question": "批量处理如何工作？",
+          "answer": "我们提供智能会话管理。新上传的图片会追加到当前会话，不会清空已有结果；可多次上传累积比较，并支持移除单条或一键清空。"
+        },
+        {
+          "question": "我可以分析的图片数量有上限吗？",
+          "answer": "没有上限。你可以在任何时候按需分析任意数量的图片。我们的工具完全免费，没有使用限制或隐藏上限。"
+        },
+        {
+          "question": "需要创建账户吗？",
+          "answer": "不需要账户。访问网站即可立即使用，无需注册或登录，无任何繁琐步骤。"
+        },
+        {
+          "question": "支持哪些浏览器？",
+          "answer": "适用于所有现代浏览器，包括 Chrome、Firefox、Safari 和 Edge。为获得最佳体验，建议使用你所用浏览器的最新版本。"
+        }
+      ]
+    },
+    "cta": {
+      "title": "开始分析你的图片吧",
+      "description": "立即上传图片，瞬时获取分辨率、文件大小、EXIF、GPS 与颜色信息——全部在本地处理，隐私无忧。",
+      "primary": "上传图片",
+      "secondary": "查看字段参考"
+    }
+  },
+  "common": {
+    "yes": "是",
+    "no": "否",
+    "collapseDetails": "收起详情",
+    "expandDetails": "展开详情",
+    "collapse": "收起",
+    "expand": "展开"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "图片尺寸查询",
+      "aiImageDetector": "AI 图片检测"
+    },
+    "ariaLabels": {
+      "openMenu": "打开菜单",
+      "closeMenu": "关闭菜单"
+    }
+  },
+  "Footer": {
+    "tagline": "免费在线图片分析工具",
+    "description": "免费在线查看图片分辨率、文件大小、DPI/打印尺寸、EXIF、GPS 与颜色。全部在浏览器本地处理，隐私无忧。支持 JPEG、PNG、WebP、SVG 等所有主流格式。",
+    "sections": {
+      "features": "功能",
+      "support": "支持"
+    },
+    "links": {
+      "privacyPolicy": "隐私政策",
+      "termsOfService": "服务条款",
+      "imageMetadataViewer": "图片元数据查看器",
+      "bulkImageProcessing": "批量图片处理",
+      "exportToCsvJson": "导出 CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "seoTitle": "AI图像检测器 - 检测AI生成的图像",
+    "seoDescription": "通过分析元数据检测AI生成的图像。检查来自Google、Midjourney、DALL-E等的标记。免费的在线工具，支持批量检测。",
+    "seoKeywords": "AI图像检测器, 检测AI图像, AI生成图像检查器, 识别AI照片",
+    "hero": {
+      "badge": "图像检测工具",
+      "title": "检测AI生成的图像",
+      "description": "分析图像元数据标记，以识别照片是否由AI工具创建。支持批量检测，完全保护隐私 - 所有处理在本地进行。"
+    },
+    "tool": {
+      "title": "图像元数据检测器",
+      "subtitle": "上传图像以检查元数据标记",
+      "images": "图像",
+      "clearAll": "清除所有",
+      "footerInfo": "该工具分析嵌入图像中的IPTC元数据，以检测AI工具标记。检测基于元数据分析，而非图像内容识别的AI技术。"
+    },
+    "upload": {
+      "title": "将图像拖放到这里",
+      "description": "支持单个或多个图像上传",
+      "button": "选择图像",
+      "addMore": "添加更多图像",
+      "supportedFormats": "支持JPEG、PNG、WebP、HEIC等格式"
+    },
+    "detect": {
+      "button": "检测AI内容",
+      "detectAll": "检测所有图像",
+      "detectSingle": "检测此图像",
+      "analyzing": "正在检测..."
+    },
+    "result": {
+      "aiDetected": "AI生成",
+      "notAIDetected": "非AI",
+      "high": "高",
+      "medium": "中",
+      "low": "低"
+    },
+    "disclaimer": {
+      "title": "重要通知",
+      "content": "当前检测基于IPTC元数据分析以识别AI工具标记。并非所有AI工具在图像中嵌入标记，结果仅供参考。"
+    },
+    "errors": {
+      "invalidFile": "请上传有效的图像文件",
+      "detectionFailed": "检测失败"
+    },
+    "info": {
+      "title": "AI检测如何工作",
+      "description": "了解AI生成图像检测背后的技术"
+    },
+    "steps": {
+      "upload": {
+        "title": "上传图像",
+        "description": "支持单个或多个图像上传。拖动、点击或粘贴图像到检测工具中。"
+      },
+      "analyze": {
+        "title": "分析元数据",
+        "description": "该工具读取图像中的IPTC元数据，以检测AI生成标记和版权信息。支持一键批量检测。"
+      },
+      "results": {
+        "title": "查看结果",
+        "description": "获取详细的检测结果，包括图像是否为AI生成及其置信度评估。"
+      }
+    },
+    "technology": {
+      "title": "检测技术",
+      "metadata": {
+        "title": "元数据分析",
+        "description": "该工具读取嵌入图像中的IPTC元数据，以检测AI工具版权标记（信用字段）。",
+        "status": {
+          "title": "当前可用",
+          "description": "该功能已实现，可以检测包含IPTC信用标记的图像。"
+        }
+      },
+      "limitations": {
+        "title": "检测限制",
+        "description": "检测依赖于嵌入图像中的元数据标记。如果AI工具未添加标记，或图像元数据已被编辑，则无法进行检测。",
+        "note": {
+          "title": "请注意",
+          "description": "真正的数字水印检测（如SynthID）尚未集成。目前仅支持显式文本标记检测。"
+        }
+      }
+    },
+    "features": {
+      "title": "主要特点",
+      "subtitle": "为什么选择我们的AI图像检测工具",
+      "privacy": {
+        "title": "隐私保护",
+        "description": "所有检测在您的浏览器中本地进行。图像从未上传到任何服务器。"
+      },
+      "batch": {
+        "title": "批量检测",
+        "description": "一次上传多个图像，并通过一次点击检测所有图像，提高效率。"
+      },
+      "free": {
+        "title": "完全免费",
+        "description": "无需注册，无使用限制。随时使用，完全免费。"
+      },
+      "accurate": {
+        "title": "准确检测",
+        "description": "深度元数据分析提供准确的AI内容检测及置信度评估。"
+      },
+      "formats": {
+        "title": "广泛的格式支持",
+        "description": "支持所有主要图像格式，包括JPEG、PNG、WebP、HEIC、AVIF等。"
+      },
+      "simple": {
+        "title": "易于使用",
+        "description": "直观的界面设计。只需拖放即可检测 - 无需复杂配置。"
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "q1": "什么是AI图像检测？",
+      "a1": "AI图像检测是一种技术，通过分析图像元数据和嵌入标记来识别图像是否由AI工具创建。",
+      "q2": "检测的准确性如何？",
+      "a2": "我们的工具基于IPTC元数据信用字段检测。对于具有适当标记的AI生成图像，准确性很高。然而，并非所有AI工具在图像中嵌入标记。",
+      "q3": "我的图像会被上传到服务器吗？",
+      "a3": "不会。所有检测在您的浏览器中本地进行。您的图像不会离开您的设备，确保完全隐私。",
+      "q4": "支持哪些图像格式？",
+      "a4": "支持所有带有元数据的图像格式，包括JPEG、PNG、WebP、HEIC、TIFF等。"
+    }
+  }
+}

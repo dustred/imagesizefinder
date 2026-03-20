@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "Afbeelding formaat checker GRATIS | Controleer resolutie, grootte, EXIF, GPS online",
+    "seoDescription": "Gratis online afbeelding formaat checker. Controleer afmetingen, bestandsgrootte, DPI, EXIF metadata, GPS locatie, kleurenpalet. Ondersteuning JPEG, PNG, WebP, HEIC, SVG, RAW. Privacy - lokale verwerking.",
+    "hero": {
+      "title": "Gratis Image Size Finder online",
+      "description": "Image Size Finder analyseert snel afmetingen, bestandsgrootte, DPI/afdruksmaat, EXIF, GPS en kleuren — alles lokaal verwerkt voor privacy."
+    },
+    "upload": {
+      "dropText": "Zet hier afbeeldingen neer om te analyseren",
+      "browseFiles": "Bestanden bladeren",
+      "or": "of",
+      "pasteHint": "of gebruik Ctrl/Cmd+V om afbeeldingen direct te plakken.",
+      "supportedFormats": "Image Size Finder ondersteunt alle gangbare formaten (JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP, enz.)"
+    },
+    "results": {
+      "sortBy": "Sorteren op",
+      "exportJson": "JSON exporteren",
+      "exportCsv": "CSV exporteren",
+      "clearAll": "Alles wissen",
+      "removeImage": "Afbeelding verwijderen",
+      "clickToEnlarge": "Klik om te vergroten",
+      "processing": "Image Size Finder verwerkt afbeeldingen met geavanceerde analysetechnologie...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "Wissen",
+      "previewUnavailable": "Voorbeeld van afbeelding niet beschikbaar",
+      "sort": {
+        "none": "Geen",
+        "size": "Bestandsgrootte",
+        "width": "Breedte",
+        "height": "Hoogte",
+        "name": "Bestandsnaam",
+        "date": "Datum gewijzigd",
+        "asc": "ASC",
+        "desc": "DESC",
+        "order": "Volgorde"
+      }
+    },
+    "imageCard": {
+      "fileSize": "Bestandsgrootte:",
+      "fileType": "Bestandstype:",
+      "dimensions": "Afmetingen:",
+      "lastModified": "Laatst gewijzigd:",
+      "technicalDetails": "Technische details",
+      "cameraInfo": "Camera-informatie",
+      "gpsInfo": "GPS-informatie",
+      "dateTaken": "Aanmaaktijd",
+      "colors": "Kleuren",
+      "colorsPalette": "Kleurenpalet",
+      "cameraLabel": "Camera",
+      "maxApertureLabel": "Max. diafragma",
+      "gpsTimeLabel": "GPS-tijd",
+      "gpsLocationLabel": "Locatie",
+      "dateInformation": "Datuminformatie"
+    },
+    "categories": {
+      "title": "Verken Image Size Finder per categorie",
+      "description": "Image Size Finder ordent informatie in duidelijke categorieën zodat je snel vindt wat je zoekt.",
+      "dimensionsSize": "Afmetingen en grootte",
+      "dimensionsSizeDesc": "Pixelbreedte × -hoogte, megapixels\nBestandsgrootte en -type\nBeeldverhouding",
+      "printDpi": "Afdruk en DPI",
+      "printDpiDesc": "DPI (X/Y) uit EXIF indien beschikbaar\nGeschatte afdruksmaat in inches en centimeters\nPixeldichtheid en resolutie-eenheid",
+      "exifCamera": "EXIF en camera",
+      "exifCameraDesc": "Cameramerk/-model, lens, software\nDiafragma, belichtingstijd, ISO, brandpuntsafstand\nFlits, belichtingsprogramma, meetmethode",
+      "gpsLocation": "GPS en locatie",
+      "gpsLocationDesc": "Breedte-/lengtegraad, hoogte, tijdstempel\nOmgekeerd‑gecodeerd adres (wanneer GPS aanwezig is)\nPrivacyvriendelijk: verwerkt in de browser",
+      "colorsProfiles": "Kleuren en profielen",
+      "colorsProfilesDesc": "Dominante kleuren en gemiddelde kleur\nKleurruimte en ingesloten profiel (indien aanwezig)\nBitdiepte en alfa/transparantie",
+      "bulkExport": "Bulk en export",
+      "bulkExportDesc": "Voeg bulkuploads toe aan één sessie\nExporteer naar CSV en JSON\nVerwijder afzonderlijke resultaten of wis alles"
+    },
+    "howItWorks": {
+      "title": "Hoe Image Size Finder werkt",
+      "description": "Image Size Finder analyseert afmetingen, bestandsgrootte, EXIF, GPS, DPI en kleuren in drie eenvoudige stappen. Alle verwerking gebeurt lokaal in je browser voor volledige privacy.",
+      "step1": "Afbeeldingen uploaden",
+      "step1Desc": "Slepen en neerzetten, klik om te bladeren of gebruik Cmd+V om te plakken. Alle afbeeldingsformaten worden ondersteund.",
+      "step2": "Directe analyse",
+      "step2Desc": "Ontvang gedetailleerde afmetingen, bestandsgrootte, EXIF‑metadata en kleurenpalet.",
+      "step3": "Resultaten exporteren",
+      "step3Desc": "Exporteer naar CSV of JSON voor documentatie of verdere verwerking."
+    },
+    "features": {
+      "title": "Image Size Finder – Belangrijkste functies",
+      "description": "Gemaakt voor ontwikkelaars, ontwerpers en SEO‑professionals die nauwkeurige, privacy‑first beeldanalyse nodig hebben.",
+      "bulkProcessing": "Bulkverwerking",
+      "bulkProcessingDesc": "Image Size Finder laat je meerdere afbeeldingen in bulk verwerken met een uitgebreide analyse.",
+      "privacyFirst": "Privacy eerst",
+      "privacyFirstDesc": "Image Size Finder draait 100% lokaal in je browser. Geen serveruploads.",
+      "exportOptions": "Exportopties",
+      "exportOptionsDesc": "Exporteer resultaten van Image Size Finder naar CSV of JSON voor documentatie en rapportage.",
+      "universalSupport": "Ondersteuning voor universele formaten",
+      "universalSupportDesc": "Image Size Finder ondersteunt JPEG, PNG, WebP, TIFF, HEIC, AVIF, GIF, BMP, SVG, RAW, PSD, ICO en meer.",
+      "comprehensiveData": "Uitgebreide gegevens",
+      "comprehensiveDataDesc": "Image Size Finder toont afmetingen, bestandsgrootte, DPI, EXIF‑metadata, GPS en kleurenpalet."
+    },
+    "fieldReference": {
+      "title": "Veldreferentie",
+      "description": "De onderstaande tabellen beschrijven alle velden die deze tool kan parsen en weergeven. Sleutels weerspiegelen de JSON‑structuur die bij export wordt gebruikt.",
+      "table": {
+        "field": "Veld",
+        "description": "Beschrijving"
+      },
+      "categories": {
+        "basic": "Basis",
+        "technical": "Technisch",
+        "exifCamera": "EXIF en camera",
+        "additionalExif": "Aanvullende EXIF (indien beschikbaar)",
+        "gps": "GPS",
+        "colors": "Kleuren"
+      },
+      "fields": {
+        "fileName": "Bestandsnaam",
+        "fileNameDesc": "Oorspronkelijke bestandsnaam uit het bestandssysteem.",
+        "fileType": "Bestandstype",
+        "fileTypeDesc": "Afbeeldingsformaat/-type (bijv. JPEG, PNG, WebP, enz.).",
+        "fileSize": "Bestandsgrootte",
+        "fileSizeDesc": "Bestandsgrootte in bytes met menselijk leesbaar formaat.",
+        "width": "Breedte",
+        "widthDesc": "Afbeeldingsbreedte in pixels.",
+        "height": "Hoogte",
+        "heightDesc": "Afbeeldingshoogte in pixels.",
+        "megapixels": "Megapixels",
+        "megapixelsDesc": "Totaal aantal megapixels berekend uit breedte × hoogte.",
+        "lastModified": "Laatst gewijzigd",
+        "lastModifiedDesc": "Tijdstempel van laatste wijziging in het bestandssysteem.",
+        "dateTaken": "Aanmaaktijd",
+        "dateTakenDesc": "Wanneer de afbeelding is gemaakt (vanuit EXIF indien beschikbaar, anders aanmaaktijd van bestand).",
+        "aspectRatio": "Beeldverhouding",
+        "aspectRatioDesc": "Verhouding tussen breedte en hoogte (bijv. 16:9, 4:3, 1:1).",
+        "colorSpace": "Kleurruimte",
+        "colorSpaceDesc": "Kleurruimte die door de afbeelding wordt gebruikt (bijv. sRGB, Adobe RGB).",
+        "bitDepth": "Bitdiepte",
+        "bitDepthDesc": "Aantal bits per kleurkanaal (8‑bit, 16‑bit, enz.).",
+        "compression": "Compressie",
+        "compressionDesc": "Gebruikte compressie‑algoritme (bijv. JPEG, LZW, RLE).",
+        "hasAlphaChannel": "Alfakanaal aanwezig",
+        "hasAlphaChannelDesc": "Of de afbeelding een alfakanaal voor transparantie heeft.",
+        "hasTransparency": "Transparantie aanwezig",
+        "hasTransparencyDesc": "Of de afbeelding transparante pixels bevat.",
+        "animated": "Geanimeerd",
+        "animatedDesc": "Of de afbeelding geanimeerd is (zoals GIF).",
+        "frameCount": "Aantal frames",
+        "frameCountDesc": "Aantal frames in geanimeerde afbeeldingen.",
+        "duration": "Duur",
+        "durationDesc": "Duur van de animatie in seconden.",
+        "dpi": "DPI",
+        "dpiDesc": "Dots per inch - afdrukresolutie.",
+        "xyResolution": "X/Y‑resolutie",
+        "xyResolutionDesc": "Horizontale en verticale resolutie in DPI.",
+        "pixelDensity": "Pixeldichtheid",
+        "pixelDensityDesc": "Pixels per maateenheid.",
+        "totalPixels": "Totaal aantal pixels",
+        "totalPixelsDesc": "Totaal aantal pixels (breedte × hoogte).",
+        "imageMegapixels": "Megapixels van afbeelding",
+        "imageMegapixelsDesc": "Afbeeldingsgrootte in megapixels (totaal aantal pixels / 1.000.000).",
+        "averageColor": "Gemiddelde kleur",
+        "averageColorDesc": "Gemiddelde RGB‑kleurwaarde over alle pixels.",
+        "cameraMake": "Cameramerk",
+        "cameraMakeDesc": "Camerafabrikant (bijv. Canon, Nikon, Sony).",
+        "cameraModel": "Cameramodel",
+        "cameraModelDesc": "Specifieke modelnaam van de camera.",
+        "lens": "Lens",
+        "lensDesc": "Lensmodel en specificaties.",
+        "aperture": "Diafragma",
+        "apertureDesc": "Diafragma‑instelling van de lens (f‑stop‑getal).",
+        "exposureTime": "Belichtingstijd",
+        "exposureTimeDesc": "Hoe lang de sluiter open was (bijv. 1/250 s).",
+        "shutterSpeed": "Sluitersnelheid",
+        "shutterSpeedDesc": "Instelling voor sluitersnelheid (reciprook van belichtingstijd).",
+        "iso": "ISO",
+        "isoDesc": "ISO‑gevoeligheidsinstelling.",
+        "focalLength": "Brandpuntsafstand",
+        "focalLengthDesc": "Brandpuntsafstand van de lens in millimeters.",
+        "flashFired": "Flits geactiveerd",
+        "flashFiredDesc": "Of de flits werd geactiveerd.",
+        "flashDescription": "Flitsbeschrijving",
+        "flashDescriptionDesc": "Gedetailleerde flitsmodus en instellingen.",
+        "whiteBalance": "Witbalans",
+        "whiteBalanceDesc": "Gebruikte witbalansinstelling.",
+        "exposureMode": "Belichtingsmodus",
+        "exposureModeDesc": "Belichtingsmodus van de camera (auto, handmatig, enz.).",
+        "exposureProgram": "Belichtingsprogramma",
+        "exposureProgramDesc": "Cameraprogramma gebruikt voor belichtingsberekening.",
+        "meteringMode": "Meetmethode",
+        "meteringModeDesc": "Hoe de camera licht heeft gemeten.",
+        "orientation": "Oriëntatie",
+        "orientationDesc": "Oriëntatie van de afbeelding (1 = normaal, 3 = 180° gedraaid, enz.).",
+        "software": "Software",
+        "softwareDesc": "Software gebruikt om de afbeelding te maken of te bewerken.",
+        "artist": "Artiest",
+        "artistDesc": "Naam van artiest of fotograaf.",
+        "creator": "Maker",
+        "creatorDesc": "Maker van de afbeelding.",
+        "copyright": "Auteursrecht",
+        "copyrightDesc": "Informatie over auteursrecht.",
+        "digitalSourceFileType": "Digitaal Bronbestandstype",
+        "digitalSourceFileTypeDesc": "Geeft het type digitale bron aan dat de afbeelding heeft gemaakt (bijv. trainedAlgorithmicMedia voor AI).",
+        "digitalSourceType": "Digitaal Brontype",
+        "digitalSourceTypeDesc": "Type digitale bron (bijv. algorithmicMedia, compositeWithTrainedAlgorithmicMedia).",
+        "credit": "Bron",
+        "creditDesc": "Bron of toeschrijving voor de afbeelding (bijv. 'Gemaakt met Google AI').",
+        "description": "Beschrijving",
+        "descriptionDesc": "Beschrijving of onderschrift van de afbeelding.",
+        "colorSpaceExif": "Kleurruimte (EXIF)",
+        "colorSpaceExifDesc": "Informatie over de kleurruimte uit EXIF‑metadata.",
+        "colorProfile": "Kleurprofiel",
+        "colorProfileDesc": "Ingesloten kleurprofielinformatie.",
+        "xResolution": "X‑resolutie",
+        "xResolutionDesc": "Horizontale resolutie in DPI.",
+        "yResolution": "Y‑resolutie",
+        "yResolutionDesc": "Verticale resolutie in DPI.",
+        "resolutionUnit": "Resolutie‑eenheid",
+        "resolutionUnitDesc": "Eenheid voor resolutiemetingen.",
+        "exposureBias": "Belichtingscompensatie",
+        "exposureBiasDesc": "Waarde voor belichtingscompensatie.",
+        "brightnessValue": "Helderheidswaarde",
+        "brightnessValueDesc": "Berekende helderheidswaarde.",
+        "focalLength35mm": "Brandpuntsafstand (35mm‑eqv.)",
+        "focalLength35mmDesc": "Brandpuntsafstand equivalent aan 35mm.",
+        "focalPlaneXResolution": "Brandvlak X‑resolutie",
+        "focalPlaneXResolutionDesc": "Horizontale resolutie van het brandvlak.",
+        "focalPlaneYResolution": "Brandvlak Y‑resolutie",
+        "focalPlaneYResolutionDesc": "Verticale resolutie van het brandvlak.",
+        "focalPlaneResolutionUnit": "Resolutie‑eenheid van brandvlak",
+        "focalPlaneResolutionUnitDesc": "Eenheid voor de resolutie van het brandvlak.",
+        "lightSource": "Lichtbron",
+        "lightSourceDesc": "Type lichtbron toen de foto werd genomen.",
+        "contrast": "Contrast",
+        "contrastDesc": "Contrastinstelling van de camera.",
+        "saturation": "Verzadiging",
+        "saturationDesc": "Verzadigingsinstelling van de camera.",
+        "sharpness": "Scherpte",
+        "sharpnessDesc": "Scherpte‑instelling van de camera.",
+        "fileSource": "Bestandsbron",
+        "fileSourceDesc": "Bron van het afbeeldingsbestand.",
+        "sceneType": "Scenetype",
+        "sceneTypeDesc": "Type scène dat is gefotografeerd.",
+        "sceneCaptureType": "Type scèneregistratie",
+        "sceneCaptureTypeDesc": "Hoe de scène is vastgelegd (standaard, portret, landschap, enz.).",
+        "digitalZoomRatio": "Digitale zoomverhouding",
+        "digitalZoomRatioDesc": "Vergrotingsverhouding van digitale zoom.",
+        "latitude": "Breedtegraad",
+        "latitudeDesc": "GPS‑breedtegraadcoördinaat.",
+        "longitude": "Lengtegraad",
+        "longitudeDesc": "GPS‑lengtegraadcoördinaat.",
+        "altitude": "Hoogte",
+        "altitudeDesc": "GPS‑hoogte in meters.",
+        "timestamp": "Tijdstempel",
+        "timestampDesc": "GPS‑tijdstempel toen de foto werd genomen.",
+        "address": "Adres",
+        "addressDesc": "Omgekeerd‑geocodeerd adres op basis van GPS‑coördinaten.",
+        "dominantColors": "Dominante kleuren",
+        "dominantColorsDesc": "Meest voorkomende kleuren in de afbeelding."
+      }
+    },
+    "faqs": {
+      "title": "Veelgestelde vragen",
+      "questions": [
+        {
+          "question": "Is deze Image Size Finder echt gratis?",
+          "answer": "Ja, volledig gratis. ImageSizeFinder.com biedt onbeperkte beeldanalyse zonder verborgen kosten of aanmeldingsvereisten."
+        },
+        {
+          "question": "Worden mijn afbeeldingen naar jullie server geüpload?",
+          "answer": "Nee. Alle analyse draait lokaal in je browser. Je afbeeldingen verlaten je apparaat nooit, wat volledige privacy en veiligheid garandeert."
+        },
+        {
+          "question": "Welke afbeeldingsformaten worden ondersteund?",
+          "answer": "Volledige metadata: JPEG, TIFF, PNG, WebP, HEIC, AVIF. Basisinfo: GIF, BMP, SVG, RAW, PSD, ICO en meer. We ondersteunen vrijwel alle afbeeldingsformaten, inclusief professionele camera‑RAW‑bestanden."
+        },
+        {
+          "question": "Kan ik resultaten exporteren naar CSV of JSON?",
+          "answer": "Ja. Gebruik de knoppen Exporteren om je resultaten te downloaden als CSV of JSON voor rapportage, documentatie of verdere verwerking."
+        },
+        {
+          "question": "Kan ik afbeeldingen direct plakken?",
+          "answer": "Ja! Kopieer eenvoudig een afbeelding en gebruik Cmd+V (Mac) of Ctrl+V (Windows) om deze direct in de analyzer te plakken. De afbeelding wordt meteen verwerkt zonder bestanden te hoeven opslaan."
+        },
+        {
+          "question": "Hoe werkt batchverwerking?",
+          "answer": "Deze image size finder heeft slim sessiebeheer. Wanneer je nieuwe afbeeldingen uploadt, worden deze automatisch aan je huidige sessie toegevoegd zonder eerdere resultaten te wissen."
+        },
+        {
+          "question": "Is er een limiet aan hoeveel afbeeldingen ik kan analyseren?",
+          "answer": "Geen limieten. Analyseer zoveel afbeeldingen als je nodig hebt, wanneer je maar wilt. Onze tool is volledig gratis zonder gebruiksbeperkingen of verborgen limieten."
+        },
+        {
+          "question": "Moet ik een account aanmaken?",
+          "answer": "Geen account vereist. Bezoek gewoon de website en begin direct met het gebruiken van de tool. Geen registratie, geen login, geen gedoe."
+        },
+        {
+          "question": "Welke browsers worden ondersteund?",
+          "answer": "Image Size Finder werkt in alle moderne browsers, waaronder Chrome, Firefox, Safari en Edge. Voor de beste ervaring raden we aan de nieuwste versie van je favoriete browser te gebruiken."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Klaar om je afbeeldingen te analyseren?",
+      "description": "Upload nu afbeeldingen om direct afmetingen, bestandsgrootte, EXIF, GPS en kleurgegevens te krijgen — alles lokaal verwerkt voor privacy.",
+      "primary": "Afbeeldingen uploaden",
+      "secondary": "Veldreferentie bekijken"
+    }
+  },
+  "common": {
+    "yes": "Ja",
+    "no": "Nee",
+    "collapseDetails": "Details samenvouwen",
+    "expandDetails": "Details uitklappen",
+    "collapse": "Samenvouwen",
+    "expand": "Uitklappen"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "Afmeting Zoeken",
+      "aiImageDetector": "AI Afbeelding Detector",
+      "features": "Functies",
+      "fieldReference": "Veldreferentie",
+      "faq": "FAQ"
+    },
+    "ariaLabels": {
+      "openMenu": "Menu openen",
+      "closeMenu": "Menu sluiten"
+    }
+  },
+  "Footer": {
+    "tagline": "Gratis online tool voor beeldanalyse",
+    "description": "Image Size Finder is een gratis tool voor beeldanalyse om afbeeldingsafmetingen, bestandsgrootte, DPI/afdrukgrootte, EXIF‑metadata, GPS en kleurenpalet te controleren. Image Size Finder verwerkt alles lokaal in je browser voor volledige privacy. Ondersteunt alle afbeeldingsformaten, waaronder JPEG, PNG, WebP, SVG, enz.",
+    "sections": {
+      "features": "Functies",
+      "support": "Ondersteuning"
+    },
+    "links": {
+      "privacyPolicy": "Privacybeleid",
+      "termsOfService": "Servicevoorwaarden",
+      "imageMetadataViewer": "Viewer voor afbeeldingsmetadata",
+      "bulkImageProcessing": "Bulkafbeeldingsverwerking",
+      "exportToCsvJson": "Exporteren naar CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "detect": {
+      "analyzing": "Detecteren...",
+      "button": "Detecteer AI Inhoud",
+      "detectAll": "Detecteer Alle Afbeeldingen",
+      "detectSingle": "Detecteer Deze Afbeelding"
+    },
+    "disclaimer": {
+      "content": "Huidige detectie is gebaseerd op IPTC-metadata-analyse voor AI-tool markers. Niet alle AI-tools voegen markers toe aan afbeeldingen, en de resultaten zijn alleen ter referentie.",
+      "title": "Belangrijke Mededeling"
+    },
+    "errors": {
+      "detectionFailed": "Detectie mislukt",
+      "invalidFile": "Upload een geldig afbeeldingsbestand"
+    },
+    "faq": {
+      "a1": "AI afbeelding detectie is een technologie die afbeeldingsmetadata en ingebedde markers analyseert om te identificeren of een afbeelding is gemaakt door AI-tools.",
+      "a2": "Onze tool is gebaseerd op IPTC-metadata Credit-veld detectie. Het heeft een hoge nauwkeurigheid voor AI-gegeneerde afbeeldingen met de juiste markers. Echter, niet alle AI-tools voegen markers toe aan afbeeldingen.",
+      "a3": "Nee. Alle detectie gebeurt lokaal in uw browser. Uw afbeeldingen verlaten nooit uw apparaat, wat volledige privacy garandeert.",
+      "a4": "Ondersteunt alle afbeeldingsformaten met metadata, waaronder JPEG, PNG, WebP, HEIC, TIFF en meer.",
+      "q1": "Wat is AI afbeelding detectie?",
+      "q2": "Hoe nauwkeurig is de detectie?",
+      "q3": "Worden mijn afbeeldingen naar een server geüpload?",
+      "q4": "Welke afbeeldingsformaten worden ondersteund?",
+      "title": "Veelgestelde Vragen"
+    },
+    "features": {
+      "accurate": {
+        "description": "Diepe metadata-analyse biedt nauwkeurige AI-inhouddetectie met vertrouwensbeoordeling.",
+        "title": "Nauwkeurige Detectie"
+      },
+      "batch": {
+        "description": "Upload meerdere afbeeldingen tegelijk en detecteer ze allemaal met één klik voor verbeterde efficiëntie.",
+        "title": "Batchdetectie"
+      },
+      "formats": {
+        "description": "Ondersteunt alle belangrijke afbeeldingsformaten, waaronder JPEG, PNG, WebP, HEIC, AVIF en meer.",
+        "title": "Brede Formaatondersteuning"
+      },
+      "free": {
+        "description": "Geen registratie vereist, geen gebruikslimieten. Gebruik het altijd, volledig gratis.",
+        "title": "Volledig Gratis"
+      },
+      "privacy": {
+        "description": "Alle detectie gebeurt lokaal in uw browser. Afbeeldingen worden nooit naar een server geüpload.",
+        "title": "Privacy Beschermd"
+      },
+      "simple": {
+        "description": "Intuïtief interfaceontwerp. Sleep en laat vallen om te detecteren - geen complexe configuratie nodig.",
+        "title": "Eenvoudig in Gebruik"
+      },
+      "subtitle": "Waarom kiezen voor onze AI afbeelding detectietool",
+      "title": "Belangrijkste Kenmerken"
+    },
+    "hero": {
+      "badge": "Afbeelding Detectie Tool",
+      "description": "Analyseer afbeeldingsmetadata markers om te identificeren of foto's zijn gemaakt door AI-tools. Ondersteunt batchdetectie met volledige privacy - alle verwerking gebeurt lokaal.",
+      "title": "Detecteer AI-gegenereerde Afbeeldingen"
+    },
+    "info": {
+      "description": "Leer over de technologie achter de detectie van AI-gegenereerde afbeeldingen",
+      "title": "Hoe AI Detectie Werkt"
+    },
+    "result": {
+      "aiDetected": "AI Gegeneerd",
+      "high": "Hoog",
+      "low": "Laag",
+      "medium": "Gemiddeld",
+      "notAIDetected": "Geen AI"
+    },
+    "seoDescription": "Detecteer AI-gegenereerde afbeeldingen door metadata te analyseren. Controleer op markers van Google, Midjourney, DALL-E en meer. Gratis online tool met batchdetectie.",
+    "seoKeywords": "AI afbeelding detector, detecteer AI afbeeldingen, AI-gegenereerde afbeelding checker, identificeer AI foto's",
+    "seoTitle": "AI Afbeelding Detector - Detecteer AI-gegenereerde Afbeeldingen",
+    "steps": {
+      "analyze": {
+        "description": "De tool leest IPTC-metadata van afbeeldingen om AI-generatie markers en copyrightinformatie te detecteren. Ondersteunt batchdetectie met één klik.",
+        "title": "Analyseer Metadata"
+      },
+      "results": {
+        "description": "Ontvang gedetailleerde detectieresultaten, inclusief of de afbeelding AI-gegeneerd is en een vertrouwensbeoordeling.",
+        "title": "Bekijk Resultaten"
+      },
+      "upload": {
+        "description": "Ondersteunt upload van enkele of meerdere afbeeldingen. Sleep, klik of plak afbeeldingen in de detectietool.",
+        "title": "Upload Afbeeldingen"
+      }
+    },
+    "technology": {
+      "limitations": {
+        "description": "Detectie is afhankelijk van metadata markers die in afbeeldingen zijn ingebed. Als een AI-tool geen markers toevoegt, of als de afbeeldingsmetadata is bewerkt, is detectie niet mogelijk.",
+        "note": {
+          "description": "Echte digitale watermerkdetectie (zoals SynthID) is nog niet geïntegreerd. Ondersteunt momenteel alleen expliciete tekstmarker detectie.",
+          "title": "Let Op"
+        },
+        "title": "Detectie Beperkingen"
+      },
+      "metadata": {
+        "description": "Deze tool leest IPTC-metadata die in afbeeldingen is ingebed om AI-tool copyright markers (Credit-veld) te detecteren.",
+        "status": {
+          "description": "Deze functie is geïmplementeerd en kan afbeeldingen detecteren die IPTC Credit-markers bevatten.",
+          "title": "Momenteel Beschikbaar"
+        },
+        "title": "Metadata-analyse"
+      },
+      "title": "Detectietechnologie"
+    },
+    "tool": {
+      "clearAll": "Alles Wissen",
+      "footerInfo": "Deze tool analyseert IPTC-metadata die in afbeeldingen is ingebed om AI-tool markers te detecteren. Detectie is gebaseerd op metadata-analyse, niet op AI-technologie voor afbeeldingsinhoudsherkenning.",
+      "images": "afbeeldingen",
+      "subtitle": "Upload afbeeldingen om metadata markers te controleren",
+      "title": "Afbeelding Metadata Detector"
+    },
+    "upload": {
+      "addMore": "Voeg Meer Afbeeldingen Toe",
+      "button": "Kies Afbeeldingen",
+      "description": "Ondersteunt upload van enkele of meerdere afbeeldingen",
+      "supportedFormats": "Ondersteunt JPEG, PNG, WebP, HEIC en meer",
+      "title": "Sleep afbeeldingen hierheen"
+    }
+  }
+}

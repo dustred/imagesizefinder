@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "Image Size Finder - Gratis onlineværktøjer",
+    "seoDescription": "Kontrollér billeders dimensioner, filstørrelse og forskellig metadata i bulk. Understøtter alle formater, herunder JPEG, PNG, WebP, SVG osv., med fuld beskyttelse af privatliv.",
+    "hero": {
+      "title": "Gratis Image Size Finder online",
+      "description": "Image Size Finder analyserer hurtigt dimensioner, filstørrelse, DPI/trykstørrelse, EXIF, GPS og farver — alt behandles lokalt for at beskytte privatlivet."
+    },
+    "upload": {
+      "dropText": "Træk og slip billeder her for at analysere",
+      "browseFiles": "Gennemse filer",
+      "or": "eller",
+      "pasteHint": "eller brug Ctrl/Cmd+V for at indsætte billeder direkte.",
+      "supportedFormats": "Image Size Finder understøtter alle større formater (JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP osv.)"
+    },
+    "results": {
+      "sortBy": "Sorter efter",
+      "exportJson": "Eksporter JSON",
+      "exportCsv": "Eksporter CSV",
+      "clearAll": "Ryd alt",
+      "removeImage": "Fjern billede",
+      "clickToEnlarge": "Klik for at forstørre",
+      "processing": "Image Size Finder behandler billeder med avanceret analyseteknologi...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "Ryd",
+      "previewUnavailable": "Billedforhåndsvisning ikke tilgængelig",
+      "sort": {
+        "none": "Ingen",
+        "size": "Filstørrelse",
+        "width": "Bredde",
+        "height": "Højde",
+        "name": "Filnavn",
+        "date": "Dato ændret",
+        "asc": "ASC",
+        "desc": "DESC",
+        "order": "Rækkefølge"
+      }
+    },
+    "imageCard": {
+      "fileSize": "Filstørrelse:",
+      "fileType": "Filtype:",
+      "dimensions": "Dimensioner:",
+      "lastModified": "Sidst ændret:",
+      "technicalDetails": "Tekniske detaljer",
+      "cameraInfo": "Kamerainformation",
+      "gpsInfo": "GPS-information",
+      "dateTaken": "Oprettelsestidspunkt",
+      "colors": "Farver",
+      "colorsPalette": "Farvepalette",
+      "cameraLabel": "Kamera",
+      "maxApertureLabel": "Maks. blænde",
+      "gpsTimeLabel": "GPS-tid",
+      "gpsLocationLabel": "Placering",
+      "dateInformation": "Datooplysninger"
+    },
+    "categories": {
+      "title": "Udforsk Image Size Finder efter kategori",
+      "description": "Image Size Finder organiserer information i klare kategorier, så du hurtigt kan finde det, du har brug for.",
+      "dimensionsSize": "Dimensioner og størrelse",
+      "dimensionsSizeDesc": "Pixelbredde × højde, megapixel\nFilstørrelse og -type\nFormatforhold",
+      "printDpi": "Print og DPI",
+      "printDpiDesc": "DPI (X/Y) fra EXIF når tilgængelig\nAnslået trykstørrelse i tommer og centimeter\nPixeltæthed og opløsningsenhed",
+      "exifCamera": "EXIF og kamera",
+      "exifCameraDesc": "Kameramærke/-model, objektiv, software\nBlænde, eksponeringstid, ISO, brændvidde\nBlitz, eksponeringsprogram, målemetode",
+      "gpsLocation": "GPS og placering",
+      "gpsLocationDesc": "Bredde-/længdegrad, højde, tidsstempel\nOmvendt geokodet adresse (når GPS findes)\nPrivatlivsvenligt: behandles i browseren",
+      "colorsProfiles": "Farver og profiler",
+      "colorsProfilesDesc": "Dominerende farver og gennemsnitsfarve\nFarverum og indlejret profil (når til stede)\nBitdybde og alfa/gennemsigtighed",
+      "bulkExport": "Bulk og eksport",
+      "bulkExportDesc": "Tilføj bulk-upload til én session\nEksporter til CSV og JSON\nFjern enkelte resultater eller ryd alt"
+    },
+    "howItWorks": {
+      "title": "Sådan fungerer Image Size Finder",
+      "description": "Image Size Finder analyserer dimensioner, filstørrelse, EXIF, GPS, DPI og farver i tre enkle trin. Al behandling foregår lokalt i din browser for fuld beskyttelse af privatlivet.",
+      "step1": "Upload billeder",
+      "step1Desc": "Træk og slip, klik for at gennemse, eller brug Cmd+V til at indsætte. Alle billedformater understøttes.",
+      "step2": "Øjeblikkelig analyse",
+      "step2Desc": "Få detaljerede dimensioner, filstørrelse, EXIF-metadata og farvepalette.",
+      "step3": "Eksporter resultater",
+      "step3Desc": "Eksporter til CSV eller JSON til dokumentation eller videre behandling."
+    },
+    "features": {
+      "title": "Image Size Finder – Nøglefunktioner",
+      "description": "Bygget til udviklere, designere og SEO-fagfolk, der har brug for præcis, privatlivsførst billedanalyse.",
+      "bulkProcessing": "Bulkbehandling",
+      "bulkProcessingDesc": "Image Size Finder lader dig behandle flere billeder i bulk med omfattende analyse.",
+      "privacyFirst": "Privatliv først",
+      "privacyFirstDesc": "Image Size Finder kører 100% lokalt i din browser. Ingen serveruploads.",
+      "exportOptions": "Eksportmuligheder",
+      "exportOptionsDesc": "Eksporter resultater fra Image Size Finder til CSV eller JSON til dokumentation og rapportering.",
+      "universalSupport": "Universel formatunderstøttelse",
+      "universalSupportDesc": "Image Size Finder understøtter JPEG, PNG, WebP, TIFF, HEIC, AVIF, GIF, BMP, SVG, RAW, PSD, ICO og mere.",
+      "comprehensiveData": "Omfattende data",
+      "comprehensiveDataDesc": "Image Size Finder viser dimensioner, filstørrelse, DPI, EXIF-metadata, GPS og farvepalette."
+    },
+    "fieldReference": {
+      "title": "Feltreference",
+      "description": "Følgende tabeller beskriver alle felter, som dette værktøj kan parse og vise. Nøgler afspejler JSON-strukturen, der bruges i eksport.",
+      "table": {
+        "field": "Felt",
+        "description": "Beskrivelse"
+      },
+      "categories": {
+        "basic": "Grundlæggende",
+        "technical": "Teknisk",
+        "exifCamera": "EXIF og kamera",
+        "additionalExif": "Yderligere EXIF (når tilgængelig)",
+        "gps": "GPS",
+        "colors": "Farver"
+      },
+      "fields": {
+        "fileName": "Filnavn",
+        "fileNameDesc": "Originalt filnavn fra filsystemet.",
+        "fileType": "Filtype",
+        "fileTypeDesc": "Billedformat/-type (f.eks. JPEG, PNG, WebP osv.).",
+        "fileSize": "Filstørrelse",
+        "fileSizeDesc": "Filstørrelse i byte med menneskelæseligt format.",
+        "width": "Bredde",
+        "widthDesc": "Billedbredde i pixels.",
+        "height": "Højde",
+        "heightDesc": "Billedhøjde i pixels.",
+        "megapixels": "Megapixel",
+        "megapixelsDesc": "Samlede megapixel beregnet fra bredde × højde.",
+        "lastModified": "Sidst ændret",
+        "lastModifiedDesc": "Seneste ændringstidspunkt fra filsystemet.",
+        "dateTaken": "Oprettelsestidspunkt",
+        "dateTakenDesc": "Hvornår billedet blev oprettet (fra EXIF hvis tilgængeligt, ellers filens oprettelsestidspunkt).",
+        "aspectRatio": "Formatforhold",
+        "aspectRatioDesc": "Forhold mellem bredde og højde (f.eks. 16:9, 4:3, 1:1).",
+        "colorSpace": "Farverum",
+        "colorSpaceDesc": "Farverum brugt af billedet (f.eks. sRGB, Adobe RGB).",
+        "bitDepth": "Bitdybde",
+        "bitDepthDesc": "Antal bit pr. farvekanal (8-bit, 16-bit osv.).",
+        "compression": "Komprimering",
+        "compressionDesc": "Anvendt komprimeringsalgoritme (f.eks. JPEG, LZW, RLE).",
+        "hasAlphaChannel": "Har alphakanal",
+        "hasAlphaChannelDesc": "Om billedet har en alphakanal til gennemsigtighed.",
+        "hasTransparency": "Har gennemsigtighed",
+        "hasTransparencyDesc": "Om billedet indeholder gennemsigtige pixels.",
+        "animated": "Animeret",
+        "animatedDesc": "Om billedet er animeret (som GIF).",
+        "frameCount": "Antal frames",
+        "frameCountDesc": "Antal frames i animerede billeder.",
+        "duration": "Varighed",
+        "durationDesc": "Animationsvarighed i sekunder.",
+        "dpi": "DPI",
+        "dpiDesc": "Dots per inch - printeopløsning.",
+        "xyResolution": "X/Y-opløsning",
+        "xyResolutionDesc": "Vandret og lodret opløsning i DPI.",
+        "pixelDensity": "Pixeltæthed",
+        "pixelDensityDesc": "Pixels pr. måleenhed.",
+        "totalPixels": "Samlede pixels",
+        "totalPixelsDesc": "Samlet antal pixels (bredde × højde).",
+        "imageMegapixels": "Billedets megapixel",
+        "imageMegapixelsDesc": "Billedstørrelse i megapixel (samlede pixels / 1.000.000).",
+        "averageColor": "Gennemsnitsfarve",
+        "averageColorDesc": "Gennemsnitlig RGB-farveværdi på tværs af alle pixels.",
+        "cameraMake": "Kameramærke",
+        "cameraMakeDesc": "Kameraproducent (f.eks. Canon, Nikon, Sony).",
+        "cameraModel": "Kameramodel",
+        "cameraModelDesc": "Specifik modelbetegnelse.",
+        "lens": "Objektiv",
+        "lensDesc": "Objektivmodel og specifikationer.",
+        "aperture": "Blænde",
+        "apertureDesc": "Blændeindstilling (f-stop tal).",
+        "exposureTime": "Eksponeringstid",
+        "exposureTimeDesc": "Hvor længe lukkeren var åben (f.eks. 1/250 s).",
+        "shutterSpeed": "Lukkertid",
+        "shutterSpeedDesc": "Lukkertid (den reciprokke af eksponeringstiden).",
+        "iso": "ISO",
+        "isoDesc": "ISO-følsomhed.",
+        "focalLength": "Brændvidde",
+        "focalLengthDesc": "Objektivets brændvidde i millimeter.",
+        "flashFired": "Blitz udløst",
+        "flashFiredDesc": "Om blitzen blev udløst.",
+        "flashDescription": "Blitzbeskrivelse",
+        "flashDescriptionDesc": "Detaljeret blitztilstand og indstillinger.",
+        "whiteBalance": "Hvidbalance",
+        "whiteBalanceDesc": "Anvendt hvidbalanceindstilling.",
+        "exposureMode": "Eksponeringstilstand",
+        "exposureModeDesc": "Kameraets eksponeringstilstand (auto, manuel osv.).",
+        "exposureProgram": "Eksponeringsprogram",
+        "exposureProgramDesc": "Program brugt til eksponeringsberegning.",
+        "meteringMode": "Målemetode",
+        "meteringModeDesc": "Hvordan kameraet målte lys.",
+        "orientation": "Orientering",
+        "orientationDesc": "Billedorientering (1 = normal, 3 = roteret 180° osv.).",
+        "software": "Software",
+        "softwareDesc": "Software brugt til at oprette eller redigere billedet.",
+        "artist": "Kunstner",
+        "artistDesc": "Kunstner- eller fotografnavn.",
+        "creator": "Ophavsmand",
+        "creatorDesc": "Billedets ophavsmand.",
+        "copyright": "Ophavsret",
+        "copyrightDesc": "Oplysninger om ophavsret.",
+        "digitalSourceFileType": "Digital kildefiltype",
+        "digitalSourceFileTypeDesc": "Angiver typen af digital kilde, der oprettede billedet (f.eks. trainedAlgorithmicMedia til AI).",
+        "digitalSourceType": "Digital kildetype",
+        "digitalSourceTypeDesc": "Type af digital kilde (f.eks. algorithmicMedia, compositeWithTrainedAlgorithmicMedia).",
+        "credit": "Kilde",
+        "creditDesc": "Kilde eller tilskrivning for billedet (f.eks. 'Made with Google AI').",
+        "description": "Beskrivelse",
+        "descriptionDesc": "Billedbeskrivelse eller billedtekst.",
+        "colorSpaceExif": "Farverum (EXIF)",
+        "colorSpaceExifDesc": "Farverumsoplysninger fra EXIF-metadata.",
+        "colorProfile": "Farveprofil",
+        "colorProfileDesc": "Indlejret farveprofiloplysninger.",
+        "xResolution": "X-opløsning",
+        "xResolutionDesc": "Vandret opløsning i DPI.",
+        "yResolution": "Y-opløsning",
+        "yResolutionDesc": "Lodret opløsning i DPI.",
+        "resolutionUnit": "Opløsningsenhed",
+        "resolutionUnitDesc": "Enhed for opløsningsmålinger.",
+        "exposureBias": "Eksponeringskompensation",
+        "exposureBiasDesc": "Værdien for eksponeringskompensation.",
+        "brightnessValue": "Lysstyrkeværdi",
+        "brightnessValueDesc": "Beregnet lysstyrkeværdi.",
+        "focalLength35mm": "Brændvidde (35mm ækviv.)",
+        "focalLength35mmDesc": "35 mm ækvivalent brændvidde.",
+        "focalPlaneXResolution": "Fokalplan X-opløsning",
+        "focalPlaneXResolutionDesc": "Vandret opløsning af fokalplanen.",
+        "focalPlaneYResolution": "Fokalplan Y-opløsning",
+        "focalPlaneYResolutionDesc": "Lodret opløsning af fokalplanen.",
+        "focalPlaneResolutionUnit": "Fokalplan opløsningsenhed",
+        "focalPlaneResolutionUnitDesc": "Enhed for fokalplanens opløsning.",
+        "lightSource": "Lyskilde",
+        "lightSourceDesc": "Type lyskilde, da fotoet blev taget.",
+        "contrast": "Kontrast",
+        "contrastDesc": "Kameraets kontrastindstilling.",
+        "saturation": "Mætning",
+        "saturationDesc": "Kameraets mætningindstilling.",
+        "sharpness": "Skarphed",
+        "sharpnessDesc": "Kameraets skarphedsindstilling.",
+        "fileSource": "Filkilde",
+        "fileSourceDesc": "Billedfilens kilde.",
+        "sceneType": "Scenetype",
+        "sceneTypeDesc": "Typen af scene, der blev fotograferet.",
+        "sceneCaptureType": "Optagelsestype",
+        "sceneCaptureTypeDesc": "Hvordan scenen blev optaget (standard, portræt, landskab osv.).",
+        "digitalZoomRatio": "Digital zoom-forhold",
+        "digitalZoomRatioDesc": "Forstørrelsesforhold for digital zoom.",
+        "latitude": "Breddegrad",
+        "latitudeDesc": "GPS-breddegradskoordinat.",
+        "longitude": "Længdegrad",
+        "longitudeDesc": "GPS-længdegradskoordinat.",
+        "altitude": "Højde",
+        "altitudeDesc": "GPS-højde i meter.",
+        "timestamp": "Tidsstempel",
+        "timestampDesc": "GPS-tidsstempel, da fotoet blev taget.",
+        "address": "Adresse",
+        "addressDesc": "Omvendt-geokodet adresse fra GPS-koordinater.",
+        "dominantColors": "Dominerende farver",
+        "dominantColorsDesc": "De hyppigst forekommende farver i billedet."
+      }
+    },
+    "faqs": {
+      "title": "Ofte stillede spørgsmål",
+      "questions": [
+        {
+          "question": "Er denne Image Size Finder virkelig gratis?",
+          "answer": "Ja, helt gratis. ImageSizeFinder.com tilbyder ubegrænset billedanalyse uden skjulte gebyrer eller krav om tilmelding."
+        },
+        {
+          "question": "Bliver mine billeder uploadet til jeres server?",
+          "answer": "Nej. Al analyse kører lokalt i din browser. Dine billeder forlader aldrig din enhed, hvilket sikrer fuld privatliv og sikkerhed."
+        },
+        {
+          "question": "Hvilke billedformater understøttes?",
+          "answer": "Fuld metadata: JPEG, TIFF, PNG, WebP, HEIC, AVIF. Grundlæggende info: GIF, BMP, SVG, RAW, PSD, ICO og mere. Vi understøtter stort set alle billedformater, inkl. professionelle kamera-RAW-filer."
+        },
+        {
+          "question": "Kan jeg eksportere resultater til CSV eller JSON?",
+          "answer": "Ja. Brug Eksport-knapperne til at downloade dine resultater som CSV eller JSON til rapportering, dokumentation eller videre behandling."
+        },
+        {
+          "question": "Kan jeg indsætte billeder direkte?",
+          "answer": "Ja! Kopiér et vilkårligt billede og brug Cmd+V (Mac) eller Ctrl+V (Windows) for at indsætte det direkte i analysen. Billedet behandles med det samme uden at skulle gemme filer."
+        },
+        {
+          "question": "Hvordan fungerer batchbehandling?",
+          "answer": "Denne image size finder har smart sessionshåndtering. Når du uploader nye billeder, tilføjes de automatisk til din aktuelle session uden at rydde tidligere resultater."
+        },
+        {
+          "question": "Er der en grænse for, hvor mange billeder jeg kan analysere?",
+          "answer": "Ingen grænser. Analyser så mange billeder, du vil, når du vil. Vores værktøj er helt gratis uden brugsbegrænsninger eller skjulte grænser."
+        },
+        {
+          "question": "Skal jeg oprette en konto?",
+          "answer": "Ingen konto nødvendig. Besøg blot websitet og begynd at bruge værktøjet med det samme. Ingen registrering, ingen login, ingen bøvl."
+        },
+        {
+          "question": "Hvilke browsere understøttes?",
+          "answer": "Image Size Finder fungerer i alle moderne browsere, inkl. Chrome, Firefox, Safari og Edge. For den bedste oplevelse anbefaler vi at bruge den nyeste version af din foretrukne browser."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Klar til at analysere dine billeder?",
+      "description": "Upload billeder nu for straks at få dimensioner, filstørrelse, EXIF, GPS og farvedata — alt behandles lokalt af hensyn til privatlivet.",
+      "primary": "Upload billeder",
+      "secondary": "Vis feltreference"
+    }
+  },
+  "common": {
+    "yes": "Ja",
+    "no": "Nej",
+    "collapseDetails": "Skjul detaljer",
+    "expandDetails": "Vis detaljer",
+    "collapse": "Skjul",
+    "expand": "Udvid"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "Billedstørrelses-søger",
+      "aiImageDetector": "AI-billedetektor",
+      "features": "Funktioner",
+      "fieldReference": "Feltreference",
+      "faq": "FAQ"
+    },
+    "ariaLabels": {
+      "openMenu": "Åbn menu",
+      "closeMenu": "Luk menu"
+    }
+  },
+  "Footer": {
+    "tagline": "Gratis online værktøj til billedanalyse",
+    "description": "Image Size Finder er et gratis værktøj til billedanalyse, der tjekker billeders dimensioner, filstørrelse, DPI/tryk-størrelse, EXIF-metadata, GPS og farvepalette. For fuld privatlivsbeskyttelse behandles alt lokalt i din browser. Understøtter alle billedformater, herunder JPEG, PNG, WebP, SVG osv.",
+    "sections": {
+      "features": "Funktioner",
+      "support": "Support"
+    },
+    "links": {
+      "privacyPolicy": "Privatlivspolitik",
+      "termsOfService": "Vilkår for tjenesten",
+      "imageMetadataViewer": "Billedmetadatafremviser",
+      "bulkImageProcessing": "Bulkbilledbehandling",
+      "exportToCsvJson": "Eksport til CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "seoTitle": "AI-billedetektor - Detekter AI-genererede billeder",
+    "seoDescription": "Detekter AI-genererede billeder ved at analysere metadata. Tjek for markører fra Google, Midjourney, DALL-E og mere. Gratis online værktøj med batch-detektion.",
+    "seoKeywords": "AI-billedetektor, detekter AI-billeder, AI-genereret billedtjekker, identificer AI-fotos",
+    "hero": {
+      "badge": "Billedetekteringsværktøj",
+      "title": "Detekter AI-genererede billeder",
+      "description": "Analyser billedmetadata-markører for at identificere, om fotos er oprettet af AI-værktøjer. Understøtter batch-detektion med fuld privatliv - al behandling sker lokalt."
+    },
+    "tool": {
+      "title": "Billedetektor til metadata",
+      "subtitle": "Upload billeder for at tjekke metadata-markører",
+      "images": "billeder",
+      "clearAll": "Ryd alle",
+      "footerInfo": "Dette værktøj analyserer IPTC-metadata indlejret i billeder for at detektere AI-værktøjsmarkører. Detektion er baseret på metadataanalyse, ikke AI-teknologi til billedgenkendelse."
+    },
+    "upload": {
+      "title": "Træk billeder her",
+      "description": "Understøtter enkelt eller flere billeduploads",
+      "button": "Vælg billeder",
+      "addMore": "Tilføj flere billeder",
+      "supportedFormats": "Understøtter JPEG, PNG, WebP, HEIC og mere"
+    },
+    "detect": {
+      "button": "Detekter AI-indhold",
+      "detectAll": "Detekter alle billeder",
+      "detectSingle": "Detekter dette billede",
+      "analyzing": "Detekterer..."
+    },
+    "result": {
+      "aiDetected": "AI-genereret",
+      "notAIDetected": "Ikke AI",
+      "high": "Høj",
+      "medium": "Medium",
+      "low": "Lav"
+    },
+    "disclaimer": {
+      "title": "Vigtig meddelelse",
+      "content": "Nuværende detektion er baseret på IPTC-metadataanalyse for AI-værktøjsmarkører. Ikke alle AI-værktøjer indlejrer markører i billeder, og resultater er kun til reference."
+    },
+    "errors": {
+      "invalidFile": "Upload venligst en gyldig billedfil",
+      "detectionFailed": "Detektion mislykkedes"
+    },
+    "info": {
+      "title": "Hvordan AI-detektion virker",
+      "description": "Lær om teknologien bag AI-genereret billedetektering"
+    },
+    "steps": {
+      "upload": {
+        "title": "Upload billeder",
+        "description": "Understøtter enkelt eller flere billeduploads. Træk, klik eller indsæt billeder i detektionsværktøjet."
+      },
+      "analyze": {
+        "title": "Analyser metadata",
+        "description": "Værktøjet læser IPTC-metadata fra billeder for at detektere AI-genereringsmarkører og ophavsretsinformation. Understøtter ét-klik batch-detektion."
+      },
+      "results": {
+        "title": "Se resultater",
+        "description": "Få detaljerede detektionsresultater, herunder om billedet er AI-genereret og sikkerhedsvurdering."
+      }
+    },
+    "technology": {
+      "title": "Detektionsteknologi",
+      "metadata": {
+        "title": "Metadataanalyse",
+        "description": "Dette værktøj læser IPTC-metadata indlejret i billeder for at detektere AI-værktøjs ophavsretsmarkører (Credit-felt).",
+        "status": {
+          "title": "Foreløbig tilgængelig",
+          "description": "Denne funktion er implementeret og kan detektere billeder, der indeholder IPTC Credit-markører."
+        }
+      },
+      "limitations": {
+        "title": "Detektionsbegrænsninger",
+        "description": "Detektion afhænger af metadata-markører indlejret i billeder. Hvis et AI-værktøj ikke tilføjer markører, eller billedmetadata er blevet redigeret, er detektion ikke mulig.",
+        "note": {
+          "title": "Bemærk venligst",
+          "description": "Ægte digital vandmærke-detektion (som SynthID) er endnu ikke integreret. Understøtter i øjeblikket kun eksplicit tekstmarkør-detektion."
+        }
+      }
+    },
+    "features": {
+      "title": "Nøglefunktioner",
+      "subtitle": "Hvorfor vælge vores AI-billedetektionsværktøj",
+      "privacy": {
+        "title": "Privatliv beskyttet",
+        "description": "Al detektion sker lokalt i din browser. Billeder uploades aldrig til nogen server."
+      },
+      "batch": {
+        "title": "Batch-detektion",
+        "description": "Upload flere billeder på én gang og detekter dem alle med ét klik for forbedret effektivitet."
+      },
+      "free": {
+        "title": "Helt gratis",
+        "description": "Ingen registrering påkrævet, ingen brugsbegrænsninger. Brug når som helst, helt gratis."
+      },
+      "accurate": {
+        "title": "Nøjagtig detektion",
+        "description": "Dyb metadataanalyse giver nøjagtig AI-indholdsdetektion med sikkerhedsvurdering."
+      },
+      "formats": {
+        "title": "Bred formatunderstøttelse",
+        "description": "Understøtter alle større billedformater, herunder JPEG, PNG, WebP, HEIC, AVIF og mere."
+      },
+      "simple": {
+        "title": "Let at bruge",
+        "description": "Intuitivt grænsefladedesign. Træk og slip for at detektere - ingen kompleks konfiguration påkrævet."
+      }
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "q1": "Hvad er AI-billedetektering?",
+      "a1": "AI-billedetektering er en teknologi, der analyserer billedmetadata og indlejrede markører for at identificere, om et billede er oprettet af AI-værktøjer.",
+      "q2": "Hvor nøjagtig er detektionen?",
+      "a2": "Vores værktøj er baseret på IPTC-metadata Credit-felt detektion. Det har høj nøjagtighed for AI-genererede billeder med korrekte markører. Men ikke alle AI-værktøjer indlejrer markører i billeder.",
+      "q3": "Vil mine billeder blive uploadet til en server?",
+      "a3": "Nej. Al detektion sker lokalt i din browser. Dine billeder forlader aldrig din enhed, hvilket sikrer fuld privatliv.",
+      "q4": "Hvilke billedformater understøttes?",
+      "a4": "Understøtter alle billedformater med metadata, herunder JPEG, PNG, WebP, HEIC, TIFF og mere."
+    }
+  }
+}

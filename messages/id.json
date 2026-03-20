@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "FREE Image Size Checker Online | Cek resolusi, ukuran, EXIF, GPS",
+    "seoDescription": "Alat online gratis untuk cek ukuran gambar. Analisis resolusi, ukuran file, DPI, metadata EXIF, lokasi GPS, palet warna. Dukungan JPEG, PNG, WebP, HEIC, SVG, RAW. Privasi - pemrosesan lokal.",
+    "hero": {
+      "title": "Image Size Finder Online Gratis",
+      "description": "Image Size Finder menganalisis dimensi, ukuran file, DPI/ukuran cetak, EXIF, GPS, dan warna dengan cepat — semuanya diproses secara lokal demi privasi."
+    },
+    "upload": {
+      "dropText": "Letakkan gambar di sini untuk dianalisis",
+      "browseFiles": "Jelajahi File",
+      "or": "atau",
+      "pasteHint": "atau gunakan Ctrl/Cmd+V untuk menempelkan gambar secara langsung.",
+      "supportedFormats": "Image Size Finder mendukung semua format utama (JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP, dll.)"
+    },
+    "results": {
+      "sortBy": "Urutkan berdasarkan",
+      "exportJson": "Ekspor JSON",
+      "exportCsv": "Ekspor CSV",
+      "clearAll": "Hapus Semua",
+      "removeImage": "Hapus gambar",
+      "clickToEnlarge": "Klik untuk memperbesar",
+      "processing": "Image Size Finder sedang memproses gambar dengan teknologi analisis canggih...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "Hapus",
+      "previewUnavailable": "Pratinjau gambar tidak tersedia",
+      "sort": {
+        "none": "Tidak ada",
+        "size": "Ukuran File",
+        "width": "Lebar",
+        "height": "Tinggi",
+        "name": "Nama File",
+        "date": "Tanggal Diubah",
+        "asc": "ASC",
+        "desc": "DESC",
+        "order": "Urutan"
+      }
+    },
+    "imageCard": {
+      "fileSize": "Ukuran File:",
+      "fileType": "Tipe File:",
+      "dimensions": "Dimensi:",
+      "lastModified": "Terakhir Diubah:",
+      "technicalDetails": "Detail Teknis",
+      "cameraInfo": "Informasi Kamera",
+      "gpsInfo": "Informasi GPS",
+      "dateTaken": "Waktu Pembuatan",
+      "colors": "Warna",
+      "colorsPalette": "Palet Warna",
+      "cameraLabel": "Kamera",
+      "maxApertureLabel": "Apertur Maksimum",
+      "gpsTimeLabel": "Waktu GPS",
+      "gpsLocationLabel": "Lokasi",
+      "dateInformation": "Informasi Tanggal"
+    },
+    "categories": {
+      "title": "Jelajahi Image Size Finder menurut Kategori",
+      "description": "Image Size Finder mengatur informasi ke dalam kategori yang jelas agar Anda dapat dengan cepat menemukan yang Anda butuhkan.",
+      "dimensionsSize": "Dimensi & Ukuran",
+      "dimensionsSizeDesc": "Lebar × tinggi piksel, megapiksel\nUkuran dan tipe file\nRasio aspek",
+      "printDpi": "Cetak & DPI",
+      "printDpiDesc": "DPI (X/Y) dari EXIF bila tersedia\nPerkiraan ukuran cetak dalam inci dan sentimeter\nKerapatan piksel dan satuan resolusi",
+      "exifCamera": "EXIF & Kamera",
+      "exifCameraDesc": "Merek/model kamera, lensa, perangkat lunak\nApertur, waktu eksposur, ISO, panjang fokus\nLampu kilat, program eksposur, mode pengukuran",
+      "gpsLocation": "GPS & Lokasi",
+      "gpsLocationDesc": "Lintang/Bujur, ketinggian, stempel waktu\nAlamat hasil geocoding terbalik (bila ada GPS)\nRamah privasi: diproses di peramban",
+      "colorsProfiles": "Warna & Profil",
+      "colorsProfilesDesc": "Warna dominan dan warna rata-rata\nRuang warna dan profil tertanam (jika ada)\nKedalaman bit dan alfa/transparansi",
+      "bulkExport": "Massal & Ekspor",
+      "bulkExportDesc": "Tambah unggahan massal ke satu sesi\nEkspor ke CSV dan JSON\nHapus hasil tunggal atau hapus semua"
+    },
+    "howItWorks": {
+      "title": "Cara Kerja Image Size Finder",
+      "description": "Image Size Finder menganalisis dimensi, ukuran file, EXIF, GPS, DPI, dan warna dalam tiga langkah sederhana. Semua pemrosesan berlangsung secara lokal di peramban Anda demi privasi penuh.",
+      "step1": "Unggah Gambar",
+      "step1Desc": "Seret dan letakkan, klik untuk jelajahi, atau gunakan Cmd+V untuk menempel. Semua format gambar didukung.",
+      "step2": "Analisis Instan",
+      "step2Desc": "Dapatkan dimensi terperinci, ukuran file, metadata EXIF, dan palet warna.",
+      "step3": "Ekspor Hasil",
+      "step3Desc": "Ekspor ke CSV atau JSON untuk dokumentasi atau pemrosesan lebih lanjut."
+    },
+    "features": {
+      "title": "Image Size Finder – Fitur Utama",
+      "description": "Dibuat untuk pengembang, desainer, dan profesional SEO yang memerlukan analisis gambar akurat dengan prioritas privasi.",
+      "bulkProcessing": "Pemrosesan Massal",
+      "bulkProcessingDesc": "Image Size Finder memungkinkan Anda memproses banyak gambar secara massal dengan analisis komprehensif.",
+      "privacyFirst": "Privasi Utama",
+      "privacyFirstDesc": "Image Size Finder berjalan 100% secara lokal di peramban Anda. Tanpa unggah ke server.",
+      "exportOptions": "Opsi Ekspor",
+      "exportOptionsDesc": "Ekspor hasil Image Size Finder ke CSV atau JSON untuk dokumentasi dan pelaporan.",
+      "universalSupport": "Dukungan Format Universal",
+      "universalSupportDesc": "Image Size Finder mendukung JPEG, PNG, WebP, TIFF, HEIC, AVIF, GIF, BMP, SVG, RAW, PSD, ICO, dan lainnya.",
+      "comprehensiveData": "Data Komprehensif",
+      "comprehensiveDataDesc": "Image Size Finder menampilkan dimensi, ukuran file, DPI, metadata EXIF, GPS, dan palet warna."
+    },
+    "fieldReference": {
+      "title": "Referensi Field",
+      "description": "Tabel berikut menjelaskan semua field yang dapat diparse dan ditampilkan oleh alat ini. Kunci mencerminkan struktur JSON yang digunakan dalam ekspor.",
+      "table": {
+        "field": "Field",
+        "description": "Deskripsi"
+      },
+      "categories": {
+        "basic": "Dasar",
+        "technical": "Teknis",
+        "exifCamera": "EXIF & Kamera",
+        "additionalExif": "EXIF Tambahan (jika tersedia)",
+        "gps": "GPS",
+        "colors": "Warna"
+      },
+      "fields": {
+        "fileName": "Nama File",
+        "fileNameDesc": "Nama file asli dari sistem file.",
+        "fileType": "Tipe File",
+        "fileTypeDesc": "Format/tipe gambar (mis., JPEG, PNG, WebP, dll.).",
+        "fileSize": "Ukuran File",
+        "fileSizeDesc": "Ukuran file dalam byte dengan format yang mudah dibaca.",
+        "width": "Lebar",
+        "widthDesc": "Lebar gambar dalam piksel.",
+        "height": "Tinggi",
+        "heightDesc": "Tinggi gambar dalam piksel.",
+        "megapixels": "Megapiksel",
+        "megapixelsDesc": "Total megapiksel dihitung dari lebar × tinggi.",
+        "lastModified": "Terakhir Diubah",
+        "lastModifiedDesc": "Stempel waktu perubahan terakhir pada sistem file.",
+        "dateTaken": "Waktu Pembuatan",
+        "dateTakenDesc": "Kapan gambar dibuat (dari EXIF jika tersedia, jika tidak waktu pembuatan file).",
+        "aspectRatio": "Rasio Aspek",
+        "aspectRatioDesc": "Rasio lebar terhadap tinggi (mis., 16:9, 4:3, 1:1).",
+        "colorSpace": "Ruang Warna",
+        "colorSpaceDesc": "Ruang warna yang digunakan gambar (mis., sRGB, Adobe RGB).",
+        "bitDepth": "Kedalaman Bit",
+        "bitDepthDesc": "Jumlah bit per kanal warna (8-bit, 16-bit, dll.).",
+        "compression": "Kompresi",
+        "compressionDesc": "Algoritme kompresi yang digunakan (mis., JPEG, LZW, RLE).",
+        "hasAlphaChannel": "Memiliki Kanal Alfa",
+        "hasAlphaChannelDesc": "Apakah gambar memiliki kanal alfa untuk transparansi.",
+        "hasTransparency": "Memiliki Transparansi",
+        "hasTransparencyDesc": "Apakah gambar berisi piksel transparan.",
+        "animated": "Animasi",
+        "animatedDesc": "Apakah gambar beranimasi (seperti GIF).",
+        "frameCount": "Jumlah Frame",
+        "frameCountDesc": "Jumlah frame pada gambar animasi.",
+        "duration": "Durasi",
+        "durationDesc": "Durasi animasi dalam detik.",
+        "dpi": "DPI",
+        "dpiDesc": "Titik per inci - resolusi cetak.",
+        "xyResolution": "Resolusi X/Y",
+        "xyResolutionDesc": "Resolusi horizontal dan vertikal dalam DPI.",
+        "pixelDensity": "Kerapatan Piksel",
+        "pixelDensityDesc": "Jumlah piksel per satuan ukuran.",
+        "totalPixels": "Total Piksel",
+        "totalPixelsDesc": "Jumlah total piksel (lebar × tinggi).",
+        "imageMegapixels": "Megapiksel Gambar",
+        "imageMegapixelsDesc": "Ukuran gambar dalam megapiksel (total piksel / 1.000.000).",
+        "averageColor": "Warna Rata-rata",
+        "averageColorDesc": "Nilai warna RGB rata-rata di seluruh piksel.",
+        "cameraMake": "Merek Kamera",
+        "cameraMakeDesc": "Pabrikan kamera (mis., Canon, Nikon, Sony).",
+        "cameraModel": "Model Kamera",
+        "cameraModelDesc": "Nama model kamera spesifik.",
+        "lens": "Lensa",
+        "lensDesc": "Model dan spesifikasi lensa.",
+        "aperture": "Apertur",
+        "apertureDesc": "Pengaturan apertur lensa (angka f-stop).",
+        "exposureTime": "Waktu Eksposur",
+        "exposureTimeDesc": "Berapa lama rana terbuka (mis., 1/250 dtk).",
+        "shutterSpeed": "Kecepatan Rana",
+        "shutterSpeedDesc": "Pengaturan kecepatan rana (kebalikan dari waktu eksposur).",
+        "iso": "ISO",
+        "isoDesc": "Pengaturan sensitivitas ISO.",
+        "focalLength": "Panjang Fokus",
+        "focalLengthDesc": "Panjang fokus lensa dalam milimeter.",
+        "flashFired": "Lampu Kilat Menyala",
+        "flashFiredDesc": "Apakah lampu kilat dipicu.",
+        "flashDescription": "Deskripsi Lampu Kilat",
+        "flashDescriptionDesc": "Mode dan pengaturan lampu kilat secara rinci.",
+        "whiteBalance": "Keseimbangan Putih",
+        "whiteBalanceDesc": "Pengaturan keseimbangan putih yang digunakan.",
+        "exposureMode": "Mode Eksposur",
+        "exposureModeDesc": "Mode eksposur kamera (otomatis, manual, dll.).",
+        "exposureProgram": "Program Eksposur",
+        "exposureProgramDesc": "Program kamera yang digunakan untuk perhitungan eksposur.",
+        "meteringMode": "Mode Pengukuran",
+        "meteringModeDesc": "Bagaimana kamera mengukur cahaya.",
+        "orientation": "Orientasi",
+        "orientationDesc": "Orientasi gambar (1 = normal, 3 = diputar 180°, dll.).",
+        "software": "Perangkat Lunak",
+        "softwareDesc": "Perangkat lunak yang digunakan untuk membuat atau mengedit gambar.",
+        "artist": "Artis",
+        "artistDesc": "Nama artis atau fotografer.",
+        "creator": "Pembuat",
+        "creatorDesc": "Pembuat gambar.",
+        "copyright": "Hak Cipta",
+        "copyrightDesc": "Informasi hak cipta.",
+        "digitalSourceFileType": "Jenis File Sumber Digital",
+        "digitalSourceFileTypeDesc": "Menunjukkan jenis sumber digital yang membuat gambar (mis., trainedAlgorithmicMedia untuk AI).",
+        "digitalSourceType": "Jenis Sumber Digital",
+        "digitalSourceTypeDesc": "Jenis sumber digital (mis., algorithmicMedia, compositeWithTrainedAlgorithmicMedia).",
+        "credit": "Sumber",
+        "creditDesc": "Sumber atau atribusi gambar (mis., 'Dibuat dengan Google AI').",
+        "description": "Deskripsi",
+        "descriptionDesc": "Deskripsi atau keterangan gambar.",
+        "colorSpaceExif": "Ruang Warna (EXIF)",
+        "colorSpaceExifDesc": "Informasi ruang warna dari metadata EXIF.",
+        "colorProfile": "Profil Warna",
+        "colorProfileDesc": "Informasi profil warna yang tertanam.",
+        "xResolution": "Resolusi X",
+        "xResolutionDesc": "Resolusi horizontal dalam DPI.",
+        "yResolution": "Resolusi Y",
+        "yResolutionDesc": "Resolusi vertikal dalam DPI.",
+        "resolutionUnit": "Satuan Resolusi",
+        "resolutionUnitDesc": "Satuan untuk pengukuran resolusi.",
+        "exposureBias": "Bias Eksposur",
+        "exposureBiasDesc": "Nilai kompensasi eksposur.",
+        "brightnessValue": "Nilai Kecerahan",
+        "brightnessValueDesc": "Nilai kecerahan yang dihitung.",
+        "focalLength35mm": "Panjang Fokus (ekuiv. 35mm)",
+        "focalLength35mmDesc": "Panjang fokus ekuivalen 35mm.",
+        "focalPlaneXResolution": "Resolusi X Bidang Fokus",
+        "focalPlaneXResolutionDesc": "Resolusi horizontal bidang fokus.",
+        "focalPlaneYResolution": "Resolusi Y Bidang Fokus",
+        "focalPlaneYResolutionDesc": "Resolusi vertikal bidang fokus.",
+        "focalPlaneResolutionUnit": "Satuan Resolusi Bidang Fokus",
+        "focalPlaneResolutionUnitDesc": "Satuan untuk resolusi bidang fokus.",
+        "lightSource": "Sumber Cahaya",
+        "lightSourceDesc": "Jenis sumber cahaya saat foto diambil.",
+        "contrast": "Kontras",
+        "contrastDesc": "Pengaturan kontras kamera.",
+        "saturation": "Saturasi",
+        "saturationDesc": "Pengaturan saturasi kamera.",
+        "sharpness": "Ketajaman",
+        "sharpnessDesc": "Pengaturan ketajaman kamera.",
+        "fileSource": "Sumber File",
+        "fileSourceDesc": "Sumber file gambar.",
+        "sceneType": "Jenis Adegan",
+        "sceneTypeDesc": "Jenis adegan yang difoto.",
+        "sceneCaptureType": "Jenis Pengambilan Adegan",
+        "sceneCaptureTypeDesc": "Bagaimana adegan diambil (standar, potret, lanskap, dll.).",
+        "digitalZoomRatio": "Rasio Zoom Digital",
+        "digitalZoomRatioDesc": "Rasio pembesaran zoom digital.",
+        "latitude": "Lintang",
+        "latitudeDesc": "Koordinat lintang GPS.",
+        "longitude": "Bujur",
+        "longitudeDesc": "Koordinat bujur GPS.",
+        "altitude": "Ketinggian",
+        "altitudeDesc": "Ketinggian GPS dalam meter.",
+        "timestamp": "Stempel Waktu",
+        "timestampDesc": "Stempel waktu GPS saat foto diambil.",
+        "address": "Alamat",
+        "addressDesc": "Alamat hasil geocoding terbalik dari koordinat GPS.",
+        "dominantColors": "Warna Dominan",
+        "dominantColorsDesc": "Warna yang paling sering muncul pada gambar."
+      }
+    },
+    "faqs": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "questions": [
+        {
+          "question": "Apakah Image Size Finder ini benar-benar gratis?",
+          "answer": "Ya, sepenuhnya gratis. ImageSizeFinder.com menawarkan analisis gambar tanpa batas tanpa biaya tersembunyi atau persyaratan pendaftaran."
+        },
+        {
+          "question": "Apakah gambar saya diunggah ke server kalian?",
+          "answer": "Tidak. Semua analisis berjalan secara lokal di peramban Anda. Gambar Anda tidak pernah meninggalkan perangkat Anda, memastikan privasi dan keamanan penuh."
+        },
+        {
+          "question": "Format gambar apa saja yang didukung?",
+          "answer": "Metadata lengkap: JPEG, TIFF, PNG, WebP, HEIC, AVIF. Info dasar: GIF, BMP, SVG, RAW, PSD, ICO, dan lainnya. Kami mendukung hampir semua format gambar termasuk file RAW kamera profesional."
+        },
+        {
+          "question": "Bisakah saya mengekspor hasil ke CSV atau JSON?",
+          "answer": "Ya. Gunakan tombol Ekspor untuk mengunduh hasil Anda sebagai CSV atau JSON untuk pelaporan, dokumentasi, atau pemrosesan lebih lanjut."
+        },
+        {
+          "question": "Bisakah saya menempelkan gambar secara langsung?",
+          "answer": "Ya! Cukup salin gambar apa pun dan gunakan Cmd+V (Mac) atau Ctrl+V (Windows) untuk menempelkannya langsung ke analisator. Gambar akan diproses seketika tanpa perlu menyimpan file."
+        },
+        {
+          "question": "Bagaimana cara kerja pemrosesan massal?",
+          "answer": "Image Size Finder ini memiliki manajemen sesi cerdas. Saat Anda mengunggah gambar baru, gambar tersebut otomatis ditambahkan ke sesi Anda saat ini tanpa menghapus hasil sebelumnya."
+        },
+        {
+          "question": "Apakah ada batasan jumlah gambar yang bisa saya analisis?",
+          "answer": "Tidak ada batasan. Analisis sebanyak mungkin gambar sesuai kebutuhan Anda, kapan pun Anda butuhkan. Alat kami sepenuhnya gratis tanpa pembatasan penggunaan atau batas tersembunyi."
+        },
+        {
+          "question": "Apakah saya perlu membuat akun?",
+          "answer": "Tidak perlu akun. Cukup kunjungi situs web dan mulai gunakan alatnya segera. Tanpa pendaftaran, tanpa login, tanpa repot."
+        },
+        {
+          "question": "Peramban apa saja yang didukung?",
+          "answer": "Image Size Finder berfungsi di semua peramban modern termasuk Chrome, Firefox, Safari, dan Edge. Untuk pengalaman terbaik, kami merekomendasikan menggunakan versi terbaru peramban pilihan Anda."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Siap menganalisis gambar Anda?",
+      "description": "Unggah gambar sekarang untuk segera mendapatkan dimensi, ukuran file, EXIF, GPS, dan data warna — semuanya diproses secara lokal demi privasi.",
+      "primary": "Unggah Gambar",
+      "secondary": "Lihat Referensi Field"
+    }
+  },
+  "common": {
+    "yes": "Ya",
+    "no": "Tidak",
+    "collapseDetails": "Sembunyikan detail",
+    "expandDetails": "Tampilkan detail",
+    "collapse": "Sembunyikan",
+    "expand": "Perluas"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "Pencari Ukuran Gambar",
+      "aiImageDetector": "Detektor Gambar AI",
+      "features": "Fitur",
+      "fieldReference": "Referensi Field",
+      "faq": "FAQ"
+    },
+    "ariaLabels": {
+      "openMenu": "Buka menu",
+      "closeMenu": "Tutup menu"
+    }
+  },
+  "Footer": {
+    "tagline": "Alat Analisis Gambar Online Gratis",
+    "description": "Image Size Finder adalah alat analisis gambar gratis untuk memeriksa dimensi gambar, ukuran file, DPI/ukuran cetak, metadata EXIF, GPS, dan palet warna. Demi privasi penuh, Image Size Finder memproses semuanya secara lokal di peramban Anda. Mendukung semua format gambar termasuk JPEG, PNG, WebP, SVG, dll.",
+    "sections": {
+      "features": "Fitur",
+      "support": "Dukungan"
+    },
+    "links": {
+      "privacyPolicy": "Kebijakan Privasi",
+      "termsOfService": "Ketentuan Layanan",
+      "imageMetadataViewer": "Penampil Metadata Gambar",
+      "bulkImageProcessing": "Pemrosesan Gambar Massal",
+      "exportToCsvJson": "Ekspor ke CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "detect": {
+      "analyzing": "Mendeteksi...",
+      "button": "Deteksi Konten AI",
+      "detectAll": "Deteksi Semua Gambar",
+      "detectSingle": "Deteksi Gambar Ini"
+    },
+    "disclaimer": {
+      "content": "Deteksi saat ini didasarkan pada analisis metadata IPTC untuk tanda alat AI. Tidak semua alat AI menyematkan tanda dalam gambar, dan hasilnya hanya untuk referensi.",
+      "title": "Pemberitahuan Penting"
+    },
+    "errors": {
+      "detectionFailed": "Deteksi gagal",
+      "invalidFile": "Silakan unggah file gambar yang valid"
+    },
+    "faq": {
+      "a1": "Deteksi gambar AI adalah teknologi yang menganalisis metadata gambar dan tanda yang tertanam untuk mengidentifikasi apakah gambar dibuat oleh alat AI.",
+      "a2": "Alat kami didasarkan pada deteksi bidang Kredit metadata IPTC. Ini memiliki akurasi tinggi untuk gambar yang dihasilkan AI dengan tanda yang tepat. Namun, tidak semua alat AI menyematkan tanda dalam gambar.",
+      "a3": "Tidak. Semua deteksi terjadi secara lokal di browser Anda. Gambar Anda tidak pernah meninggalkan perangkat Anda, memastikan privasi lengkap.",
+      "a4": "Mendukung semua format gambar dengan metadata, termasuk JPEG, PNG, WebP, HEIC, TIFF, dan lainnya.",
+      "q1": "Apa itu deteksi gambar AI?",
+      "q2": "Seberapa akurat deteksi ini?",
+      "q3": "Apakah gambar saya akan diunggah ke server?",
+      "q4": "Format gambar apa yang didukung?",
+      "title": "Pertanyaan yang Sering Diajukan"
+    },
+    "features": {
+      "accurate": {
+        "description": "Analisis metadata mendalam memberikan deteksi konten AI yang akurat dengan penilaian kepercayaan.",
+        "title": "Deteksi Akurat"
+      },
+      "batch": {
+        "description": "Unggah beberapa gambar sekaligus dan deteksi semuanya dengan satu klik untuk efisiensi yang lebih baik.",
+        "title": "Deteksi Batch"
+      },
+      "formats": {
+        "description": "Mendukung semua format gambar utama termasuk JPEG, PNG, WebP, HEIC, AVIF, dan lainnya.",
+        "title": "Dukungan Format Luas"
+      },
+      "free": {
+        "description": "Tidak perlu registrasi, tidak ada batasan penggunaan. Gunakan kapan saja, sepenuhnya gratis.",
+        "title": "Sepenuhnya Gratis"
+      },
+      "privacy": {
+        "description": "Semua deteksi terjadi secara lokal di browser Anda. Gambar tidak pernah diunggah ke server mana pun.",
+        "title": "Privasi Terjaga"
+      },
+      "simple": {
+        "description": "Desain antarmuka intuitif. Cukup seret dan lepas untuk mendeteksi - tidak perlu konfigurasi yang rumit.",
+        "title": "Mudah Digunakan"
+      },
+      "subtitle": "Mengapa memilih alat deteksi gambar AI kami",
+      "title": "Fitur Utama"
+    },
+    "hero": {
+      "badge": "Alat Deteksi Gambar",
+      "description": "Analisis tanda metadata gambar untuk mengidentifikasi apakah foto dibuat oleh alat AI. Mendukung deteksi batch dengan privasi lengkap - semua pemrosesan terjadi secara lokal.",
+      "title": "Deteksi Gambar yang Dihasilkan AI"
+    },
+    "info": {
+      "description": "Pelajari tentang teknologi di balik deteksi gambar yang dihasilkan AI",
+      "title": "Cara Kerja Deteksi AI"
+    },
+    "result": {
+      "aiDetected": "Dihasilkan AI",
+      "high": "Tinggi",
+      "low": "Rendah",
+      "medium": "Sedang",
+      "notAIDetected": "Bukan AI"
+    },
+    "seoDescription": "Deteksi gambar yang dihasilkan AI dengan menganalisis metadata. Periksa tanda dari Google, Midjourney, DALL-E, dan lainnya. Alat online gratis dengan deteksi batch.",
+    "seoKeywords": "detektor gambar AI, deteksi gambar AI, pemeriksa gambar yang dihasilkan AI, identifikasi foto AI",
+    "seoTitle": "Detektor Gambar AI - Deteksi Gambar yang Dihasilkan AI",
+    "steps": {
+      "analyze": {
+        "description": "Alat ini membaca metadata IPTC dari gambar untuk mendeteksi tanda generasi AI dan informasi hak cipta. Mendukung deteksi batch dengan satu klik.",
+        "title": "Analisis Metadata"
+      },
+      "results": {
+        "description": "Dapatkan hasil deteksi terperinci termasuk apakah gambar dihasilkan AI dan penilaian kepercayaan.",
+        "title": "Lihat Hasil"
+      },
+      "upload": {
+        "description": "Dukungan untuk unggahan gambar tunggal atau ganda. Seret, klik, atau tempel gambar ke dalam alat deteksi.",
+        "title": "Unggah Gambar"
+      }
+    },
+    "technology": {
+      "limitations": {
+        "description": "Deteksi bergantung pada tanda metadata yang tertanam dalam gambar. Jika alat AI tidak menambahkan tanda, atau metadata gambar telah diedit, deteksi tidak mungkin dilakukan.",
+        "note": {
+          "description": "Deteksi watermark digital yang sebenarnya (seperti SynthID) belum terintegrasi. Saat ini hanya mendukung deteksi tanda teks eksplisit.",
+          "title": "Harap Dicatat"
+        },
+        "title": "Batasan Deteksi"
+      },
+      "metadata": {
+        "description": "Alat ini membaca metadata IPTC yang tertanam dalam gambar untuk mendeteksi tanda hak cipta alat AI (bidang Kredit).",
+        "status": {
+          "description": "Fitur ini telah diterapkan dan dapat mendeteksi gambar yang mengandung tanda Kredit IPTC.",
+          "title": "Saat Ini Tersedia"
+        },
+        "title": "Analisis Metadata"
+      },
+      "title": "Teknologi Deteksi"
+    },
+    "tool": {
+      "clearAll": "Bersihkan Semua",
+      "footerInfo": "Alat ini menganalisis metadata IPTC yang tertanam dalam gambar untuk mendeteksi tanda alat AI. Deteksi didasarkan pada analisis metadata, bukan teknologi AI untuk pengenalan konten gambar.",
+      "images": "gambar",
+      "subtitle": "Unggah gambar untuk memeriksa tanda metadata",
+      "title": "Detektor Metadata Gambar"
+    },
+    "upload": {
+      "addMore": "Tambahkan Gambar Lain",
+      "button": "Pilih Gambar",
+      "description": "Dukungan untuk unggahan gambar tunggal atau ganda",
+      "supportedFormats": "Mendukung JPEG, PNG, WebP, HEIC, dan lainnya",
+      "title": "Seret gambar ke sini"
+    }
+  }
+}

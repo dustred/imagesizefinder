@@ -1,0 +1,462 @@
+{
+  "HomePage": {
+    "seoTitle": "Tamanho de imagem GRÁTIS | Verificar resolução, tamanho, EXIF, GPS online",
+    "seoDescription": "Ferramenta online gratuita para verificar tamanho de imagem. Analise resolução, tamanho do arquivo, DPI, metadados EXIF, localização GPS, paleta de cores. Suporte JPEG, PNG, WebP, HEIC, SVG, RAW. Privacidade - processamento local.",
+    "hero": {
+      "title": "Localizador de tamanho de imagem gratuito",
+      "description": "O Image Size Finder analisa rapidamente dimensões, tamanho do arquivo, DPI/tamanho de impressão, EXIF, GPS e cores — tudo processado localmente para proteger sua privacidade."
+    },
+    "upload": {
+      "dropText": "Solte as imagens aqui para analisar",
+      "browseFiles": "Selecionar arquivos",
+      "or": "ou",
+      "pasteHint": "ou use Ctrl/Cmd+V para colar imagens diretamente.",
+      "supportedFormats": "O Image Size Finder suporta todos os formatos principais (JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP, etc.)"
+    },
+    "results": {
+      "sortBy": "Ordenar por",
+      "exportJson": "Exportar JSON",
+      "exportCsv": "Exportar CSV",
+      "clearAll": "Limpar tudo",
+      "removeImage": "Remover imagem",
+      "clickToEnlarge": "Clique para ampliar",
+      "processing": "O Image Size Finder está processando imagens com tecnologia avançada de análise...",
+      "exportJsonShort": "JSON",
+      "exportCsvShort": "CSV",
+      "clearAllShort": "Limpar",
+      "previewUnavailable": "Pré‑visualização indisponível",
+      "sort": {
+        "none": "Nenhum",
+        "size": "Tamanho do arquivo",
+        "width": "Largura",
+        "height": "Altura",
+        "name": "Nome do arquivo",
+        "date": "Data de modificação",
+        "asc": "Ascendente",
+        "desc": "Descendente",
+        "order": "Ordem"
+      }
+    },
+    "imageCard": {
+      "fileSize": "Tamanho do arquivo:",
+      "fileType": "Tipo de arquivo:",
+      "dimensions": "Dimensões:",
+      "lastModified": "Última modificação:",
+      "technicalDetails": "Detalhes técnicos",
+      "cameraInfo": "Informações da câmera",
+      "gpsInfo": "Informações de GPS",
+      "dateTaken": "Hora de Criação",
+      "colors": "Cores",
+      "colorsPalette": "Paleta de cores",
+      "cameraLabel": "Câmera",
+      "maxApertureLabel": "Abertura máxima",
+      "gpsTimeLabel": "Hora do GPS",
+      "gpsLocationLabel": "Localização",
+      "dateInformation": "Informações de data"
+    },
+    "categories": {
+      "title": "Explore o Image Size Finder por categoria",
+      "description": "O Image Size Finder organiza as informações em categorias claras para que você encontre rapidamente o que precisa.",
+      "dimensionsSize": "Dimensões e tamanho",
+      "dimensionsSizeDesc": "Largura × altura em pixels, megapixels\nTamanho e tipo de arquivo\nProporção",
+      "printDpi": "Impressão e DPI",
+      "printDpiDesc": "DPI (X/Y) a partir do EXIF quando disponível\nTamanho de impressão estimado em polegadas e centímetros\nDensidade de pixels e unidade de resolução",
+      "exifCamera": "EXIF e câmera",
+      "exifCameraDesc": "Marca/modelo da câmera, lente, software\nAbertura, tempo de exposição, ISO, distância focal\nFlash, programa de exposição, modo de medição",
+      "gpsLocation": "GPS e localização",
+      "gpsLocationDesc": "Latitude/Longitude, altitude, timestamp\nEndereço geocodificado inversamente (quando houver GPS)\nAmigável à privacidade: processamento no navegador",
+      "colorsProfiles": "Cores e perfis",
+      "colorsProfilesDesc": "Cores dominantes e cor média\nEspaço de cor e perfil incorporado (se houver)\nProfundidade de bits e alpha/transparência",
+      "bulkExport": "Lotes e exportação",
+      "bulkExportDesc": "Anexe envios em lote à mesma sessão\nExporte para CSV e JSON\nRemova resultados individuais ou limpe tudo"
+    },
+    "howItWorks": {
+      "title": "Como funciona o Image Size Finder",
+      "description": "O Image Size Finder analisa dimensões, tamanho de arquivo, EXIF, GPS, DPI e cores em três passos simples. Todo o processamento acontece localmente no seu navegador para privacidade total.",
+      "step1": "Enviar imagens",
+      "step1Desc": "Arraste e solte, clique para selecionar ou use Cmd+V para colar. Todos os formatos são suportados.",
+      "step2": "Análise instantânea",
+      "step2Desc": "Obtenha dimensões detalhadas, tamanho de arquivo, metadados EXIF e paleta de cores.",
+      "step3": "Exportar resultados",
+      "step3Desc": "Exporte para CSV ou JSON para documentação ou processamento posterior."
+    },
+    "features": {
+      "title": "Image Size Finder – Recursos principais",
+      "description": "Feito para desenvolvedores, designers e profissionais de SEO que precisam de análise de imagens precisa e com privacidade em primeiro lugar.",
+      "bulkProcessing": "Processamento em lote",
+      "bulkProcessingDesc": "Processe várias imagens em lote com análise abrangente.",
+      "privacyFirst": "Privacidade em primeiro lugar",
+      "privacyFirstDesc": "O Image Size Finder roda 100% localmente no seu navegador. Sem uploads para servidores.",
+      "exportOptions": "Opções de exportação",
+      "exportOptionsDesc": "Exporte resultados para CSV ou JSON para documentação e relatórios.",
+      "universalSupport": "Suporte universal a formatos",
+      "universalSupportDesc": "Suporta JPEG, PNG, WebP, TIFF, HEIC, AVIF, GIF, BMP, SVG, RAW, PSD, ICO e mais.",
+      "comprehensiveData": "Dados completos",
+      "comprehensiveDataDesc": "Revela dimensões, tamanho de arquivo, DPI, metadados EXIF, GPS e paleta de cores."
+    },
+    "fieldReference": {
+      "title": "Referência de campos",
+      "description": "As tabelas a seguir descrevem todos os campos que a ferramenta pode analisar e exibir. As chaves refletem a estrutura JSON dos exports.",
+      "table": {
+        "field": "Campo",
+        "description": "Descrição"
+      },
+      "categories": {
+        "basic": "Básico",
+        "technical": "Técnico",
+        "exifCamera": "EXIF e câmera",
+        "additionalExif": "EXIF adicional (quando disponível)",
+        "gps": "GPS",
+        "colors": "Cores"
+      },
+      "fields": {
+        "fileName": "Nome do arquivo",
+        "fileNameDesc": "Nome original no sistema de arquivos.",
+        "fileType": "Tipo de arquivo",
+        "fileTypeDesc": "Formato/tipo de imagem (ex.: JPEG, PNG, WebP etc.).",
+        "fileSize": "Tamanho do arquivo",
+        "fileSizeDesc": "Tamanho em bytes com formato legível.",
+        "width": "Largura",
+        "widthDesc": "Largura da imagem em pixels.",
+        "height": "Altura",
+        "heightDesc": "Altura da imagem em pixels.",
+        "megapixels": "Megapixels",
+        "megapixelsDesc": "Megapixels totais calculados de largura × altura.",
+        "lastModified": "Última modificação",
+        "lastModifiedDesc": "Data/hora da última modificação no sistema.",
+        "dateTaken": "Hora de Criação",
+        "dateTakenDesc": "Quando a imagem foi criada (do EXIF se disponível, caso contrário hora de criação do arquivo).",
+        "aspectRatio": "Proporção",
+        "aspectRatioDesc": "Relação largura/altura (ex.: 16:9, 4:3, 1:1).",
+        "colorSpace": "Espaço de cor",
+        "colorSpaceDesc": "Espaço de cor usado (ex.: sRGB, Adobe RGB).",
+        "bitDepth": "Profundidade de bits",
+        "bitDepthDesc": "Bits por canal de cor (8‑bit, 16‑bit etc.).",
+        "compression": "Compressão",
+        "compressionDesc": "Algoritmo usado (ex.: JPEG, LZW, RLE).",
+        "hasAlphaChannel": "Tem canal alpha",
+        "hasAlphaChannelDesc": "Se a imagem possui canal alpha para transparência.",
+        "hasTransparency": "Tem transparência",
+        "hasTransparencyDesc": "Se a imagem contém pixels transparentes.",
+        "animated": "Animada",
+        "animatedDesc": "Se a imagem é animada (como GIF).",
+        "frameCount": "Número de quadros",
+        "frameCountDesc": "Quantidade de quadros em imagens animadas.",
+        "duration": "Duração",
+        "durationDesc": "Duração da animação em segundos.",
+        "dpi": "DPI",
+        "dpiDesc": "Pontos por polegada — resolução de impressão.",
+        "xyResolution": "Resolução X/Y",
+        "xyResolutionDesc": "Resoluções horizontal e vertical em DPI.",
+        "pixelDensity": "Densidade de pixels",
+        "pixelDensityDesc": "Pixels por unidade de medida.",
+        "totalPixels": "Pixels totais",
+        "totalPixelsDesc": "Total de pixels (largura × altura).",
+        "imageMegapixels": "Megapixels da imagem",
+        "imageMegapixelsDesc": "Tamanho em MP (pixels totais / 1.000.000).",
+        "averageColor": "Cor média",
+        "averageColorDesc": "Valor RGB médio em todos os pixels.",
+        "cameraMake": "Fabricante da câmera",
+        "cameraMakeDesc": "Fabricante (ex.: Canon, Nikon, Sony).",
+        "cameraModel": "Modelo da câmera",
+        "cameraModelDesc": "Modelo específico da câmera.",
+        "lens": "Lente",
+        "lensDesc": "Modelo e especificações da lente.",
+        "aperture": "Abertura",
+        "apertureDesc": "Valor de abertura (número f).",
+        "exposureTime": "Tempo de exposição",
+        "exposureTimeDesc": "Tempo que o obturador ficou aberto (ex.: 1/250 s).",
+        "shutterSpeed": "Velocidade do obturador",
+        "shutterSpeedDesc": "Ajuste (recíproco do tempo de exposição).",
+        "iso": "ISO",
+        "isoDesc": "Sensibilidade ISO.",
+        "focalLength": "Distância focal",
+        "focalLengthDesc": "Distância focal em milímetros.",
+        "flashFired": "Flash disparado",
+        "flashFiredDesc": "Se o flash foi disparado.",
+        "flashDescription": "Descrição do flash",
+        "flashDescriptionDesc": "Modo de flash e configurações detalhadas.",
+        "whiteBalance": "Balanço de branco",
+        "whiteBalanceDesc": "Ajuste de balanço de branco usado.",
+        "exposureMode": "Modo de exposição",
+        "exposureModeDesc": "Modo da câmera (auto, manual etc.).",
+        "exposureProgram": "Programa de exposição",
+        "exposureProgramDesc": "Programa usado para cálculo de exposição.",
+        "meteringMode": "Modo de medição",
+        "meteringModeDesc": "Como a câmera mediu a luz.",
+        "orientation": "Orientação",
+        "orientationDesc": "Orientação da imagem (1 = normal, 3 = 180° girada etc.).",
+        "software": "Software",
+        "softwareDesc": "Software usado para criar/editar a imagem.",
+        "artist": "Autor",
+        "artistDesc": "Nome do artista ou fotógrafo.",
+        "creator": "Criador",
+        "creatorDesc": "Criador da imagem.",
+        "copyright": "Direitos autorais",
+        "copyrightDesc": "Informações de copyright.",
+        "digitalSourceFileType": "Tipo de Arquivo Fonte Digital",
+        "digitalSourceFileTypeDesc": "Indica o tipo de fonte digital que criou a imagem (ex., trainedAlgorithmicMedia para IA).",
+        "digitalSourceType": "Tipo de Fonte Digital",
+        "digitalSourceTypeDesc": "Tipo de fonte digital (ex., algorithmicMedia, compositeWithTrainedAlgorithmicMedia).",
+        "credit": "Fonte",
+        "creditDesc": "Fonte ou atribuição para a imagem (ex., 'Feito com Google AI').",
+        "description": "Descrição",
+        "descriptionDesc": "Descrição ou legenda da imagem.",
+        "colorSpaceExif": "Espaço de cor (EXIF)",
+        "colorSpaceExifDesc": "Informações de espaço de cor a partir dos metadados EXIF.",
+        "colorProfile": "Perfil de cor",
+        "colorProfileDesc": "Informações de perfil incorporado.",
+        "xResolution": "Resolução X",
+        "xResolutionDesc": "Resolução horizontal em DPI.",
+        "yResolution": "Resolução Y",
+        "yResolutionDesc": "Resolução vertical em DPI.",
+        "resolutionUnit": "Unidade de resolução",
+        "resolutionUnitDesc": "Unidade de medida da resolução.",
+        "exposureBias": "Compensação de exposição",
+        "exposureBiasDesc": "Valor de compensação.",
+        "brightnessValue": "Valor de brilho",
+        "brightnessValueDesc": "Valor calculado de brilho.",
+        "focalLength35mm": "Distância focal (equiv. 35 mm)",
+        "focalLength35mmDesc": "Distância focal equivalente a 35 mm.",
+        "focalPlaneXResolution": "Resolução X do plano focal",
+        "focalPlaneXResolutionDesc": "Resolução horizontal do plano focal.",
+        "focalPlaneYResolution": "Resolução Y do plano focal",
+        "focalPlaneYResolutionDesc": "Resolução vertical do plano focal.",
+        "focalPlaneResolutionUnit": "Unidade do plano focal",
+        "focalPlaneResolutionUnitDesc": "Unidade da resolução do plano focal.",
+        "lightSource": "Fonte de luz",
+        "lightSourceDesc": "Tipo de luz no momento da captura.",
+        "contrast": "Contraste",
+        "contrastDesc": "Ajuste de contraste da câmera.",
+        "saturation": "Saturação",
+        "saturationDesc": "Ajuste de saturação da câmera.",
+        "sharpness": "Nitidez",
+        "sharpnessDesc": "Ajuste de nitidez da câmera.",
+        "fileSource": "Origem do arquivo",
+        "fileSourceDesc": "Origem do arquivo de imagem.",
+        "sceneType": "Tipo de cena",
+        "sceneTypeDesc": "Tipo de cena fotografada.",
+        "sceneCaptureType": "Tipo de captura de cena",
+        "sceneCaptureTypeDesc": "Como a cena foi capturada (padrão, retrato, paisagem etc.).",
+        "digitalZoomRatio": "Taxa de zoom digital",
+        "digitalZoomRatioDesc": "Fator de ampliação do zoom digital.",
+        "latitude": "Latitude",
+        "latitudeDesc": "Coordenada de latitude GPS.",
+        "longitude": "Longitude",
+        "longitudeDesc": "Coordenada de longitude GPS.",
+        "altitude": "Altitude",
+        "altitudeDesc": "Altitude do GPS em metros.",
+        "timestamp": "Timestamp",
+        "timestampDesc": "Timestamp do GPS no momento da captura.",
+        "address": "Endereço",
+        "addressDesc": "Endereço obtido por geocodificação inversa do GPS.",
+        "dominantColors": "Cores dominantes",
+        "dominantColorsDesc": "Cores que aparecem com mais frequência na imagem."
+      }
+    },
+    "faqs": {
+      "title": "Perguntas frequentes",
+      "questions": [
+        {
+          "question": "O Image Size Finder é realmente gratuito?",
+          "answer": "Sim, totalmente gratuito. O ImageSizeFinder.com oferece análise ilimitada de imagens sem taxas ocultas nem cadastro."
+        },
+        {
+          "question": "Minhas imagens são enviadas para o servidor?",
+          "answer": "Não. Toda a análise roda localmente no navegador. Suas imagens não saem do dispositivo, garantindo privacidade e segurança."
+        },
+        {
+          "question": "Quais formatos são suportados?",
+          "answer": "Metadados completos: JPEG, TIFF, PNG, WebP, HEIC, AVIF. Informações básicas: GIF, BMP, SVG, RAW, PSD, ICO e mais. Suportamos praticamente todos os formatos, incluindo RAW profissionais."
+        },
+        {
+          "question": "Posso exportar resultados para CSV ou JSON?",
+          "answer": "Sim. Use os botões de exportação para baixar os resultados em CSV ou JSON para relatórios e documentação."
+        },
+        {
+          "question": "Posso colar imagens diretamente?",
+          "answer": "Sim! Copie qualquer imagem e use Cmd+V (Mac) ou Ctrl+V (Windows) para colá‑la diretamente no analisador. O processamento é instantâneo, sem salvar arquivos."
+        },
+        {
+          "question": "Como funciona o processamento em lote?",
+          "answer": "A ferramenta gerencia a sessão de forma inteligente. Novos envios são adicionados à sessão atual sem limpar os resultados anteriores"
+        },
+        {
+          "question": "Há limite de imagens para analisar?",
+          "answer": "Sem limites. Analise quantas imagens precisar, quando quiser. A ferramenta é 100% gratuita e sem restrições escondidas."
+        },
+        {
+          "question": "Preciso criar uma conta?",
+          "answer": "Não é necessário. Visite o site e comece a usar imediatamente. Sem registro, sem login."
+        },
+        {
+          "question": "Quais navegadores são suportados?",
+          "answer": "Funciona nos navegadores modernos, incluindo Chrome, Firefox, Safari e Edge. Para a melhor experiência, use a versão mais recente."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Pronto para analisar suas imagens?",
+      "description": "Envie imagens agora para obter dimensões, tamanho, EXIF, GPS e dados de cor instantaneamente — tudo processado localmente.",
+      "primary": "Enviar imagens",
+      "secondary": "Ver referência de campos"
+    }
+  },
+  "common": {
+    "yes": "Sim",
+    "no": "Não",
+    "collapseDetails": "Recolher detalhes",
+    "expandDetails": "Expandir detalhes",
+    "collapse": "Recolher",
+    "expand": "Expandir"
+  },
+  "Header": {
+    "navigation": {
+      "imageSizeFinder": "Localizador de Tamanho de Imagem",
+      "aiImageDetector": "Detector de Imagem AI",
+      "features": "Recursos",
+      "fieldReference": "Referência de campos",
+      "faq": "FAQ"
+    },
+    "ariaLabels": {
+      "openMenu": "Abrir menu",
+      "closeMenu": "Fechar menu"
+    }
+  },
+  "Footer": {
+    "tagline": "Ferramenta gratuita de análise de imagens online",
+    "description": "O Image Size Finder é uma ferramenta gratuita para verificar dimensões, tamanho, DPI/tamanho de impressão, EXIF, GPS e paleta de cores. Tudo é processado localmente no navegador, com privacidade total. Suporta JPEG, PNG, WebP, SVG, etc.",
+    "sections": {
+      "features": "Recursos",
+      "support": "Suporte"
+    },
+    "links": {
+      "privacyPolicy": "Política de privacidade",
+      "termsOfService": "Termos de serviço",
+      "imageMetadataViewer": "Visualizador de metadados",
+      "bulkImageProcessing": "Processamento em lote",
+      "exportToCsvJson": "Exportar para CSV/JSON"
+    }
+  },
+  "AIDetector": {
+    "detect": {
+      "analyzing": "Detectando...",
+      "button": "Detectar Conteúdo AI",
+      "detectAll": "Detectar Todas as Imagens",
+      "detectSingle": "Detectar Esta Imagem"
+    },
+    "disclaimer": {
+      "content": "A detecção atual é baseada na análise de metadados IPTC para marcadores de ferramentas de AI. Nem todas as ferramentas de AI incorporam marcadores nas imagens, e os resultados são apenas para referência.",
+      "title": "Aviso Importante"
+    },
+    "errors": {
+      "detectionFailed": "Falha na detecção",
+      "invalidFile": "Por favor, envie um arquivo de imagem válido"
+    },
+    "faq": {
+      "a1": "A detecção de imagem AI é uma tecnologia que analisa metadados de imagem e marcadores incorporados para identificar se uma imagem foi criada por ferramentas de AI.",
+      "a2": "Nossa ferramenta é baseada na detecção do campo de Crédito de metadados IPTC. Ela tem alta precisão para imagens geradas por AI com marcadores adequados. No entanto, nem todas as ferramentas de AI incorporam marcadores nas imagens.",
+      "a3": "Não. Toda a detecção acontece localmente no seu navegador. Suas imagens nunca saem do seu dispositivo, garantindo total privacidade.",
+      "a4": "Suporta todos os formatos de imagem com metadados, incluindo JPEG, PNG, WebP, HEIC, TIFF e mais.",
+      "q1": "O que é detecção de imagem AI?",
+      "q2": "Quão precisa é a detecção?",
+      "q3": "Minhas imagens serão enviadas para um servidor?",
+      "q4": "Quais formatos de imagem são suportados?",
+      "title": "Perguntas Frequentes"
+    },
+    "features": {
+      "accurate": {
+        "description": "A análise profunda de metadados fornece detecção precisa de conteúdo AI com avaliação de confiança.",
+        "title": "Detecção Precisa"
+      },
+      "batch": {
+        "description": "Envie várias imagens de uma vez e detecte todas com um clique para maior eficiência.",
+        "title": "Detecção em Lote"
+      },
+      "formats": {
+        "description": "Suporta todos os principais formatos de imagem, incluindo JPEG, PNG, WebP, HEIC, AVIF e mais.",
+        "title": "Suporte a Vários Formatos"
+      },
+      "free": {
+        "description": "Sem registro necessário, sem limites de uso. Use a qualquer momento, completamente grátis.",
+        "title": "Completamente Gratuito"
+      },
+      "privacy": {
+        "description": "Toda a detecção acontece localmente no seu navegador. As imagens nunca são enviadas para nenhum servidor.",
+        "title": "Privacidade Protegida"
+      },
+      "simple": {
+        "description": "Design de interface intuitivo. Basta arrastar e soltar para detectar - sem configuração complexa necessária.",
+        "title": "Fácil de Usar"
+      },
+      "subtitle": "Por que escolher nossa ferramenta de detecção de imagens AI",
+      "title": "Principais Recursos"
+    },
+    "hero": {
+      "badge": "Ferramenta de Detecção de Imagens",
+      "description": "Analise marcadores de metadados de imagem para identificar se as fotos foram criadas por ferramentas de AI. Suporta detecção em lote com total privacidade - todo o processamento acontece localmente.",
+      "title": "Detectar Imagens Geradas por AI"
+    },
+    "info": {
+      "description": "Saiba mais sobre a tecnologia por trás da detecção de imagens geradas por AI",
+      "title": "Como Funciona a Detecção de AI"
+    },
+    "result": {
+      "aiDetected": "Gerado por AI",
+      "high": "Alto",
+      "low": "Baixo",
+      "medium": "Médio",
+      "notAIDetected": "Não é AI"
+    },
+    "seoDescription": "Detecte imagens geradas por AI analisando metadados. Verifique marcadores do Google, Midjourney, DALL-E e mais. Ferramenta online gratuita com detecção em lote.",
+    "seoKeywords": "detector de imagem AI, detectar imagens AI, verificador de imagens geradas por AI, identificar fotos AI",
+    "seoTitle": "Detector de Imagens AI - Detectar Imagens Geradas por AI",
+    "steps": {
+      "analyze": {
+        "description": "A ferramenta lê metadados IPTC das imagens para detectar marcadores de geração de AI e informações de copyright. Suporta detecção em lote com um clique.",
+        "title": "Analisar Metadados"
+      },
+      "results": {
+        "description": "Obtenha resultados detalhados da detecção, incluindo se a imagem é gerada por AI e avaliação de confiança.",
+        "title": "Ver Resultados"
+      },
+      "upload": {
+        "description": "Suporta upload de uma ou várias imagens. Arraste, clique ou cole imagens na ferramenta de detecção.",
+        "title": "Enviar Imagens"
+      }
+    },
+    "technology": {
+      "limitations": {
+        "description": "A detecção depende de marcadores de metadados incorporados nas imagens. Se uma ferramenta de AI não adicionar marcadores, ou se os metadados da imagem forem editados, a detecção não é possível.",
+        "note": {
+          "description": "A detecção verdadeira de marcas d'água digitais (como SynthID) ainda não está integrada. Atualmente, suporta apenas a detecção de marcadores de texto explícitos.",
+          "title": "Por Favor, Note"
+        },
+        "title": "Limitações da Detecção"
+      },
+      "metadata": {
+        "description": "Esta ferramenta lê metadados IPTC incorporados nas imagens para detectar marcadores de copyright de ferramentas de AI (campo de Crédito).",
+        "status": {
+          "description": "Este recurso está implementado e pode detectar imagens contendo marcadores de Crédito IPTC.",
+          "title": "Atualmente Disponível"
+        },
+        "title": "Análise de Metadados"
+      },
+      "title": "Tecnologia de Detecção"
+    },
+    "tool": {
+      "clearAll": "Limpar Tudo",
+      "footerInfo": "Esta ferramenta analisa metadados IPTC incorporados nas imagens para detectar marcadores de ferramentas de AI. A detecção é baseada na análise de metadados, não na tecnologia de AI para reconhecimento de conteúdo de imagem.",
+      "images": "imagens",
+      "subtitle": "Envie imagens para verificar marcadores de metadados",
+      "title": "Detector de Metadados de Imagem"
+    },
+    "upload": {
+      "addMore": "Adicionar Mais Imagens",
+      "button": "Escolher Imagens",
+      "description": "Suporta upload de uma ou várias imagens",
+      "supportedFormats": "Suporta JPEG, PNG, WebP, HEIC e mais",
+      "title": "Solte as imagens aqui"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1023)"><rect width="1000" height="1000" fill="#ffffff"></rect><g transform="matrix(1,0,0,1,0,0)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1018)"><rect width="1000" height="1000" fill="#ffffff"></rect><g transform="matrix(10,0,0,10,0,0)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="100"><svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- 
+    Icon Design for ImageSizeFinder.com
+    Concept: Combines a picture frame (representing an image) and a magnifying glass (representing "finder" or analysis).
+    The design is simple and bold, making it suitable for small sizes like a favicon.
+    -->
+
+    <!-- Background shape for better visibility on different backgrounds -->
+    <rect width="100" height="100" rx="18" fill="#F0F9FF"></rect>
+
+    <!-- Picture Frame Element -->
+    <g transform="translate(15, 28)">
+        <!-- The main frame of the picture -->
+        <rect x="0" y="0" width="48" height="48" rx="8" fill="#3B82F6"></rect>
+        
+        <!-- Simplified landscape inside the picture frame -->
+        <!-- Sun -->
+        <circle cx="35" cy="13" r="5" fill="#FBBF24"></circle>
+        <!-- Mountains -->
+        <path d="M 0 48 V 30 L 12 22 L 24 35 L 36 25 L 48 38 V 48 H 0 Z" fill="#1E40AF"></path>
+    </g>
+
+    <!-- Magnifying Glass Element -->
+    <g transform="translate(48, 18)">
+        <!-- The lens of the magnifying glass -->
+        <circle cx="16" cy="16" r="12" fill="rgba(255, 255, 255, 0.3)" stroke="#1E3A8A" stroke-width="6"></circle>
+        <!-- The handle of the magnifying glass -->
+        <path d="M25 25 L 38 38" stroke="#1E3A8A" stroke-width="8" stroke-linecap="round"></path>
+    </g>
+</svg></svg></g></g><defs><clipPath id="SvgjsClipPath1018"><rect width="1000" height="1000" x="0" y="0" rx="350" ry="350"></rect></clipPath><clipPath id="SvgjsClipPath1023"><rect width="1000" height="1000" x="0" y="0" rx="350" ry="350"></rect></clipPath></defs></svg></svg></g></g></svg>
